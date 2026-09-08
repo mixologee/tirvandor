@@ -101,7 +101,7 @@
 {{banner 5th Edition Compatible}}
 
 
-![PHB-cover](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/tirvandor-cover-players-guide.png){position:absolute,top:0px,left:0px,width:100%}
+![player-guide-cover](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/tirvandor-cover-players-guide.png){position:absolute,top:0px,left:0px,width:100%}
 
 \page
 
@@ -341,7 +341,7 @@ The following are designated as Product Identity: Tirvandor, all proper names of
 
 ## About This Handbook
 
-Welcome to **Tirvandor**, a world of political intrigue, moral complexity, and meaningful choices. This Player's Handbook contains everything you need to create and play a character in this rich campaign setting.
+Welcome to **Tirvandor**, a world of political intrigue, moral complexity, and meaningful choices. This Player's Guide contains everything you need to create and play a character in this rich campaign setting.
 
 **This handbook includes:** ::
 
@@ -355,13 +355,13 @@ Welcome to **Tirvandor**, a world of political intrigue, moral complexity, and m
 
 **This handbook does NOT include:** ::
 
-- Combat and general gameplay rules (see SRD 5.1 Basic Rules or Player's Handbook)
+- Combat and general gameplay rules (see SRD 5.1 Basic Rules)
 - Magic item descriptions (see campaign-specific guides)
 - Monster statistics (Dungeon Master territory)
 - Campaign-specific content with spoilers (see campaign player's guides)
 - Dungeon Master secrets
 
-This book provides the character creation rules. For the complete SRD 5.1 gameplay rules, refer to the official SRD 5.1 Basic Rules (available free online) or the official Player's Handbook.
+This book provides the character creation rules. For the complete SRD 5.1 gameplay rules, refer to the official SRD 5.1 Basic Rules (available free online).
 
 ## How to Use This Book
 
@@ -400,7 +400,7 @@ This book provides the character creation rules. For the complete SRD 5.1 gamepl
 
 **Essential Materials:** ::
 
-- This Player's Handbook
+- This Player's Guide
 - A character sheet (use the free official SRD 5.1 sheet or a digital tool)
 - Pencil and eraser (or digital note-taking app)
 - A set of polyhedral dice: d4, d6, d8, d10, d12, d20, d100 (or dice rolling app)
@@ -411,7 +411,7 @@ This book provides the character creation rules. For the complete SRD 5.1 gamepl
 
 - Miniatures or tokens to represent your character
 - Grid mat or battle map for tactical combat
-- Digital tools (SRD 5.1 Beyond, Roll20, Foundry VTT, etc.)
+- Digital tools (Roll20, Foundry VTT, etc.)
 - Campaign-specific player's guide
 - Snacks (always a good idea)
 - Note-taking supplies for tracking quests and NPCs
@@ -420,7 +420,7 @@ This book provides the character creation rules. For the complete SRD 5.1 gamepl
 
 Many players prefer digital character sheets and dice rollers. Popular options include:
 
-- D&D Beyond (official digital toolset)
+- The official digital toolset from the game's publisher
 - Roll20 (virtual tabletop)
 - Foundry Virtual Tabletop
 - Mobile apps for character tracking and dice rolling
@@ -1761,7 +1761,7 @@ You have advantage on Dexterity saving throws against effects that you can see, 
 
 ### **Primal Path (3rd Level)**
 
-At 3rd level, you choose a path that shapes the nature of your rage. The Path of the Berserker is detailed below. Additional primal paths such as the Path of the Totem Warrior can be found in the *Player's Handbook*. Your choice grants you features at 3rd level and again at 6th, 10th, and 14th levels.
+At 3rd level, you choose a path that shapes the nature of your rage. The Path of the Berserker is detailed below, alongside the Tirvandor primal paths. Your choice grants you features at 3rd level and again at 6th, 10th, and 14th levels.
 \column
 ### **Ability Score Improvement (4th, 8th, 12th, 16th, 19th)**
 
@@ -1940,7 +1940,7 @@ Once you use this feature, you must finish a short or long rest before you can u
 
 ### **Martial Archetype (3rd Level)**
 
-At 3rd level, you choose an archetype that you strive to emulate in your combat styles and techniques. The Champion is detailed below. Additional martial archetypes such as the Battle Master and Eldritch Knight can be found in the *Player's Handbook*. The archetype you choose grants you features at 3rd level and again at 7th, 10th, 15th, and 18th level.
+At 3rd level, you choose an archetype that you strive to emulate in your combat styles and techniques. The Champion is detailed below, alongside the Tirvandor martial archetypes. The archetype you choose grants you features at 3rd level and again at 7th, 10th, 15th, and 18th level.
 
 ### **Ability Score Improvement (4th, 6th, 8th, 12th, 14th, 16th, 19th)**
 
@@ -2103,7 +2103,7 @@ Starting at 2nd level, your quick thinking and agility allow you to move and act
 \page
 ### **Roguish Archetype (3rd Level)**
 
-At 3rd level, you choose an archetype that you emulate in the exercise of your rogue abilities. The Thief is detailed below. Additional roguish archetypes such as the Assassin and Arcane Trickster can be found in the *Player's Handbook*. Your archetype choice grants you features at 3rd level and then again at 9th, 13th, and 17th level.
+At 3rd level, you choose an archetype that you emulate in the exercise of your rogue abilities. The Thief is detailed below, alongside the Tirvandor roguish archetypes. Your archetype choice grants you features at 3rd level and then again at 9th, 13th, and 17th level.
 
 ### **Ability Score Improvement**
 
@@ -2267,7 +2267,7 @@ You start with the following equipment:
 
 ### **Spellcasting**
 
-You have learned to untangle and reshape the fabric of reality in harmony with your wishes and music. See the SRD 5.1 Basic Rules (or the Player's Handbook) for the general rules of spellcasting and the bard spell list.
+You have learned to untangle and reshape the fabric of reality in harmony with your wishes and music. See the SRD 5.1 Basic Rules for the general rules of spellcasting and the bard spell list.
 
 **Cantrips**
 
@@ -2474,7 +2474,7 @@ You start with the following equipment:
 }}
 ### **Spellcasting**
 
-As a conduit for divine power, you can cast cleric spells. See the SRD 5.1 Basic Rules (or the Player's Handbook) for the general rules of spellcasting and the cleric spell list.
+As a conduit for divine power, you can cast cleric spells. See the SRD 5.1 Basic Rules for the general rules of spellcasting and the cleric spell list.
 
 **Cantrips**
 
@@ -2707,7 +2707,7 @@ You know Druidic, the secret language of druids. You can speak the language and 
 
 ### **Spellcasting**
 
-Drawing on the divine essence of nature itself, you can cast spells to shape that essence to your will. See the SRD 5.1 Basic Rules (or the Player's Handbook) for the general rules of spellcasting and the druid spell list.
+Drawing on the divine essence of nature itself, you can cast spells to shape that essence to your will. See the SRD 5.1 Basic Rules for the general rules of spellcasting and the druid spell list.
 
 **Cantrips**
 
@@ -3251,7 +3251,7 @@ At 2nd level, you adopt a style of fighting as your specialty. Choose one of the
 
 ### **Spellcasting (2nd Level)**
 
-By 2nd level, you have learned to draw on divine magic through meditation and prayer to cast spells as a cleric does. See the SRD 5.1 Basic Rules (or the Player's Handbook) for the general rules of spellcasting and the paladin spell list.
+By 2nd level, you have learned to draw on divine magic through meditation and prayer to cast spells as a cleric does. See the SRD 5.1 Basic Rules for the general rules of spellcasting and the paladin spell list.
 
 **Preparing and Casting Spells**
 
@@ -3539,7 +3539,7 @@ At 2nd level, you adopt a particular style of fighting as your specialty. Choose
 
 ### **Spellcasting (2nd Level)**
 
-By the time you reach 2nd level, you have learned to use the magical essence of nature to cast spells, much as a druid does. See the SRD 5.1 Basic Rules (or the Player's Handbook) for the general rules of spellcasting and the ranger spell list.
+By the time you reach 2nd level, you have learned to use the magical essence of nature to cast spells, much as a druid does. See the SRD 5.1 Basic Rules for the general rules of spellcasting and the ranger spell list.
 
 {{pageNumber,auto}}
 {{footnote Classes}}
@@ -3725,7 +3725,7 @@ You start with the following equipment:
 
 ### **Spellcasting**
 
-An event in your past, or in the life of a parent or ancestor, left an indelible mark on you, infusing you with arcane magic. This font of magic, whatever its origin, fuels your spells. See the SRD 5.1 Basic Rules (or the Player's Handbook) for the general rules of spellcasting and the sorcerer spell list.
+An event in your past, or in the life of a parent or ancestor, left an indelible mark on you, infusing you with arcane magic. This font of magic, whatever its origin, fuels your spells. See the SRD 5.1 Basic Rules for the general rules of spellcasting and the sorcerer spell list.
 
 **Cantrips**
 
@@ -4029,7 +4029,7 @@ At 1st level, you have struck a bargain with an otherworldly being of your choic
 
 ### **Pact Magic**
 
-Your arcane research and the magic bestowed on you by your patron have given you facility with spells. See the SRD 5.1 Basic Rules (or the Player's Handbook) for the general rules of spellcasting and the warlock spell list.
+Your arcane research and the magic bestowed on you by your patron have given you facility with spells. See the SRD 5.1 Basic Rules for the general rules of spellcasting and the warlock spell list.
 
 **Cantrips**
 
@@ -4253,7 +4253,7 @@ You start with the following equipment:
 
 ### **Spellcasting**
 
-As a student of arcane magic, you have a spellbook containing spells that show the first glimmerings of your true power. See the SRD 5.1 Basic Rules (or the Player's Handbook) for the general rules of spellcasting and the wizard spell list.
+As a student of arcane magic, you have a spellbook containing spells that show the first glimmerings of your true power. See the SRD 5.1 Basic Rules for the general rules of spellcasting and the wizard spell list.
 
 **Cantrips**
 
@@ -4487,7 +4487,7 @@ Your background represents your character's life before becoming an adventurer. 
 **Sage:** Scholar or researcher  
 **Soldier:** Military service  
 
-(Refer to SRD 5.1 SRD or Player's Handbook for full background details)
+(Refer to SRD 5.1 SRD for full background details)
 
 ### Tirvandor Backgrounds
 
@@ -9173,11 +9173,11 @@ The following are designated as Product Identity under the Open Game License v1.
 - The Liberation of Aethoria
 - All era names, timeline events and historical narratives specific to Tirvandor
 
-### Game Mechanics (Tirvandor-Specific)
-- All custom subclasses created for Tirvandor
-- All custom spells created for Tirvandor
-- Ley line magic system
-- All Tirvandor-specific magic items
+### Names of Tirvandor Game Elements
+- The names of all custom subclasses created for Tirvandor
+- The names of all custom spells created for Tirvandor
+- The name "ley line magic" and its descriptive text
+- The names and descriptions of all Tirvandor-specific magic items
 
 ### Creative Elements
 - All artwork, maps, and illustrations included in this work
@@ -9285,9 +9285,11 @@ If any provision of this License is held to be unenforceable, such provision sha
 
 ### 15. Copyright Notice
 
-**Open Game License v 1.0a** © 2000, Wizards of the Coast, Inc.
+**Open Game License v 1.0a** Copyright 2000, Wizards of the Coast, LLC.
 
-**System Reference Document 5.1** © 2016, Wizards of the Coast, Inc.; Authors Mike Mearls, Jeremy Crawford, Chris Perkins, Rodney Thompson, Peter Lee, James Wyatt, Robert J. Schwalb, Bruce R. Cordell, Chris Sims, and Steve Townshend, based on original material by E. Gary Gygax and Dave Arneson.
+**System Reference Document 5.1** Copyright 2016, Wizards of the Coast, Inc.; Authors Mike Mearls, Jeremy Crawford, Chris Perkins, Rodney Thompson, Peter Lee, James Wyatt, Robert J. Schwalb, Bruce R. Cordell, Chris Sims, and Steve Townshend, based on original material by E. Gary Gygax and Dave Arneson.
+
+**Tirvandor Player's Guide** Copyright 2026, Janky Games LLC; Author Jason Scheponik.
 
 ## End of License
 
