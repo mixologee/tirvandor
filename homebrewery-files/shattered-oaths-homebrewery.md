@@ -134,13 +134,15 @@ ___
 
 ![so_banner](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/banners/tirvandor-banner-shattered-oaths.png){position:absolute,top:200px,left:12.5px,width:100%}
 
-{{padding-top:465px}}
+{{padding-top:415px}}
 
 #### Copyright & Attribution
 
 **Tirvandor Shattered Oaths Campaign Guide** ::
 
-Copyright © 2025 Jason "Mixologee" Scheponik. All rights reserved.
+Copyright © 2026 Janky Games LLC. All rights reserved.
+
+Author: Jason Scheponik. Published by Janky Games LLC. First printing.
 
 All original content including world lore, characters, locations, storylines, and artwork are the exclusive property of the author.
 
@@ -152,7 +154,7 @@ The SRD 5.1 is available at https://dnd.wizards.com/resources/systems-reference-
 
 #### Product Identity
 
-The following are designated as Product Identity: Tirvandor, all proper names of characters, locations, organizations, and factions; all storylines, plots, and narrative elements; all original artwork and maps; the Seven Ascended concept; the Seven Bound Ancients concept; all original magic items; the Worldrend event and timeline; all campaign content.
+The following are designated as Product Identity: Tirvandor, Shattered Oaths, and Blood & Coin as product and product line names; the Janky Games LLC name and logo; all proper names of characters, locations, organizations, and factions; all storylines, plots, and narrative elements; all original artwork and maps; the Seven Ascended concept; the Seven Bound Ancients concept; the names and descriptions of all original magic items; the Worldrend event and timeline; and all campaign content. The full designation appears in the Legal Notices at the back of this book and governs.
 
 {{skipCounting}}
 \page
@@ -1745,7 +1747,7 @@ If captured alive, Garrett breaks under questioning:
 **MERCHANT INVENTORY:** ::
 - Potions of Healing (50 gp each, has 6)
 - Antitoxin (50 gp, has 3)
-- Basic adventuring gear at PHB prices
+- Basic adventuring gear at standard prices
 - **Special:** Oil of Slipperiness (200 gp, only 1)
 - Can buy items from PCs at 50% value
 
@@ -3459,7 +3461,7 @@ All eighteen guards is 1,800 XP raw at the x2.5 multiplier for fifteen or more c
 **Party has several hours. Possible activities:** ::
 
 **Shopping:** ::
-- Major city has full PHB equipment list
+- Major city has the full standard equipment list
 - Potions of Healing (50 gp), Greater Healing (150 gp)
 - Scrolls available (up to 3rd level)
 - Can commission +1 weapons (300-500 gp, ready tomorrow)
@@ -3691,7 +3693,7 @@ All eighteen guards is 1,800 XP raw at the x2.5 multiplier for fifteen or more c
 *"I cannot fight beside you. But I can arm you with knowledge and tools. Take these."*
 **He gestures, and items appear on a pedestal:** ::
 
-1. **Amulet of Proof Against Detection and Location** (DMG item)
+1. **Amulet of Proof Against Detection and Location** (SRD 5.1)
    *"The Unbound can scry. This will hide you from their watchers. Wear it always."*
 
 2. **Scroll of Legend Lore**
@@ -3969,7 +3971,7 @@ If party has First Component, she examines it:
 *"I'm a wizard, specialized in abjuration and divination. Not great in direct combat, but I can shield us, detect magical traps, and identify what we find. Plus, I've read EXTENSIVELY about dragons. Academic knowledge counts, right?"* 
 }}
 
-**Stat Reference:** Use Mage stats (SRD) with +7 Arcana, +6 History, +5 Investigation or War Mage of Thandros (Tirvandor Monster Manual) as 5th level spellcaster.
+**Stat Reference:** Use Mage stats (SRD) with +7 Arcana, +6 History, +5 Investigation or War Mage of Thandros (Tirvandor Field Guide) as 5th level spellcaster.
 
 **Bonus Gift:** ::
 ::
@@ -4130,7 +4132,7 @@ Party must convince Kael this is worth risking death.
 *"I fight with Dragonpiercer and the bow, and with tactical planning. I won't charge a dragon head-on. That's suicide. But I can cover your escape, draw its attention if needed, and I know where to hit to hurt them most: Wings, eyes, throat. If the dragon wakes, I'll buy you time to run."* 
 }}
 
-**Stat Reference:** Use Master Hunter Kael Dragonsbane (Tirvandor DMG, CR 13) or, for a lighter chassis, Veteran (SRD, CR 3) with +8 Athletics, +6 Survival, +6 Perception. Add Dragon Slayer feature: +2d6 damage to dragons.
+**Stat Reference:** Use Master Hunter Kael Dragonsbane (Tirvandor GM Guide, CR 13) or, for a lighter chassis, Veteran (SRD, CR 3) with +8 Athletics, +6 Survival, +6 Perception. Add Dragon Slayer feature: +2d6 damage to dragons.
 
 **Special Equipment:** ::
 ::
@@ -4691,7 +4693,7 @@ If party has been particularly honorable and impressed her:
 - Healing and support magic
 - Prefers non-lethal solutions
 
-**Stat Reference:** Use **Archdruid Silvaris Oakenheart** of the Silverwood Circle (Tirvandor DMG), CR 15, or **Archdruid** stats (SRD) at CR 12 as a downscale (but won't fight dragon directly)
+**Stat Reference:** Use **Archdruid Silvaris Oakenheart** of the Silverwood Circle (Tirvandor GM Guide), CR 15, or **Archdruid** stats (SRD) at CR 12 as a downscale (but won't fight dragon directly)
 
 **Staff of the Woodlands:** ::
 ::
@@ -4699,7 +4701,7 @@ If party has been particularly honorable and impressed her:
 *"This staff has served me for three centuries. But I sense you'll need it more than I do. It grants power over plants, animals, and earth. Use it to protect nature, not destroy it."* 
 }}
 
-**Gives:** **Staff of the Woodlands** (DMG magic item - powerful druid staff)
+**Gives:** **Staff of the Woodlands** (SRD 5.1 magic item - powerful druid staff)
 
 **Catalysts for Ritual:** ::
 ::
@@ -5238,7 +5240,7 @@ ___
 
 ***Wakes If.*** :: Any loud noise within the chamber, any damage dealt to him, or any creature that ends its turn within 10 feet of his head. Each trigger calls for a DC 13 Perception check by the dragon (DC 15 if the crystal pillar cracks). On a success he wakes. While Silvaris's Ritual of Eternal Dreaming is active, he does not wake at all.
 
-***If Awakened.*** Dragon Infernalix (Tirvandor DMG) or Full Ancient Red Dragon Stats (SRD)
+***If Awakened.*** Dragon Infernalix (Tirvandor GM Guide) or Full Ancient Red Dragon Stats (SRD)
 - Frightful Presence (DC 21, 120-foot radius)
 - Fire Breath (90-foot cone, DC 24 Dex, 91/26d6 fire)
 - Legendary Actions (3 per round)
@@ -6925,7 +6927,7 @@ Forty-three years ago the drowned tomb took in new dead. When Prince Aldric mass
 
 **Hidden Treasure (Investigation DC 16):** ::
 - **Beneath fountain** (if glyph bypassed)
-- **Necklace of Adaptation** (DMG item, breathe in any environment)
+- **Necklace of Adaptation** (SRD 5.1, breathe in any environment)
 - Worth 1,200 gp
 - Also 8 pearls (100 gp each)
 
@@ -7071,7 +7073,7 @@ Before disturbing them:
 **Nereus's Help (If Earned):** ::
 - Tells Component location (GM10)
 - Warns about traps (GM9)
-- Gives magical book: **Manual of Quickness of Action** (DMG item, +2 Dex after reading)
+- Gives magical book: **Manual of Quickness of Action** (SRD 5.1, +2 Dex after reading)
 - Will warn if Unbound approach
 
 **If Wrong Answer or Attacked:** ::
@@ -7611,7 +7613,7 @@ If party honored the Deepwaters:
 - **Third Component** (plot critical)
 - **Deepwater Ancestral Blade** (+2 longsword, *Frost Brand* properties)
 - **Crown of the Depths** (legendary, grants water breathing, swim speed 60 ft., advantage on Charisma checks underwater)
-- **Treasure Hoard:** 10,000 gp, 2d4 gems (1,000 gp each), 2d4 magic items (roll on DMG tables)
+- **Treasure Hoard:** 10,000 gp, 2d4 gems (1,000 gp each), 2d4 magic items (roll on the treasure tables in the SRD 5.1)
 
 **XP:** 5,900 XP (Spirit) + 8,000 XP (escape) ::
 
@@ -9519,7 +9521,9 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 *And you tell them truth: "We didn't save the world. We gave it a chance to save itself. We told it what had been done to the Blackwoods and the Keepers, and then we got out of its way. The world did the rest."*
 }}
 
+{{description,note
 *"Can we do that too?" they ask, eager, idealistic.* ::
+}}
 
 {{description,note
 *You smile. "Yes. That's what heroes do. Go. Find your own campaign. Create your own legends. The world always needs more truth-seekers."*
@@ -10550,7 +10554,7 @@ ___
 }}
 :
 {{wide
-**Fire genasi with genuine prophetic visions. Believes fire will purify world.**
+**Fire genasi with genuine prophetic visions. Believes fire will purify the world.**
 }}
 :
 {{monster,frame,wide
@@ -10614,7 +10618,7 @@ ___
 {{footnote Appendix A: Campaign NPCs}}
 \page
 
-## Villain Necromancer Glacius
+## Necromancer Glacius
 **"Cold preserves. Cold perfects. Death is warmth leaving."**
 
 ### Basic Information
@@ -10641,7 +10645,7 @@ Clinical, detached, views death as simple thermodynamics. Genuinely believes col
 - A noble family wants their ancestor "unfrozen" from his collection
 - He holds knowledge about pre-Worldrend frost giants that others desperately need
 
-## Villain Necromancer Kestra
+## Necromancer Kestra
 **"Blood is life. I simply... redistribute it."**
 
 ### Basic Information
@@ -10670,7 +10674,7 @@ Seductive, hungry, every word drips with barely contained appetite. Views mortal
 - A blood plague spreading through a city bears her signature
 - She's captured someone important and is conducting "experiments"
 
-## Villain Necromancer Mortis
+## Necromancer Mortis
 **"Disease is nature's way. I merely accelerate the process."**
 
 ### Basic Information
@@ -10700,7 +10704,7 @@ Wheezing, punctuated by coughs, disturbingly friendly tone. Genuinely believes d
 - He wants samples from ancient tombs that may contain primordial diseases
 - A cure for a noble's child requires confronting him
 
-## Villain Necromancer Thraz
+## Necromancer Thraz
 **"I was buried a slave. I rose a king."**
 
 ### Basic Information
@@ -10729,7 +10733,7 @@ Rattling, commanding, speaks of liberation through undeath. Sees himself as revo
 - A descendant of his former master seeks to destroy him, or negotiate
 - He knows the location of a buried treasure from slave rebellion days
 
-## Villain Necromancer Varis
+## Necromancer Varis
 **"The living waste life. The dead serve purpose."**
 
 ### Basic Information
@@ -12121,15 +12125,15 @@ If you want them in a single shared world, settle two things before either table
 - **Elder Thom Oakheart** (Human, CR 1/4) - Village elder, quest giver, lost nephew to cult
 - **Tilda Applecross** (Halfling, 67, CR 0) - Innkeeper of The Broken Wheel, Silverpine; information source, safe haven
 - **Alden Quickbarrow** (Halfling, CR 1/4) - Merchant, comic relief, business opportunity
-- **Captain Lyra Swiftwind** (Half-Elf, CR 11 in the DMG; CR 5 ally block in Appendix C) - Watch captain, law enforcement ally
+- **Captain Lyra Swiftwind** (Half-Elf, CR 11 in the GM Guide; CR 5 ally block in Appendix C) - Watch captain, law enforcement ally
 - **Garrett the Mason** (Human, CR 2) - Turned cultist, provides testimony if spared
 
 ### Act II - Allies & Truth
 - **Professor Miranda Questseeker** (Human, CR 9) - Scholar, provides historical context
-- **Kael Dragonsbane** (Human, CR 13 in the DMG; CR 7 ally block in Appendix C) - Hunter, combat ally, dragon expert
-- **Captain Thalia Lightbringer** (Human, CR 11 in the DMG; CR 8 ally block in Appendix C) - Paladin, moral compass
-- **Sage Cornelius the Elder** (Human, CR 10 in the DMG; CR 6 ally block in Appendix C) - Elderly wizard, magical support
-- **Archdruid Silvaris Oakenheart** (Silverwood Circle) (Elf, 412, CR 15 in the DMG; CR 8 ally block in Appendix C) - Nature ally, healing support
+- **Kael Dragonsbane** (Human, CR 13 in the GM Guide; CR 7 ally block in Appendix C) - Hunter, combat ally, dragon expert
+- **Captain Thalia Lightbringer** (Human, CR 11 in the GM Guide; CR 8 ally block in Appendix C) - Paladin, moral compass
+- **Sage Cornelius the Elder** (Human, CR 10 in the GM Guide; CR 6 ally block in Appendix C) - Elderly wizard, magical support
+- **Archdruid Silvaris Oakenheart** (Silverwood Circle) (Elf, 412, CR 15 in the GM Guide; CR 8 ally block in Appendix C) - Nature ally, healing support
 - **Lord Shadows - First Encounter** (Human, CR 14) - Antagonist revealed, complex motivations
 
 ### Act III - Final Conflict
@@ -12455,7 +12459,7 @@ If you want them in a single shared world, settle two things before either table
 
 Use these for richer interactions in Silverpine and academy-adjacent areas. Each includes full dialogue, multiple resolution paths, and consequences.
 
-### 1. THE FAILED EXPERIMENT
+### 1. The Failed Experiment
 
 ##### Read Aloud:
 ::
@@ -12510,7 +12514,7 @@ Use these for richer interactions in Silverpine and academy-adjacent areas. Each
 - Academy reputation: "Helped with magical incident"
 - Lying successfully = minor corruption (party covered up negligence)
 
-### 2. THE FORBIDDEN BOOK
+### 2. The Forbidden Book
 
 ##### Read Aloud:
 ::
@@ -12574,7 +12578,7 @@ Use these for richer interactions in Silverpine and academy-adjacent areas. Each
 {{footnote Appendix D: DM Quick Reference}}
 \page
 
-### 3. THE UNBOUND RECRUITER
+### 3. The Unbound Recruiter
 
 ##### Read Aloud:
 ::
@@ -12638,7 +12642,7 @@ Use these for richer interactions in Silverpine and academy-adjacent areas. Each
 - Information gained is genuine (confirms Blackwood innocence claims)
 - How party treats Sister Solace reflects their moral compass
 
-### 4. THE ACCUSATION
+### 4. The Accusation
 
 ##### Read Aloud:
 ::
@@ -12695,7 +12699,7 @@ Use these for richer interactions in Silverpine and academy-adjacent areas. Each
 - Widow Maren as contact OR enemy
 - Crowd's memory shapes local reputation
 
-### 5. THE MAGICAL MALFUNCTION
+### 5. The Magical Malfunction
 
 ##### Read Aloud:
 ::
@@ -12758,7 +12762,7 @@ Use these for richer interactions in Silverpine and academy-adjacent areas. Each
 - Academy may approach party about what they experienced
 - Minor fame: "Survived a wild magic surge"
 
-### 6. THE DYING MESSENGER
+### 6. The Dying Messenger
 
 ##### Read Aloud:
 ::
@@ -12945,7 +12949,7 @@ Use these for richer interactions in Silverpine and academy-adjacent areas. Each
 
 ## NPC Stat Block Quick Reference
 
-**Note:** These are simplified "ally support" stat blocks optimized for quick reference during play. For full stat blocks with complete abilities, backgrounds, and plot hooks, see the Dungeon Master's Guide. Some NPCs have higher CR versions in the DMG representing their full power, and the CRs here reflect their effectiveness as party allies: Kael Dragonsbane is CR 13 there, Captain Thalia Lightbringer CR 11, Sage Cornelius the Elder CR 10, Archdruid Silvaris Oakenheart of the Silverwood Circle CR 15, and Captain Lyra Swiftwind CR 11. Lyra in particular is CR 11 in the DMG as a Fighter 10 / Rogue 3; the CR 5 block below is her holding back inside city limits with a watch detachment at her back, and Act I is priced on it. Where the body of the campaign quotes a DMG CR it says so. ::
+**Note:** These are simplified "ally support" stat blocks optimized for quick reference during play. For full stat blocks with complete abilities, backgrounds, and plot hooks, see the GM Guide. Some NPCs have higher CR versions in the GM Guide representing their full power, and the CRs here reflect their effectiveness as party allies: Kael Dragonsbane is CR 13 there, Captain Thalia Lightbringer CR 11, Sage Cornelius the Elder CR 10, Archdruid Silvaris Oakenheart of the Silverwood Circle CR 15, and Captain Lyra Swiftwind CR 11. Lyra in particular is CR 11 in the GM Guide as a Fighter 10 / Rogue 3; the CR 5 block below is her holding back inside city limits with a watch detachment at her back, and Act I is priced on it. Where the body of the campaign quotes a GM Guide CR it says so. ::
 
 {{pageNumber,auto}}
 {{footnote Appendix D: DM Quick Reference}}
@@ -13401,7 +13405,7 @@ Use these for richer interactions in Silverpine and academy-adjacent areas. Each
 
 ## Player Handout: Silverpine Rumors
 
-![parchment](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/decorative/tirvandor-decorative-quote-box.png){position:absolute,top:100px,left:-150px,height:800px,width:1100px}
+![parchment](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/decorative/tirvandor-decorative-quote-box.png){position:absolute,top:100px,left:-100px,height:800px,width:1100px}
 
 *Give this to players during Quest 1.1*
 {{padding-top:250px}}
@@ -15014,7 +15018,7 @@ She carries her uncle Aldric's legacy: his copies of the journals, his network c
 {{footnote Appendix G: Campaign-Specific NPCs}}
 \page
 
-{{index,wide,columns:4;
+{{index,wide,columns:3;
 ##### Index
 
 - The Aethorian Harmony
@@ -15207,40 +15211,43 @@ She carries her uncle Aldric's legacy: his copies of the journals, his network c
 
 ## Copyright Notice
 
-**TIRVANDOR: Shattered Oaths Campaign Guide**
+**Shattered Oaths: Campaign Guide**
 
-© 2025 Jason "Mixologee" Scheponik. All rights reserved.
+Copyright © 2026 Janky Games LLC. All rights reserved.
 
-This work contains original content created for the Tirvandor campaign setting. All original game mechanics, world lore, character names, place names, organization names, plot elements, and other creative content specific to Tirvandor are the intellectual property of Mixologee and are designated as Product Identity under the terms of the Open Game License v1.0a.
+Author: Jason Scheponik. Published by Janky Games LLC.
+
+This work contains original content created for the Tirvandor campaign setting. All world lore, character names, place names, organization names, plot elements, artwork, and other creative content specific to Tirvandor are the intellectual property of Janky Games LLC and are designated as Product Identity under the terms of the Open Game License v1.0a, as set out below.
 
 ---
 
 ## System Reference Document Attribution
 
-This work includes material from the **System Reference Document 5.1 ("SRD 5.1")** by Wizards of the Coast LLC. The SRD 5.1 is used under the terms of the **Open Game License version 1.0a**, reproduced in full below.
+This work includes material from the **System Reference Document 5.1 ("SRD 5.1")** by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the **Open Game License version 1.0a**, reproduced in full below.
 
 This product is compatible with fifth edition.
 
-Portions of this work that are derived from the SRD 5.1 are used under the terms of that license.
+Portions of this work that are derived from the SRD 5.1 are used under the terms of that Open Game License.
 
 ---
 
 ## Product Identity
 
-The following are designated as Product Identity under the Open Game License v1.0a and are not Open Game Content:
+The following are designated as Product Identity under Section 1(e) of the Open Game License v1.0a and are not Open Game Content. No portion of this material may be reproduced in any form without written permission.
+
+### Names & Marks
+- The product and product line names Tirvandor, Shattered Oaths, and Blood & Coin
+- The Janky Games LLC name, logo, and trade dress
 
 ### World Elements
 - The name "Tirvandor" and all references to the Tirvandor campaign setting
-- All proper names of locations, including but not limited to: Kaer Thandros, Goldreach, Silverpine, Aethermere, the Sundering Sea, the Contested Lands, Ironhold, and all settlement names
+- All proper names of locations, including Kaer Thandros, Goldreach, Silverpine, Aethermere, the Sundering Sea, the Contested Lands, Ironhold, and all settlement names
 - All proper names of regions: Thaldros, Aethoria, and their subdivisions
 
 \column
 
 ### Organizations & Factions
-- The Iron Guild
-- The Thornwood Syndicate
-- The Silver Circle
-- The Iron Legion
+- The Iron Guild, The Unbound, The Shadow Syndicate, The Thornwood Syndicate, The Silver Circle, The Iron Legion
 - All other faction names and organizational structures specific to Tirvandor
 
 ### Characters & Deities
@@ -15249,15 +15256,13 @@ The following are designated as Product Identity under the Open Game License v1.
 - All deity names, domains, and mythologies specific to Tirvandor
 
 ### Historical Events
-- The Worldrend
-- The Age of Strife and the Age of Recovery
-- All timeline events and historical narratives specific to Tirvandor
+- The Worldrend and the Second Worldrend
+- The Liberation of Aethoria
+- All era names, timeline events and historical narratives specific to Tirvandor
 
-### Game Mechanics (Tirvandor-Specific)
-- All custom subclasses created for Tirvandor
-- All custom spells created for Tirvandor
-- Ley line magic system
-- All Tirvandor-specific magic items
+### Names of Tirvandor Game Elements
+- The names of all custom subclasses, spells, creatures, and magic items created for Tirvandor
+- The name "ley line magic" and its descriptive text
 
 ### Creative Elements
 - All artwork, maps, and illustrations included in this work
@@ -15270,14 +15275,13 @@ The following are designated as Product Identity under the Open Game License v1.
 
 ## Open Game Content
 
-All game mechanics derived from the SRD 5.1, including but not limited to:
+The following is designated as Open Game Content under Section 1(d) of the Open Game License v1.0a: all game mechanics and statistics in this work, whether derived from the SRD 5.1 or original to Tirvandor, including but not limited to:
 - Core character creation rules
-- Standard race mechanics (ability score increases, traits)
-- Standard class mechanics (hit points, proficiencies, class features)
-- Equipment statistics
-- Spell mechanics and descriptions from the SRD
-- Condition descriptions
-- Combat and skill check rules
+- Standard race and class mechanics (ability score increases, traits, hit points, proficiencies, class features)
+- The rules content of all Tirvandor subclasses, spells, backgrounds, creatures, and magic items
+- Equipment statistics, spell mechanics, condition descriptions, combat and skill check rules
+
+The **names** of those elements, and all accompanying descriptive, narrative, and flavor text, are Product Identity as designated above and are not Open Game Content.
 
 These elements are Open Game Content as defined by the Open Game License v1.0a, reproduced below.
 
@@ -15363,9 +15367,11 @@ If any provision of this License is held to be unenforceable, such provision sha
 
 ### 15. Copyright Notice
 
-**Open Game License v 1.0a** © 2000, Wizards of the Coast, Inc.
+**Open Game License v 1.0a** Copyright 2000, Wizards of the Coast, LLC.
 
-**System Reference Document 5.1** © 2016, Wizards of the Coast, Inc.; Authors Mike Mearls, Jeremy Crawford, Chris Perkins, Rodney Thompson, Peter Lee, James Wyatt, Robert J. Schwalb, Bruce R. Cordell, Chris Sims, and Steve Townshend, based on original material by E. Gary Gygax and Dave Arneson.
+**System Reference Document 5.1** Copyright 2016, Wizards of the Coast, Inc.; Authors Mike Mearls, Jeremy Crawford, Chris Perkins, Rodney Thompson, Peter Lee, James Wyatt, Robert J. Schwalb, Bruce R. Cordell, Chris Sims, and Steve Townshend, based on original material by E. Gary Gygax and Dave Arneson.
+
+**Shattered Oaths: Campaign Guide** Copyright 2026, Janky Games LLC; Author Jason Scheponik.
 
 ## End of License
 
