@@ -2758,10 +2758,11 @@ Cassiel is **non-hostile** unless attacked. He believes the party is new Unbound
 :
 *(His expression shifts from scholarly excitement to betrayal)* *"No! I won't let you perpetuate the lie! History demands truth! The Blackwoods deserve vindication!"* ::
 
-**Persuasion DC 16 (Trying to Reason):** *"You're right about the injustice. But vengeance won't fix it. Help us find a peaceful solution."* ::
 {{pageNumber,auto}}
 {{footnote Act I: Shadows in Silverpine}}
 \page
+
+**Persuasion DC 16 (Trying to Reason):** *"You're right about the injustice. But vengeance won't fix it. Help us find a peaceful solution."* ::
 
 **Success Response:** *"Peaceful? PEACEFUL?! A man lost his entire family! For forty-three years, he's been branded a traitor's son! And you want peace? How? Who will restore his name? Who will punish the king who murdered innocents?"* ::
 
@@ -2856,7 +2857,6 @@ ___
 {{footnote Act I: Shadows in Silverpine}}
 \page
 
-
 *"The vault guardians will respond to that password: it was Lord Aldric Blackwood's code phrase. If you speak it, the wraiths won't attack immediately. You'll have a chance to talk to whoever holds the vault. Please... help him find justice without becoming what destroyed his family."* ::
 
 
@@ -2867,7 +2867,7 @@ ___
 - **Blackwood Family History** tome (worth 200 gp, contains valuable lore)
 - **Research Notes** (prove conspiracy theory has merit)
 - 90 gp
-\column
+
 **KNOWLEDGE GAINED:** ::
 - Full context of Blackwood tragedy
 - World-Splitter mechanics (five components)
@@ -2879,12 +2879,6 @@ ___
 
 
 **DM NOTE:** This is a key RP moment. If handled well, it adds moral complexity to the campaign. Cassiel isn't evil: he's a scholar who discovered a genuine historical injustice and wants to correct it. His methods are questionable, but his cause has merit. This should make the party think.
-
-<div class="cvr-img-bottom">![The Unbound Vault](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/scenes/tirvandor-scene-unbound-vault.png){width:100%}</div>
-
-{{pageNumber,auto}}
-{{footnote Act I: Shadows in Silverpine}}
-\page
 
 #### R6: The Descending Stair
 
@@ -2923,6 +2917,10 @@ Four CR 5 Wraiths are 7,200 XP against a Deadly threshold of 2,000 for four 4th-
 
 **XP (if wraiths fought):** 7,200 XP. **XP for clearing the room without fighting: the same 7,200.** Escape is the intended win here and it should pay like one
 
+{{pageNumber,auto}}
+{{footnote Act I: Shadows in Silverpine}}
+\page
+
 #### R8: The Vault of First Sorrow
 
 **Description:** Octagonal chamber with ancient runic circles. Center displays case (broken) where artifact piece was kept. Fresh footprints lead to it.
@@ -2958,10 +2956,31 @@ ___
 **Protection** :: If ally within 5 ft. is attacked, impose disadvantage on attack roll.
 }}
 
+**Tactics:** ::
+- Champions form defensive line while Malthus fights aggressively
+- Malthus uses *Command* to coordinate attacks
+- If reduced to 30 HP, Malthus drinks a *Potion of Invisibility* and retreats
+- Champions fight to death to cover his escape
+
+**Revelation:** The **First Component** - a fist-sized fragment of crystallized void that drinks the light around it and is cold to hold - sits in an iron case at Malthus's feet. He cannot carry it out while the Champions hold the line; if he flees, it stays.
+
+**If Malthus Escapes:** He shouts: *"You're too late! Lord Shadows has two components already! The Worldrend comes!"* (This is a lie - he only has this one)
+
+**If Malthus Captured:** He reveals:
+- This is the first of five World-Splitter components (the Shadow Shard)
+- Lord Shadows plans to gather them all
+- Second component (Flame Heart) is in the Goldshore Keeper vaults beneath Kaer Thandros, near where Dragon Infernalix sleeps
+- Third component (Void Fragment) lies with drowned House Deepwater
+- Fourth component (Stone Crown) remains with the Crown of Thaldros
+- Fifth component (Storm Eye) is held by the Aethorian Harmony
+- Once all five are reunited and activated, they trigger the Second Worldrend
+- House Blackwood was innocent - framed because they tried to protect these components
+
+<div class="col-img">![malthus_voidcaller](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/npcs/villain-malthus-voidcaller.jpg){width:325px}</div>
+
 {{pageNumber,auto}}
 {{footnote Act I: Shadows in Silverpine}}
 \page
-
 {{monster,frame
 ## Captain Malthus Voidcaller (Scaled)
 *Medium humanoid (human), lawful evil*
@@ -2998,30 +3017,6 @@ Malthus can take 2 legendary actions, one at a time at the end of another creatu
 }}
 
 
-**Tactics:** ::
-- Champions form defensive line while Malthus fights aggressively
-- Malthus uses *Command* to coordinate attacks
-- If reduced to 30 HP, Malthus drinks a *Potion of Invisibility* and retreats
-- Champions fight to death to cover his escape
-
-**Revelation:** The **First Component** - a fist-sized fragment of crystallized void that drinks the light around it and is cold to hold - sits in an iron case at Malthus's feet. He cannot carry it out while the Champions hold the line; if he flees, it stays.
-
-**If Malthus Escapes:** He shouts: *"You're too late! Lord Shadows has two components already! The Worldrend comes!"* (This is a lie - he only has this one)
-
-**If Malthus Captured:** He reveals:
-- This is the first of five World-Splitter components (the Shadow Shard)
-- Lord Shadows plans to gather them all
-- Second component (Flame Heart) is in the Goldshore Keeper vaults beneath Kaer Thandros, near where Dragon Infernalix sleeps
-- Third component (Void Fragment) lies with drowned House Deepwater
-- Fourth component (Stone Crown) remains with the Crown of Thaldros
-- Fifth component (Storm Eye) is held by the Aethorian Harmony
-- Once all five are reunited and activated, they trigger the Second Worldrend
-- House Blackwood was innocent - framed because they tried to protect these components
-
-
-<div class="col-img">![malthus_voidcaller](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/npcs/villain-malthus-voidcaller.jpg){width:325px}</div>
-
-
 **Loot:** ::
 - **First Component** (the Shadow Shard - plot item, cannot be destroyed by normal means)
 - **+1 Plate Armor** (Malthus's armor, only if he is captured)
@@ -3030,10 +3025,6 @@ Malthus can take 2 legendary actions, one at a time at the end of another creatu
 - **Unbound Battle Plans** (details about recruitment and operations)
 - **Letter from Lord Shadows** (see below)
 - 300 gp worth of gems
-
-{{pageNumber,auto}}
-{{footnote Act I: Shadows in Silverpine}}
-\page
 
 **Letter from Lord Shadows:** ::
 *"Captain Voidcaller, you have served me well. Hold the First Component at Raven's Keep until I send for it. With this piece, we prove the Blackwoods were guardians, not traitors. But proof means nothing without power. We shall remake this corrupt world. The kingdoms will fall. The Worldrend will come. And my family will be vindicated. - C.B."*
@@ -3063,7 +3054,7 @@ Malthus can take 2 legendary actions, one at a time at the end of another creatu
 - Unbound operations disrupted temporarily
 - News spreads of heroes' deeds
 - Attracts attention of powerful NPCs
-\column
+
 #### Transition to Act II
 
 Several factions reach out to heroes:
@@ -3181,7 +3172,7 @@ Party is resting at an inn in Silverpine, back from the Keep.
 - Symbol is a defunct academic order's insignia (very old knowledge)
 
 **Arcana DC 16 (Analyzing Seal):** *"This symbol belonged to the Order of the Unveiled Truth, an order of scholars dedicated to preserving hidden knowledge. They were supposedly disbanded generations ago, but this suggests they may still exist in secret."* ::
-\column
+
 **History DC 17 (Recognizing Significance):** *"The Order of the Unveiled Truth was legendary for preserving forbidden histories. They maintained the Black Archives: secret libraries containing knowledge deemed 'too dangerous' for the public. If this writer has access to a Black Archive, they could show you things the kingdoms have tried to erase."* ::
 
 **Insight DC 13 (Reading Intent):** ::
@@ -3533,7 +3524,7 @@ All eighteen guards is 1,800 XP raw at the x2.5 multiplier for fifteen or more c
 {{description,note
 *In the chamber's center floats a figure, a man, transparent as morning mist, dressed in robes that haven't been worn in living memory. His eyes glow with spectral light, and his presence fills the room with weight, gravitas, and sorrow. When he speaks, his voice echoes from everywhere and nowhere.*
 }}
-\column
+
 **NPC REVEAL: HIGH MAGE ARCTURUS**
 
 **Appearance:** ::
@@ -3671,7 +3662,6 @@ All eighteen guards is 1,800 XP raw at the x2.5 multiplier for fifteen or more c
 **"What should we do?"** ::
 :
 *"That's your choice. I can only show you truth. I cannot make your decisions. But know this: The Unbound plan to wake Dragon Infernalix within seven days. They've recruited fire cultists who can survive dragonfire. They'll take the Second Component by force. Once Lord Shadows has two Components, finding the third becomes his obsession. The odds of Second Worldrend increase exponentially."*
-
 
 **GIFTS FROM ARCTURUS:** ::
 :
@@ -3851,7 +3841,7 @@ Party needs access to teleportation circle. Options:
 - Cost: 500 gp for two-way portal
 - **Persuasion DC 14:** Reduce to 300 gp (academic emergency)
 - Letter from Arcturus impresses Vaskin: *"By the Veil... Arcturus wrote to you? He kept a carrel on the third gallery, and he writes to no one. This is unprecedented!"*
-\column
+
 **Alternative - Travel by Road:** ::
 - Cost: 50 gp per person (mounts and provisions)
 - Time: 4 days each direction (8 days total - TOO LONG)
@@ -3888,15 +3878,15 @@ Party needs access to teleportation circle. Options:
 *"If you're campus security, I have permission. If you're not campus security, tell them I have permission. Either way, I'm busy discovering whether Pre-Worldrend artificers understood quantum magical matrices, which is VASTLY more important than arbitrary rules about 'forbidden' knowledge..."* 
 }}
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **When She Finally Looks:** ::
 
 {{description,note
 *"Oh. You're not security. You're... armed. Heavily armed. In an academic library. That's either wonderfully bold or spectacularly stupid. I'm Professor Miranda Questseeker, Department of Ancient Mysteries and Probably-Shouldn't-Touch-This. You're clearly here about something dangerous. Tell me it's something dangerous. I haven't had proper excitement since that lich incident last year!"* 
 }}
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **PERSONALITY NOTES:** ::
 
@@ -3978,17 +3968,16 @@ If party has First Component, she examines it:
 **DEPARTURE:** ::
 
 *"Let me grab my travel bag. And these books. And this artifact detector. And maybe this emergency teleportation stone. Oh, and snacks! Academic fieldwork is always better with snacks!"* ::
----
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
 
 **MIRANDA RECRUITED:** ::
 - **Time Spent:** 2 days by teleportation circle (1 out, 1 back), or 8 days by road. Kael is in the same city; recruiting both on one trip costs no extra days
 - **Cost:** 1,500 gp (amulet components)
 - **Benefits:** Dragon-Warding Amulets (4x), Potions of Fire Resistance (3x), Wizard support (CR 9), Artifact expertise
 - **Drawback:** Talks constantly, may get distracted by cool magic
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 ### Ally Option B: Master Hunter Kael Dragonsbane
 
@@ -4030,7 +4019,7 @@ Use the Library's circle (see Miranda) or ride.
 - Weathered and scarred, burn on left arm, muscular, practical clothing
 - Dragonpiercer at his hip, the dragonbone bow across his back, both always within reach
 - The one eye he has left is steel-gray and misses nothing
-\column
+
 **Kael's Greeting (Neutral):** ::
 ::
 {{description,note
@@ -4065,6 +4054,10 @@ Party must convince Kael this is worth risking death.
 
 **Intimidation DC 16 (Demanding Help):** *"You're Kael Dragonsbane. Prove you earned that name."* ::
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **Kael's Response:** ::
 ::
 {{description,note
@@ -4074,10 +4067,6 @@ Party must convince Kael this is worth risking death.
 
 *"But you're right. If there's a dragon threatening people, I'll help. That's what I do."* ::
 }}
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **KAEL'S STORY (If Asked):** ::
 
@@ -4112,7 +4101,7 @@ Party must convince Kael this is worth risking death.
 {{description,note
 *"Reds are the most dangerous chromatic dragons. Fire breath that melts stone, physical might that crushes armor, frightful presence that breaks minds. Weaknesses: Pride (they monologue), greed (distracted by treasure), and arrogance (underestimate humans)."* 
 }}
-
+\column
 **Combat Support:** ::
 ::
 {{description,note
@@ -4155,6 +4144,9 @@ Party must convince Kael this is worth risking death.
 - **Benefits:** Dragon Slaying Arrows (6x), Expert tactical advice, Master Hunter combat support (CR 13 NPC), Fire resistance potion, Willing sacrifice (will die to save party if needed)
 - **Drawback:** Haunted, pessimistic, has death wish
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
 
 ### Ally Option C: Captain Thalia Lightbringer
 
@@ -4162,10 +4154,6 @@ Party must convince Kael this is worth risking death.
 **Travel:** None (already in capital)  
 **Specialty:** Leadership, holy magic, military tactics, undead combat  
 **Personality:** Duty-bound, honorable, pragmatic paladin  
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **THE TEMPLE DISTRICT:** ::
 
@@ -4220,6 +4208,7 @@ Party must convince Kael this is worth risking death.
 
 *"Tell me you're stopping the cult. Tell me you're not looting royal treasure. Tell me this is about preventing catastrophe, not personal gain. If you can say that honestly, I'll provide support."* 
 }}
+
 **Insight DC 13:** ::
 - She's LOOKING for an excuse to help
 - She knows the palace harbors secrets
@@ -4229,7 +4218,6 @@ Party must convince Kael this is worth risking death.
 **If Party is Honest:** ::
 :
 *"Good. I respect honesty. I'll provide four knights from my company, veterans, all of them. They'll follow your lead in combat. BUT. Any treasure you find belongs to the Crown. That's non-negotiable. We're servants of justice, not thieves. Agree to those terms?"* 
-
 
 **Negotiate Terms (Persuasion DC 14):** ::
 ::
@@ -4250,6 +4238,10 @@ Party must convince Kael this is worth risking death.
 *"Gods above. All right. New terms. The Component, you keep, I trust you more than I trust current nobility. But any gold, gems, mundane treasure. That stays with the Crown. My knights need to be able to say we weren't looting. Acceptable?"*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **Intimidation DC 16 (Demanding Support):** 
 :
 *"The fate of the world is at stake. Help us or get out of our way."* 
@@ -4259,10 +4251,6 @@ Party must convince Kael this is worth risking death.
 {{description,note
 *(Hand goes to sword hilt. Other paladins notice, hands moving to weapons)*
 }}
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 {{description,note
 *"I've fought demons, undead, and cultists. I'm not intimidated by adventurers with an attitude. If you want my help, ask RESPECTFULLY. If you want a fight, you'll get one. Choose wisely."* 
@@ -4299,12 +4287,14 @@ Party must convince Kael this is worth risking death.
 {{description,note
 *"Four knights from my command. Veterans, all of them. Trained in formation fighting, experienced with undead and demons. They'll follow your tactical lead during the operation, but they answer to ME. If you order them to do something dishonorable, they'll refuse. Understand?"* ::
 }}
+\column
+
 **Stat Reference:** 4 **Knights** (SRD stats, CR 3 each)
 - Heavily armored (AC 18)
 - Loyal and disciplined
 - Will hold ground or cover retreat
 - Follow orders (within reason)
-\column
+
 **Temple Resources:**  ::
 ::
 {{description,note
@@ -4342,6 +4332,10 @@ Party must convince Kael this is worth risking death.
 *"Good. Honor means something. I'll have my knights ready within the hour. And heroes? Thank you. It's rare to meet people willing to risk everything for others. Aethor's light guide you."* 
 }}
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **SPECIAL: Thalia's Personal Item**
 :
 If party has been particularly honorable and impressed her: 
@@ -4351,10 +4345,6 @@ If party has been particularly honorable and impressed her:
 }}
 :
 **Gift:** **Amulet of Protection from Evil** (advantage on saves vs fiends and undead, they have disadvantage on attacks against wearer)
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **THALIA RECRUITED:** ::
 - **Time Spent:** Immediate (local, no travel)
@@ -4379,6 +4369,8 @@ If party has been particularly honorable and impressed her:
 
 **Investigation DC 10 (Finding Cornelius):** ::
 - Ask local scholars: *"Cornelius? Oh, the old tunnel-rat? Check the Royal Archive's basement. He's always down there, muttering about 'Pre-Worldrend architectural anomalies' and 'proof of ancient passages.' Sweet old man, bit mad."*
+
+\column
 
 **MEETING CORNELIUS:** ::
 
@@ -4421,6 +4413,10 @@ If party has been particularly honorable and impressed her:
 *"DEEP PLACES! Oh, you're talking about the Pre-Worldrend foundations! Yes, yes, YESSS! I KNEW they were real! Everyone said I was mad! 'Cornelius, you're obsessed.' 'Cornelius, those passages were filled in centuries ago.' BUT I KNEW!"* 
 }}
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 {{description,note
 *(Starts frantically pulling out maps)*
 
@@ -4439,9 +4435,6 @@ If party has been particularly honorable and impressed her:
 {{description,note
 *(Goes very still. Very quiet. Very serious)*
 }}
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 {{description,note
 *"Infernalix. So. You know. Most people don't. The nobility denies it exists. But I've found references. Ancient texts. Geological surveys showing MASSIVE heat sources beneath the throne room. Seismic readings suggesting something BREATHING down there."* 
@@ -4481,7 +4474,7 @@ If party has been particularly honorable and impressed her:
 :
 *"Thank you. Thank you. You don't know what this means. Here. MAPS. So many maps. I'll show you EVERYTHING."* 
 }}
-\column
+
 **WHAT CORNELIUS OFFERS:** ::
 
 **Detailed Undercity Maps:** ::
@@ -4509,15 +4502,15 @@ If party has been particularly honorable and impressed her:
 
 **DM Note (canon):** The bargain Infernalix struck with King Thandris V in 1201 CR comes due in 1250 CR, three years from now; the world guide says only that "every Thandris will feel the call." If the Unbound rouse him early in this quest, he is waking angry and ahead of schedule, with his debt still owed. If you would rather keep the canon date, have the ritual fail and the dragon merely stir: the heist, the three-way fight and the collapse all still work.
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **Arcana DC 16 (Understanding This):** ::
 - Dragon is not bound at all. He sleeps by choice, under a bargain struck with Thandris V in 1201, and the debt comes due in 1250
 - Old wards help keep it drowsy, but it sleeps by choice
 - Loud noise can wake it, but wards help it stay drowsy
 - Damaging the wards would be VERY bad
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **Architectural Weak Points:** ::
 ::
@@ -4557,7 +4550,7 @@ If party has been particularly honorable and impressed her:
 - **Cost:** Must retrieve "The Accord of the Five" book from hoard (if present)
 - **Benefits:** Detailed undercity maps (advantage on Survival to navigate), Historical knowledge (architectural weak points), 2x Scroll of Greater Restoration, Knowledge of emergency exits
 - **Drawback:** Maps might be outdated, Bound Ancient ruins are unpredictable
-\column
+
 ### Ally Option E: Archdruid Silvaris Oakenheart
 
 **Location:** Silverwood, Old Oak Circle (2 days travel southwest)  
@@ -4590,6 +4583,10 @@ If party has been particularly honorable and impressed her:
 *You find the grove at sunset: a clearing where moonlight somehow penetrates the canopy regardless of the time of day. Stones form a perfect circle, each carved with flowing runes that seem to move when you're not looking directly at them. At the circle's center sits an elf who might be four hundred years old, or four thousand. Her hair is silver-green, like lichen on stone. Her eyes are deep green, like forest depths. She smiles as you approach, as if she has been expecting you for years.*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **MEETING ARCHDRUID SILVARIS:** ::
 
 **Silvaris's Greeting (Calm, Knowing):** ::
@@ -4602,9 +4599,6 @@ If party has been particularly honorable and impressed her:
 *"You've come because you face a sleeping dragon and a desperate choice. Violence or wisdom. Force or patience. The easy path or the right path. Which will you choose, I wonder?"* 
 }}
 
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **Insight DC 13:** ::
 - She knows more than she's saying
@@ -4638,6 +4632,7 @@ If party has been particularly honorable and impressed her:
 3. **Four catalysts** from nature (ancient oak acorn, moonlit water, earth from deep place, fire that burned for thousand years)
 4. **Your promise**: Do not harm the dragon
 }}
+\column
 **Insight DC 15:** ::
 - This is genuine offer, not trap
 - Silvaris truly CAN put dragon into deeper sleep
@@ -4668,8 +4663,6 @@ If party has been particularly honorable and impressed her:
 - Explain necessity of having option
 - **Success:** Silvaris reluctantly agrees to help WITHOUT oath, but is disappointed
 
----
-
 **WHAT SILVARIS OFFERS:** ::
 
 **Ritual of Eternal Dreaming:** ::
@@ -4683,6 +4676,10 @@ If party has been particularly honorable and impressed her:
 - Wildshape into powerful beasts
 - Healing and support magic
 - Prefers non-lethal solutions
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
 
 **Stat Reference:** Use **Archdruid Silvaris Oakenheart** of the Silverwood Circle (Tirvandor GM Guide), CR 15, or a CR 12 archdruid as a downscale (but won't fight dragon directly)
 
@@ -4699,11 +4696,6 @@ If party has been particularly honorable and impressed her:
 {{description,note
 *"I will gather three of the four catalysts. The fourth, fire that burned for thousand years, must come from the dragon's lair itself. Lava flows beneath the palace are Primordial in origin. Older than kingdoms. That will suffice."* 
 }}
-
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 
 **SILVARIS'S PHILOSOPHY:** ::
@@ -4732,7 +4724,7 @@ If party has been particularly honorable and impressed her:
 #### PARTY PREPARATION & SHOPPING
 
 After recruiting allies (or deciding not to), party has remaining time for preparation.
-
+\column
 **TIME MANAGEMENT:** ::
 
 **Example Timeline:** ::
@@ -4770,6 +4762,7 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 {{description,note
 *You spend the day preparing. Weapons sharpened. Armor repaired. Supplies purchased. Spells prepared. Allies briefed. Each of you knows this could be your last night. The dragon beneath the palace has slept for decades. Tomorrow, you'll either steal from it without waking... or you'll discover why ancient dragons are feared.*
 }}
+
 **Optional scenes:** ::
 - PC writes letter home (in case they die)
 - PC visits temple (pray/confess/seek blessing)
@@ -4784,6 +4777,10 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 - Each provides unique benefit
 - Balance combat, magic, and utility
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **Preparation Complete:** ::
 - Equipment purchased
 - Spells prepared
@@ -4794,8 +4791,6 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 
 **XP:** 3,000 XP (ally recruitment and preparation) ::
 
-
-
 **TRANSITION TO QUEST 2.3:** ::
 
 ##### Read Aloud:
@@ -4803,10 +4798,6 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 {{description,note
 *Night falls over Kaer Thandros. Above, nobles feast in the palace, unaware of the danger beneath their feet. Below, in ancient ruins older than memory, a dragon dreams. And you, heroes, fools, or something in between, prepare to descend into darkness, seeking an artifact that could save or damn the world. Tomorrow, you face Dragon Infernalix. Tonight, you rest. If you can.*
 }}
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 ### Quest 2.3: Into the Dragon's Maw (Level 7)
 
@@ -4830,7 +4821,7 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 #### DUNGEON OVERVIEW
 
 **Entry Point:** Old sewers beneath Royal Gardens (Arcturus's map, annotated by Cornelius if he joined, leads here)
-
+\column
 ##### Read Aloud (Entering the Undercity):
 ::
 {{description,note
@@ -4853,7 +4844,6 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 - **With Cornelius's maps:** Advantage on these Survival checks
 - **Without maps:** DC 15 Survival checks each hour or get lost
 
----
 
 #### D1: THE FURNACE GATES
 
@@ -4864,6 +4854,10 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 {{description,note
 *The passage opens into a massive antechamber carved from obsidian and basalt. At the far end stand the Furnace Gates: twin doors of bronze, each 40 feet tall, covered in reliefs of dragons devouring cities. Heat radiates from them like an open oven. Three massive locks seal the gates shut, each carved with different runes: flame, shadow, and blood. The air shimmers with ancient magic so powerful it makes your teeth ache.*
 }}
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
 
 **Perception DC 14:** ::
 - Notice scorch marks on floor (fire traps triggered before)
@@ -4890,11 +4884,6 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 
 **3. BLOOD LOCK (Requires Blackwood Blood):** ::
 - **Option A:** Use the Blackwood Signet Ring (from Arcturus)
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
-
 - **Option B:** Capture an Unbound cultist carrying stolen Blackwood relics (there are exactly two living Blackwoods, and neither is rank and file)
 - **Option C:** Thieves' Tools DC 20 (disadvantage, takes 10 minutes)
 - Keyhole shaped like a dagger
@@ -4913,7 +4902,7 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 - **DC 24 Dex save or take 10d6+40 force damage** (gates explode)
 - **50% chance to wake dragon immediately**
 - Unbound assault triggered early (hear explosion)
-
+\column
 **Brute Force (DC 30 Athletics):** ::
 - Effectively impossible
 - Even success causes loud noise (wake dragon)
@@ -4924,7 +4913,6 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 - Return with all three keys
 - Open gates quietly
 - Dragon remains asleep
-
 
 **ENCOUNTER IF KEYS OBTAINED:** ::
 
@@ -4943,7 +4931,7 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 {{description,note
 *This chamber was once a forge where gods and Primordials crafted weapons capable of killing immortals. The forge itself is a massive pit of molten stone (not lava, something OLDER than lava) that burns with temperatures that could melt adamantine. The heat is unbearable. Your skin feels like it's blistering just standing here. And circling the forge, drawn to its eternal flames, are three beings of living fire.*
 }}
-\column
+
 **Environmental Hazards:** ::
 
 **Extreme Heat:** ::
@@ -5313,16 +5301,16 @@ If party recruited Silvaris:
 - *Dimension Door* directly to pillar and back
 - Avoid physical contact with hoard entirely
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **OPTION E - BRUTE FORCE (Suicidal):** ::
 - Accept dragon will wake
 - Grab Component and RUN
 - Dragon pursues
 - Escape through city
 - Collateral damage: MASSIVE
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **IF DRAGON WAKES:** ::
 
@@ -5358,7 +5346,7 @@ If party recruited Silvaris:
 *Just as you grasp the Second Component, you hear VOICES. Chanting. The temperature drops despite the lava flows. Shadow magic floods the chamber from a different entrance. They're HERE. The Unbound have arrived.*
 }}
 
----
+\column
 
 **UNBOUND FORCES ENTER:** ::
 
@@ -5381,6 +5369,10 @@ Twelve enemies at seven and a half times Deadly is a room the party has to get o
 - **Round 4 clears the board:** the dragon's breath kills all 4 Champions outright, as written under Event 1. From that round on the party is fleeing a dragon, not fighting the Unbound
 - **If they stand and fight instead:** picking a fight with Corvus alone is 11,500 XP against a 6,800 threshold, and Sister Mortua at CR 11 is standing next to him. Picking one with the dragon is ENDING C, and the text says so. Neither is a bluff. Let the players hear the ceiling crack, then let them run
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **INTENDED OUTCOME: survive and withdraw. See the ESCAPE OPTIONS and RESOLUTION endings below.** ::
 
 {{note
@@ -5392,11 +5384,6 @@ Sister Mortua is not evil: she's been deceived. She believes The Unbound are rec
 
 **If Mortua Survives:** She becomes either a recurring enemy (in denial), a reluctant ally (accepting the truth), or a witness who can expose The Unbound (if captured).
 }}
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
-
 
 **LORD SHADOWS / CORVUS BLACKWOOD - UNMASKED:** ::
 
@@ -5431,7 +5418,7 @@ For the first time, party sees him without his mask.
 {{description,note
 *"From darkness we rise, by blood we endure, through shadows we claim what was stolen..."* 
 }}
-
+\column
 **Arcana DC 15:** ::
 - The cultists are casting a ritual
 - Purpose: Wake the dragon INTENTIONALLY
@@ -5481,6 +5468,10 @@ For the first time, party sees him without his mask.
 3. Survive
 4. Fire Cultists tank dragon breath (immune)
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **Party's Priority:** ::
 1. SURVIVE
 2. Escape with Component
@@ -5497,10 +5488,6 @@ For the first time, party sees him without his mask.
 - Party members (unless behind cover)
 - 4 Unbound Champions (not fire resistant - they DIE screaming)
 - Sister Mortua (her *Death Ward* holds, survives barely)
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
-
 - Lord Shadows (uses *Counterspell* on dragon's breath - DOESN'T WORK, takes damage)
 - Fire Cultists (immune, LAUGH)
 
@@ -5550,7 +5537,7 @@ Dragon's thrashing causes structural damage:
 - Can escape immediately
 - **But:** Need to know surface location
 - Teleporting blind = dangerous
-\column
+
 **OPTION E - Surrender Component:** ::
 - Give it to Lord Shadows
 - He takes it and flees
@@ -5584,7 +5571,11 @@ Dragon's thrashing causes structural damage:
 - Race to find it in destroyed lair
 - Leads to city-wide chase sequence
 
-**AFTERMATH - DRAGON AWAKENED:** ::
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
+**AFTERMATH - DRAGON AWAKENED:**
 
 ##### Read Aloud (After Escape):
 ::
@@ -5595,10 +5586,6 @@ Dragon's thrashing causes structural damage:
 {{description,note
 *But the damage is done. Three city blocks collapsed. Fires spreading. People screaming. The Royal Guard mobilizes. And in the chaos, you realize: Everyone is staring at YOU.*
 }}
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **Immediate Consequences:** ::
 - 200+ civilian casualties (collapsed buildings)
@@ -5616,8 +5603,6 @@ Dragon's thrashing causes structural damage:
 
 **AFTERMATH - DRAGON NEVER WOKE:** :: If Silvaris's ritual held, the party climbs out unseen. No blocks fall, no posters go up, and the palace blames the Unbound for a break-in beneath the gardens. In Quest 2.4, skip the martial-law read-aloud and start from the invitation.
 
----
-
 **XP AWARDED:** ::
 
 **Survival XP:** 10,000 XP (for surviving impossible scenario)
@@ -5625,6 +5610,7 @@ Dragon's thrashing causes structural damage:
 - Fire Elementals: 5,400 XP
 - Shadow Demons: 2,200 XP
 - Escape/Heist: 5,000 XP
+  
 **Total:** 22,600 XP (divided among party)
 
 **NOTE:** No XP for dragon (didn't fight it, just survived) ::
@@ -5650,8 +5636,6 @@ Dragon's thrashing causes structural damage:
 
 **Location:** Raven's Keep (about three days mounted from either Silverpine or Kaer Thandros, deep in the Silverwood)
 
-\column
-
 #### AFTERMATH OF THE DRAGON INCIDENT
 
 **24 Hours After Quest 2.3:**
@@ -5675,6 +5659,10 @@ Dragon's thrashing causes structural damage:
 
 **Professor Miranda (if present):** *"Fascinating! I mean, TERRIBLE, obviously, but the raw magical data! The dragon's awakening released a surge of Primordial energy that I've been measuring. Sorry. Not the time. What I mean is: you're wanted criminals now. Academia can't protect you. But I'll remember this. When you save the world, I'll write about it."* ::
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **Kael Dragonsbane (if present):** ::
 *(Grim laugh)* *"Woke a dragon, survived, and now the kingdom wants you dead. That's the adventurer life. I've been wanted before. Here's advice: RUN. Fast and far. If you stay, they'll hang you."* ::
 
@@ -5685,10 +5673,6 @@ Dragon's thrashing causes structural damage:
 {{description,note
 *That evening, as you plan your escape, a raven lands on the windowsill. It's larger than normal, eyes too intelligent. It drops a sealed letter, caws once, and flies into darkness. The seal: silver ravens around a black tree on green. The Blackwood crest.*
 }}
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **THE LETTER:** ::
 {{description,note
@@ -5743,8 +5727,6 @@ Do they go to Raven's Keep?
 
 **Recommended:** Party should go (it's the dramatically satisfying choice) ::
 
-\column
-
 #### THE JOURNEY TO RAVEN'S KEEP
 
 **3 Days South Through the Deep Silverwood:**
@@ -5783,15 +5765,15 @@ Do they go to Raven's Keep?
 
 **Persuasion DC 13 (Asking Questions):** *"Lord Shadows? He's... changed since the dragon incident. Quieter. Sad, even. He's been in his study for two days, writing something. Letters, I think. Goodbyes, maybe? I don't know. We believe in his cause, but even we wonder if he's going too far."* ::
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **Reveals:** ::
 - Corvus is having doubts
 - Not all Unbound are fanatics
 - He's been writing (possibly last will? apology letters?)
 - Troops will follow orders but aren't enthusiastic
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **3-4: WILDERNESS HAZARD** ::
 
@@ -5838,7 +5820,7 @@ Do they go to Raven's Keep?
 - Discussion of what to say to Corvus
 - Debate plan of action
 - Personal fears/hopes shared
-\column
+
 #### ARRIVING AT RAVEN'S KEEP
 
 **Day 3, Evening:** ::
@@ -6253,7 +6235,7 @@ Party must present actual plan:
 **New Allies:** ::
 - Professor Miranda fully joins party as advisor
 - Iron Council offers support
-\column
+
 **Transition to Act III:** ::
 
 Heroes learn Third Component location: **Deepwater Manor** - seat of House Deepwater, whose drowned vault has held the Component since the Worldrend, 600 feet underwater in the Sundering Sea among the ruins of Palace Port.
@@ -6263,7 +6245,7 @@ But reaching it requires:
 2. **Dealing with sahuagin who claim the wreck**
 3. **Surviving deep-sea horrors**
 4. **Racing the Unbound** (they're also going after it)
-
+\column
 ### Act II Epilogue
 
 ##### Read Aloud:
@@ -6820,6 +6802,8 @@ The endgame. Heroes must prevent Lord Shadows from assembling the World-Splitter
 
 Forty-three years ago the drowned tomb took in new dead. When Prince Aldric massacred the Goldshore Keepers and seized the Keeper vaults, every member of the Keeper bloodline died, but a handful of their sworn retainers and Blackwood loyalists escaped the slaughter. Hunted, certain the Crown meant to erase every guardian house, they fled to the drowned seat of the Keepers' own ancestors (House Goldshore is the western remnant of House Deepwater), which still held a Component and its old protective magic. They never surfaced again. Their ghosts linger among the ancient Deepwater dead, and unlike the old guardians, they remember exactly who wronged them, and they can prove it. The manor thus holds two griefs at once: House Deepwater, lost to the Worldrend, and the Goldshore refugees, lost to a living king.
 
+\column
+
 **Current Status:** ::
 - Unbound arrived 2 days ago
 - Have cleared ground floor
@@ -6866,6 +6850,10 @@ Forty-three years ago the drowned tomb took in new dead. When Prince Aldric mass
 - Attack intruders on sight
 - Speak Common but only repeat: *"The house is closed. No visitors. Turn back."*
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **Tactics:** ::
 - Use columns for cover
 - One engages melee, other throws harpoons (30/120 range)
@@ -6876,10 +6864,6 @@ Forty-three years ago the drowned tomb took in new dead. When Prince Aldric mass
 - 2 masterwork tridents (300 gp each)
 - Deepwater guard insignia (can be used to bluff identity)
 - 30 gp in waterlogged coins
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **Alternative - Bluff (Deception DC 16):** *"We're here on Deepwater business. Official business."* ::
 - Show a Deepwater guard insignia (if the party has one)
@@ -6928,7 +6912,7 @@ If party takes time to rest here without triggering trap, describe beauty: ::
 {{description,note
 *"The fish seem unafraid. One brushes against your hand, curious, gentle. For a moment, you forget the danger. This place was someone's home. A family lived here, loved here. Before they died screaming."*
 }}
-\column
+
 #### GM3: THE BALLROOM OF WHISPERS
 
 ##### Read Aloud:
@@ -6966,6 +6950,10 @@ If party takes time to rest here without triggering trap, describe beauty: ::
 - Lord Aldris focuses on warriors
 - Both use *Life Drain* ability aggressively
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **Special Mechanics:** ::
 - Underwater combat penalties apply
 - Shadows are invisible in darkness (Perception DC 14 to spot)
@@ -6977,10 +6965,6 @@ Before disturbing them:
 {{description,note 
 *"Lord Aldris. My lady. We come seeking to honor your sacrifice. We know the truth. You died protecting the Component. We seek to finish what you started."* 
 }}
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **If Successful:** ::
 - Music stops gently
@@ -7027,7 +7011,7 @@ Before disturbing them:
 - 4 *Potions of Greater Healing*
 - 500 gp in coin
 - Unbound journal (mentions Captain Voidcaller is leading search)
-\column
+
 #### GM5: THE LIBRARY OF DEPTHS
 
 ##### Read Aloud:
@@ -7062,6 +7046,10 @@ Before disturbing them:
 - Must also mention: "King Aldric III framed House Blackwood to cover his son's crime"
 - **If correct:** Nereus weeps translucent tears, then helps
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **Nereus's Help (If Earned):** ::
 - Tells Component location (GM10)
 - Warns about traps (GM9)
@@ -7073,10 +7061,6 @@ Before disturbing them:
 - Uses *Possession* immediately (DC 13 Charisma save)
 - Fights to "death"
 - No help given
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **Loot:** ::
 - Waterproof books (50 gp each, 10 available)
@@ -7159,6 +7143,9 @@ Before disturbing them:
 *You reach the third floor. The hallway ahead leads to a massive vault door. Deepwater crest emblazoned in gold. But between you and it... carnage. Bodies float in the water. Sahuagin warriors, dead for hours. Unbound soldiers, torn apart. And standing amidst the slaughter, waiting, is a figure you recognize: Captain Malthus Voidcaller. Behind him, Sister Mortua and six elite Unbound warriors. They were expecting you.*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
 
 **MAJOR BOSS ENCOUNTER:** ::
 
@@ -7168,10 +7155,6 @@ Before disturbing them:
 - 6 **Unbound Grave Knights** (CR 5 each: the Royal Knight, Appendix C, dealing necrotic instead of slashing damage, plus **Necrotic Wave (1/Day):** 20 ft. radius, DC 13 Con save, 4d8 necrotic, half on a success)
 
 **Encounter Budget:** 28,000 XP, roughly 42,000 adjusted for eight combatants, against a Deadly threshold of 14,400 for four 11th-level PCs. This is close to three times Deadly as one initiative.
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **FRAMING - MASS BATTLE, THREE WAVES:** ::
 The hallway is 30 feet wide and Malthus has arranged his people to hold it. Eight bodies do not arrive at once, and Malthus does not leave the vault door. Stage it and the roster stays intact while the load stays honest.
@@ -7183,7 +7166,7 @@ retreats, and **Mortua is at the back raising *Spirit Guardians* over the front 
 - **Total across the three waves: 28,000 XP, the full roster, nobody cut.** What changed is that the party fights it in three pieces instead of eight at once
 - **Underwater is the pressure, not the numbers.** Melee at disadvantage, 3D flanking and *Lightning Bolt* hitting friendlies are what make each wave bite. Do not add bodies to compensate
 - **If the DM opens with all eight:** 42,000 adjusted against 14,400. Malthus's *Blindness/Deafness*, Mortua's *Spirit Guardians* and six Multiattacks land in the same round and the party drowns in the first two. Wave it
-
+\column
 **Malthus's Opening:** ::
 ::
 {{description,note
@@ -7196,7 +7179,7 @@ retreats, and **Mortua is at the back raising *Spirit Guardians* over the front 
 {{description,note
 *"Then drown."* :: *(Attacks)*
 }}
-\column
+
 **If Ask Why:** ::
 ::
 {{description,note
@@ -7230,6 +7213,10 @@ retreats, and **Mortua is at the back raising *Spirit Guardians* over the front 
 - Malthus uses *Voidblade* attacks (+2 longsword, extra necrotic)
 - Mortua uses *Blight* on wounded targets (8d8 necrotic, DC 17 Con save half)
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **Round 4+:** ::
 - Grave Knights use *Necrotic Wave* (20 ft. radius, 4d8 necrotic)
 - Malthus yields if below 50 HP (see If Party Winning)
@@ -7239,10 +7226,6 @@ retreats, and **Mortua is at the back raising *Spirit Guardians* over the front 
 - Melee attacks have disadvantage (unless character adapted)
 - Movement is 3D (can flank from above)
 - *Lightning Bolt* affects everyone within 10 ft. (collateral damage)
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **If Party Winning:** ::
 
@@ -7307,8 +7290,6 @@ Malthus, victorious:
 *Looking closer at walls: scorch marks. Someone triggered this before, survived barely. Unbound corpse in corner, half-melted by explosion.*
 }}
 
----
-
 **The Trap:** ::
 
 If anyone touches crystal:
@@ -7333,23 +7314,49 @@ If anyone touches crystal:
 - Or *Knock* spell
 - Or break through (loud, alerts danger)
 
-{{description,note
-*Behind false vault, true vault awaits. Much smaller, more secretive. This is where Deepwaters hid their greatest treasure.*
-}}
-
-
-#### GM10: THE TRUE VAULT - THIRD COMPONENT
-
-##### Read Aloud:
-::
-{{description,note
-*The true vault is small, intimate. Three pedestals form a triangle, each carved with protective runes. At their center, on a fourth pedestal: the Third Component. It looks like liquid darkness in solid form, pulsing like a heartbeat, radiating cold that even underwater you can feel. And hovering above it, translucent and terrible, is a figure: Lady Nerida Deepwater, guardian of the house's vault, wearing spectral armor and wielding a sword of pure water. She looks at you with eyes both sad and dangerous.*
-}}
 {{pageNumber,auto}}
 {{footnote Act III: The Second Worldrend}}
 \page
 
-{{monster,frame,wide
+{{description,note
+*Behind false vault, true vault awaits. Much smaller, more secretive. This is where Deepwaters hid their greatest treasure.*
+}}
+
+#### GM10: THE TRUE VAULT - THIRD COMPONENT
+
+##### Read Aloud:
+
+{{description,note
+*The true vault is small, intimate. Three pedestals form a triangle, each carved with protective runes. At their center, on a fourth pedestal: the Third Component. It looks like liquid darkness in solid form, pulsing like a heartbeat, radiating cold that even underwater you can feel. And hovering above it, translucent and terrible, is a figure: Lady Nerida Deepwater, guardian of the house's vault, wearing spectral armor and wielding a sword of pure water. She looks at you with eyes both sad and dangerous.*
+}}
+
+**ENCOUNTER:** 1 **Deepwater Ancestral Spirit** (CR 10)
+
+**Lady Nerida's Opening:** ::
+
+She doesn't attack immediately. Instead:
+::
+{{description,note
+*"STOP. State your name, your house, and your purpose. I am Lady Nerida Deepwater, guardian of the Third Component, protector of the sacred covenant. My family died defending this. I will not yield it to thieves or fools. Speak truly, or face my wrath."* 
+}}
+
+**RESOLUTION OPTIONS:** ::
+
+**OPTION A: COMBAT** (Medium on paper; legendary actions make it play hard)
+
+If party attacks or refuses to answer:
+*"Then you choose death. So be it."* ::
+**Tactics:** ::
+- Lady Nerida uses *Freezing Breath* immediately (tries to restrain multiple PCs)
+- Focuses on whoever approaches Component
+- Uses *Ancestral Wrath* at half HP
+- Fights to "death" without mercy
+- Uses legendary actions every round
+- *Summon Waters* to create difficult terrain
+
+**5,900 XP is just under Medium (6,400) for four 11th-level PCs, but she plays harder than that.** ::
+
+{{monster,frame
 ## Deepwater Ancestral Spirit (Lady Nerida)
 *Large undead, lawful neutral*
 ___
@@ -7397,31 +7404,10 @@ ___
 **- Summon Waters (Costs 3)** :: *Control Water* effect centered on self.
 }}
 
-**ENCOUNTER:** 1 **Deepwater Ancestral Spirit** (CR 10)
 
-**Lady Nerida's Opening:** ::
-
-She doesn't attack immediately. Instead:
-::
-{{description,note
-*"STOP. State your name, your house, and your purpose. I am Lady Nerida Deepwater, guardian of the Third Component, protector of the sacred covenant. My family died defending this. I will not yield it to thieves or fools. Speak truly, or face my wrath."* 
-}}
-
-**RESOLUTION OPTIONS:** ::
-
-**OPTION A: COMBAT** (Medium on paper; legendary actions make it play hard)
-
-If party attacks or refuses to answer:
-*"Then you choose death. So be it."* ::
-**Tactics:** ::
-- Lady Nerida uses *Freezing Breath* immediately (tries to restrain multiple PCs)
-- Focuses on whoever approaches Component
-- Uses *Ancestral Wrath* at half HP
-- Fights to "death" without mercy
-- Uses legendary actions every round
-- *Summon Waters* to create difficult terrain
-
-**5,900 XP is just under Medium (6,400) for four 11th-level PCs, but she plays harder than that.** ::
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
 
 **OPTION B: PERSUASION** (DC 18 Charisma) ::
 
@@ -7443,11 +7429,6 @@ Explain purpose honestly:
 **If Party Swears:** ::
 - She allows Component removal
 - Gives blessing (Advantage on one save in next 24 hours)
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
-
 - Fades away peacefully: *"Thank you. Tell the world... House Blackwood and the Keepers were innocent."*
 
 **OPTION C: HISTORICAL KNOWLEDGE** (DC 20 History) ::
@@ -7459,7 +7440,9 @@ Demonstrate knowledge of Deepwater history:
 ::
 {{description,note
 *"You... you know? Someone KNOWS? After all this time?"*
-:
+}}
+::
+{{desciription,note
 *(Begins weeping spectral tears)* 
 :
 *"I thought we'd be forgotten. Erased. That our deaths meant nothing. You've given me hope. Take the Component. Use it to reveal the truth. That's all I ever wanted."*
@@ -7504,6 +7487,10 @@ If party has:
 
 **12 Rounds to Surface** (600 feet at 50 ft. a round: swimming with the Dash action, carried by the collapse's surge)
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 Each round, roll 1d6:
 
 | d6 | Escape Mechanic |
@@ -7544,10 +7531,6 @@ Each round, roll 1d6:
 - Saving him: Takes 1 round, lose progress
 - He survives: *"Why did you save me?"* Confusion, potential future ally
 - Ignore him: He drowns, party continues
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **Event 2: Deepwater Ghosts Aid** ::
 If party honored the Deepwaters:
@@ -7597,8 +7580,6 @@ If party honored the Deepwaters:
 
 **If Failed Escape:** Trapped in collapsed section, requires 2d4 hours to dig out (if allies on surface can help) ::
 
-\column
-
 **Loot from Vault:** ::
 - **Third Component** (plot critical)
 - **Deepwater Ancestral Blade** (+2 longsword, *Frost Brand* properties)
@@ -7607,13 +7588,15 @@ If party honored the Deepwaters:
 
 **XP:** 5,900 XP (Spirit; the 8,000 XP escape award is given above) ::
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 ### Quest 3.3: The Assembly (Level 13)
 
 **Hook:** With three Components secured, heroes face a choice with no clean answer in it. The World-Splitter pieces pulse with power. Everyone wants them, kings, gods, rebels, scholars. What will the heroes do? 
 :
 **Location:** Various (Consultation Phase) → Kaer Thandros (Decision Point)
-
----
 
 #### THE COMPONENTS IN YOUR POSSESSION
 
@@ -7640,9 +7623,6 @@ If party honored the Deepwaters:
 {{description,note
 *Miranda's laboratory is chaos: every surface covered in notes, diagrams, arcane formulas. She's been studying the Components obsessively since you retrieved them. Coffee-stained research papers flutter in magical wind. She looks up as you enter, eyes wild with discovery and terror.*
 }}
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **Miranda's Analysis:** ::
 ::
@@ -7652,7 +7632,10 @@ If party honored the Deepwaters:
 *(Gestures at equations)*
 :
 *I've tried everything. Fire? They absorb it. Acid? Neutralized. I hit one with a *Disintegrate* spell. It LAUGHED at me. Metaphorically. Separated, these cannot be destroyed at all. Not by mortal magic, not by divine intervention, not by anything the archives record anyone attempting.* 
-:
+}}
+::
+{{description,note
+
 *(Pause)*
 :
 *But assembled? Together? They form a complete artifact. And complete artifacts CAN be destroyed: from within. You'd have to activate the World-Splitter, then overload it before it triggers the Worldrend. A one-second window. Miss it, and you crack the continent. No pressure.*
@@ -7683,15 +7666,18 @@ If party honored the Deepwaters:
 *"The oldest records remember when these were ONE. Before the Worldrend the World-Splitter was whole, a tool of creation AND destruction. The Primordials forged it and used it to shape continents, birth oceans, raise mountains. It was... beautiful. Terrible, but beautiful.*
 :
 *(Drifts closer)*
-}}
 :
-{{description,note
 *Then they tried to unmake the gods. The gods fought back, and both sides withdrew, and the thing was hidden away as too dangerous to use and too strong to break. It stayed hidden until the Circle of Seven took it up to stop a catastrophe they had foreseen. Three days later the continent lay in two pieces and the Splitter lay in five, each fragment taking aspects of its power. Separation made them safer, but not safe. Never safe.*
 :
 *(Looks at you)*
 :
 *You ask what to do? I'll tell you something I've learned watching three centuries pass: hiding things doesn't work. Destroying things doesn't last. Power finds a way back. Always. The ONLY solution is transformation. Assembled, the World-Splitter could reshape reality. In the RIGHT hands, hands guided by wisdom, compassion, and restraint, it could fix what's broken. Remake corrupt kingdoms into just ones. Heal ancient wounds. Create a better world.*
-:
+}}
+
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+{{description,note
 *(Voice drops)*
 :
 *But whose hands are right? Yours? Mine? Corvus Blackwood's? The kings'? Even the gods disagree. That's why the Components were entrusted to guardians, not rulers. The question isn't WHAT to do with them. It's WHO decides? And can ANY mortal handle that much power without being corrupted by it?*
@@ -7725,9 +7711,6 @@ If party honored the Deepwaters:
 :
 *Bring them to us. We will seal them in the Divine Vault, beneath the Temple of Aethor, where 1,000 layers of holy wards will contain them for eternity. No mortal, no demon, no dragon can breach divine sanctity. They will be safe. The world will be safe.*
 }}
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 {{description,note
 *(Looks at you)*
@@ -7738,7 +7721,7 @@ If party honored the Deepwaters:
 :
 *Please. The fate of countless souls rests on your choice. Trust in the gods who've guided you this far. Trust in divine wisdom over mortal ambition. Surrender the Components, and live in a world without apocalypse hanging overhead.*" 
 }}
-
+\column
 **Insight DC 15:** ::
 - She's sincere in faith
 - Gods genuinely fear these artifacts
@@ -7782,6 +7765,10 @@ If party honored the Deepwaters:
 *So I'm asking YOU. You've proven trustworthy. You've seen both sides. You've earned this decision. What do you want to do? I'll support your choice, whatever it is. Just... tell me you have a plan.*" 
 }}
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **Insight DC 14:** ::
 - He's genuinely uncertain
 - He trusts party more than himself
@@ -7823,13 +7810,8 @@ If party honored the Deepwaters:
 - Plan the overload: let all five Components be assembled and the artifact activated at the Rift, then overload it from within
 - The window for the overload is about one second. Miss it and the Second Worldrend begins
 - No ritual can do it sooner: Corvus moves in three days, and the overload needs all five pieces in one place
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
-
 - Quest 3.5's Phase 2 is this plan played out
-:
+
 **DM Note:** Separated Components cannot be destroyed by any means the records know, divine or arcane. The overload of the assembled, activated artifact is the only route. ::
 
 **Consequences:** ::
@@ -7897,6 +7879,10 @@ If party honored the Deepwaters:
 - Become new guardians
 - Take on responsibility personally
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **Consequences:** ::
 - Maximum control
 - Can prevent misuse directly
@@ -7937,10 +7923,6 @@ If party honored the Deepwaters:
 - High risk of Second Worldrend
 - **But:** Might achieve actual justice
 - **And:** Exposes historical truth
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **Transition:** The party goes to the Rift as allies; choose JOIN HIM at the confrontation in Quest 3.4, and Epilogue 2 follows ::
 
@@ -8002,7 +7984,13 @@ Regardless of decision, party learns:
 - Final confrontation inevitable
 - Bring allies, supplies, and courage
 
-**DM Note (the last two Components):** Corvus does not hold the Stone Crown or the Storm Eye when Act II ends, and he says so in Quest 2.4. He takes both in the three days between this quest and the Rift, which is why he set the meeting three days out. The Stone Crown goes first: Unbound sympathizers inside the palace staff lift the ceremonial helm the night after the Decision Council, and King Aldric IV learns from that theft what he had been wearing. The Storm Eye follows: his contacts inside the Harmony could never steal it, but they told him when the Guardians moved it, and his people took it on the road. Neither theft is a scene the party can attend. If your table wants one, run the palace theft as an optional interlude and let them fail to stop it, because the finale needs both Components on his pedestals. Arcturus's hedged warning about the Stone Crown in Quest 2.1 is the foreshadowing for this. ::
+**DM Note (the last two Components):** Corvus does not hold the Stone Crown or the Storm Eye when Act II ends, and he says so in Quest 2.4. He takes both in the three days between this quest and the Rift, which is why he set the meeting three days out. The Stone Crown goes first: Unbound sympathizers inside the palace staff lift the ceremonial helm the night
+
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
+after the Decision Council, and King Aldric IV learns from that theft what he had been wearing. The Storm Eye follows: his contacts inside the Harmony could never steal it, but they told him when the Guardians moved it, and his people took it on the road. Neither theft is a scene the party can attend. If your table wants one, run the palace theft as an optional interlude and let them fail to stop it, because the finale needs both Components on his pedestals. Arcturus's hedged warning about the Stone Crown in Quest 2.1 is the foreshadowing for this.
 
 **Next Quest:** The Primordial Rift: climactic location, final battle, ultimate choice. ::
 
@@ -8021,10 +8009,6 @@ Regardless of decision, party learns:
 
 **Duration:** 3 sessions ::
 
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
-
 #### QUEST START: PREPARATION IN KAER THANDROS
 
 ##### Read Aloud:
@@ -8032,7 +8016,7 @@ Regardless of decision, party learns:
 {{description,note
 *The command tent is crowded with maps, messengers, and nervous officials. King Aldric IV stands at the head table, looking older than his years. "The Primordial Rift," he says, voice heavy. "Twelve hundred years ago the world came apart, and that is one of the places it came apart at. The wound never closed. And now Corvus Blackwood wants to finish what his ancestors supposedly started."*
 }}
-
+::
 {{description,note
 *He looks at you. "You've stopped him twice. Retrieved the Components. Exposed the truth. But this is the end. One way or another, it ends at the Rift. We can give you soldiers, mages, supplies: whatever you need. But ultimately, it will come down to you and him, standing at the place where worlds break."*
 }}
@@ -8066,6 +8050,10 @@ Heroes have **4 hours** to prepare before departure. They can:
 - Enchant weapons/armor
 
 **DM NOTE:** Allow players time to roleplay preparations. This builds tension and investment. ::
+
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
 
 #### DAY 1: THE NORTHERN MARCH
 
@@ -8104,9 +8092,6 @@ Constitution save each additional hour. Nothing here requires one.
 *"Please! I'm done! I can't... I thought we were fighting for justice, for truth! But then I saw what he's planning, really planning, and it's not reform, it's GENOCIDE! He's going to kill millions!"* 
 }}
 
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 {{description,note
 *(Coughs blood)* *"I tried to leave. They shot me. But I had to warn someone. The Rift... it's worse than you think. Reality's already failing there. Time doesn't work right. We lost five men yesterday, they just... aged to dust in seconds. And the Primordial things coming through the cracks..."* 
@@ -8150,7 +8135,7 @@ Constitution save each additional hour. Nothing here requires one.
 - **Persuasion DC 15:** Inspire troops (+1 to all allied attack rolls tomorrow)
 - **Performance DC 14:** Lift spirits with song/speech (allies can't be frightened)
 - **Intimidation DC 16:** Assert dominance (allies won't flee, but resent you)
-\column
+
 **3. Personal Moments:** ::
 - Talk with key NPCs (Miranda, Kael, allies)
 - Reflect on journey
@@ -8158,6 +8143,10 @@ Constitution save each additional hour. Nothing here requires one.
 
 **4. Watch Duty:** ::
 20% chance of the encounter below:
+
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
 
 **NIGHT ENCOUNTER: PRIMORDIAL ECHO** ::
 
@@ -8195,10 +8184,6 @@ Constitution save each additional hour. Nothing here requires one.
 :
 *This is it. The place where everything ends. Or everything begins.*
 }}
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **APPROACHING THE RIFT:** ::
 
@@ -8248,6 +8233,10 @@ Before committing to an approach, heroes should scout. Options:
 - *Clairvoyance*: Can place sensor near camps
 - *Arcane Eye*: Safe reconnaissance, can't be detected
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **3. Send Scout:** ::
 - Rogue/Ranger: DC 16 Stealth to get close
 - Success: Detailed camp layout, guard rotations, Lord Shadows's location
@@ -8272,11 +8261,6 @@ The camp is 68,400 XP of enemy. Four 14th-level characters have a Deadly thresho
 - **The party's share, per wave, on Approach A.** Phase 1 is the **5 Unbound Mages** on the earthworks, 11,500 XP raw at five creatures, x1, between Medium and Hard. Phase 2 splits: first the **4 Unbound Champions and 3 Unbound Mages**, 14,100 raw at seven creatures, x1.5, so 21,150 adjusted, just under Deadly; then **Captain Malthus alone**, 10,000 raw, with the gravity shifts and reality tears standing in for the rest of the load
 - **What the other 122 are doing.** The **100 Unbound Soldiers**, **20 Cultists** and the **2 Mages** not on a party wave are held by the allied line and never reach the heroes. That is what the Iron Council, the Academy battle mages and the King's Guard are on the roster for. **After 5 rounds the allied army has broken the minion line** and the field belongs to the named enemies
 - **What is held back entirely.** **The Lich of Raven's Keep**, **Sister Mortua** and **Lord Shadows** do not commit to this battle. They are inside the Assembly Site holding the circle, and the party meets them in Quest 3.5. If a DM pulls them forward here, Quest 3.5 has no Phase 1
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
-
 - **On the other three approaches** the party's largest single wave is Malthus and his 4 Champions, 17,200 raw at five creatures, x1, which sits between Hard 15,200 and Deadly 22,800. The stealth and parley routes are cheaper still, and that is the trade they are offering
 - **If the DM runs the camp as one encounter:** 68,400 XP raw before any multiplier, three times Deadly, with a CR 17 lich in it. There is no version of that the party survives, and there is no version of it that needs to happen
 
@@ -8317,7 +8301,9 @@ Heroes must choose how to reach the Assembly Site. Each approach has different e
 - Mages cast *Fireball*, *Cone of Cold* at advancing forces
 - Retreat after 50% casualties
 
-\column
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
 
 **Allied Army Actions:** ::
 - **Iron Council (if present):** Absorbs 50% of damage meant for heroes
@@ -8367,10 +8353,6 @@ Heroes must choose how to reach the Assembly Site. Each approach has different e
 *The path is clear. Bodies litter the field, yours and theirs. Your army is bloodied but unbroken. Ahead, the Assembly Site beckons. Lord Shadows stands at its center, watching you approach. The Lich stands beside him. Two Components rest on their pedestals, the Stone Crown and the Storm Eye, and three pedestals stand empty for the three you carry. He's not running. He's been waiting for you.*
 }}
 
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
-
 **Transition to Final Confrontation** ::
 
 **APPROACH B: STEALTH INFILTRATION (High Risk, Low Casualties)** ::
@@ -8418,7 +8400,11 @@ Heroes must choose how to reach the Assembly Site. Each approach has different e
 - Gravity shift (DC 15 Dex save or fall into tent)
 - Reality tear opens (1d4 elementals appear, distraction)
 - Time distortion (suddenly 10 minutes have passed, patrols rotated)
-\column
+
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **Phase 5: The Lich's Vigil** ::
 - **Lich patrols Assembly Site perimeter**
 - **Perception DC 20:** Notice Lich's patrol pattern (find 30-second window)
@@ -8459,11 +8445,7 @@ Heroes must choose how to reach the Assembly Site. Each approach has different e
 - Unbound part to let heroes through (intimidating corridor of enemies)
 - No one attacks but tension is extreme
 - Heroes can bring full party or just representatives
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
-
+\column
 ##### Read Aloud:
 ::
 {{description,note
@@ -8503,6 +8485,10 @@ Lord Shadows stands, unarmed but for his shadow magic, flanked by the Lich.
 - **Lord Shadows surrenders**
 - **Campaign ends without boss battle**
 - **Best possible ending** (Epilogue 3)
+
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
 
 **2. Convince Him to Delay (DC 18 Persuasion):** ::
 - "Give us time to prove reform is possible"
@@ -8544,6 +8530,8 @@ Lord Shadows stands, unarmed but for his shadow magic, flanked by the Lich.
 *The horns of war sound across the Rift valley. Your army, hundreds strong, banners flying, advances in disciplined formation. The Unbound scramble to meet you. This is it. The final battle, and it was never only heroes against a villain. Two convictions about what the world owes the people crushed underneath it, and no room left for both. And it will be decided here, at the place where the world nearly ended, over a thousand years ago.*
 }}
 
+\column
+
 **MASS COMBAT RULES:** ::
 
 Rather than track every soldier, use simplified system:
@@ -8552,10 +8540,6 @@ Rather than track every soldier, use simplified system:
 - **Total Strength:** 400 combatants (if all recruited)
 - **Morale:** 80/100 (heroes can boost with speeches)
 - **Combat Power:** 180 (used for opposed rolls)
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **UNBOUND FORCES:** ::
 - **Total Strength:** 150 combatants
@@ -8601,6 +8585,10 @@ Rather than track every soldier, use simplified system:
 - Objective 4 requires completing at least 2 others first
 - Each objective takes 1 battle round (10 minutes)
 - After 4 battle rounds, the Champions reach the party's Component bearers
+
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
 
 **OUTCOME:** ::
 - **Heroic Victory:** Objectives completed, allies triumph, low casualties, heroes reach Lord Shadows before ritual completes
@@ -8655,10 +8643,6 @@ As heroes approach/fight near the Rift, these hazards occur:
 |6| **Nothing** - Rift stabilizes immediately |
 
 **Creatures are CONFUSED:** Attack nearest target (friend or foe) ::
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 #### PRE-CONFRONTATION: THE FINAL MOMENTS
 
