@@ -132,9 +132,9 @@ ___
 
 *What happens when a hero's oath conflicts with a hero's heart?*
 
-![so_banner](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/banners/tirvandor-banner-shattered-oaths.png){position:absolute,top:200px,left:12.5px,width:100%}
+![so_banner](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/banners/tirvandor-banner-shattered-oaths.png){position:absolute,top:220px,left:12.5px,width:100%}
 
-{{padding-top:415px}}
+{{padding-top:440px}}
 
 #### Copyright & Attribution
 
@@ -4950,6 +4950,10 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 - **Perception DC 14:** Notice weak spots
 - **Athletics DC 15 or fall:** Crash through floor, 3d6 falling damage + land near lava
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 
 **ENCOUNTER:** 3 **Fire Elementals** (SRD base, CR 5 each, with this lair's house traits below)
 
@@ -4985,10 +4989,6 @@ After recruiting allies (or deciding not to), party has remaining time for prepa
 - **DC 15 attack against AC 15 (pillar):** Collapse it
 - Pillar falls, creates bridge over pit OR crushes 1-2 elementals
 - 4d6 bludgeoning damage, DC 15 Dex save half
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **OPTION D - Distraction:** ::
 - **Arcana DC 15:** Elementals are bound to forge
@@ -5039,7 +5039,7 @@ If Silvaris is with party and needs "fire that burned for thousand years":
 {{description,note
 *This chamber is WRONG. The temperature drops forty degrees in an instant: from hellish heat to winter cold. Your breath mists. And the darkness here is ALIVE. Shadows writhe on the walls independent of any light source. They reach toward you with grasping tendrils, hungry and hateful. This was a prison for shadow-demons, sunk here in the War of Shattering. The wards have weakened. They're almost free.*
 }}
-\column
+
 **Environmental Hazards:** ::
 
 **Living Shadows:** ::
@@ -5059,6 +5059,9 @@ If Silvaris is with party and needs "fire that burned for thousand years":
 - Failure: Take 1d4 psychic damage, believe one shadow-lie
 - Example lies: *"Your allies plan to betray you."* *"The dragon is already awake."* *"You'll die here."*
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
 
 **ENCOUNTER:** 2 **Shadow Demons** (CR 4 each)
 
@@ -5088,10 +5091,6 @@ If Silvaris is with party and needs "fire that burned for thousand years":
 - Paladins, clerics shine here
 - **Sacred Flame, Guiding Bolt, Divine Smite** all deal extra damage
 - Can kill demons quickly if party has radiant damage
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **OPTION C - Dispel Magic Strategy:** ::
 - **Dispel Magic DC 14:** End possession immediately
@@ -5148,8 +5147,6 @@ If PCs listen to shadow whispers:
 - Kings DO fear truth
 - But shadows twist facts to sow doubt
 
-\column
-
 #### D4: THE HOARD CHAMBER - DRAGON'S LAIR
 
 **Location:** The heart of the undercity, where Infernalix sleeps
@@ -5169,7 +5166,11 @@ If PCs listen to shadow whispers:
 :
 *...sleeps DRAGON INFERNALIX.*
 }}
-:
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 {{description,note
 *It's MASSIVE. Gargantuan. Each scale is the size of a shield. Its wings, even folded, could shelter a village. Horns like obsidian spears crown its head. Smoke rises from its nostrils with each breath, slow, steady, the rhythm of something that has slept for ages and sees no reason to wake. Its eyes are closed. For now.*
 }}
@@ -5177,29 +5178,6 @@ If PCs listen to shadow whispers:
 {{description,note
 *And there, embedded in a crystal pillar thirty feet from the dragon's head, glows your objective: the Second Component of the World-Splitter, a pulsing ember that seems to beat like a heart and pulls the chamber's light toward itself.*
 }}
-
-**DRAGON INFERNALIX - THE SLEEPING ANCIENT:** ::
-
-**THE HOARD - TREASURE BEYOND MEASURE:** ::
-
-**Perception DC 12:** ::
-- Mountain of gold coins (millions of them)
-- Gems scattered like sand
-- Ancient artifacts from fallen kingdoms
-- Weapons, armor, art, jewelry
-- Estimated worth: 200,000+ gp
-- Removing ANY of it risks waking dragon (coins clink, shift)
-
-**Perception DC 16:** ::
-- Path through hoard to crystal pillar
-- Requires walking on gold (very difficult to do silently)
-- Alternative: Fly over hoard (avoids noise)
-- Crystal pillar is 15 feet tall, Component at top
-- A dragonhide book with silver clasps: *The Accord of the Five* (Cornelius's book)
-  
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 {{monster,frame
 ## Dragon Infernalix (Ancient Red Dragon - ASLEEP)
@@ -5231,6 +5209,25 @@ ___
 - Can TPK level 7 party in 2-3 rounds
 - PARTY SHOULD RUN, NOT FIGHT
 }}
+
+**DRAGON INFERNALIX - THE SLEEPING ANCIENT:** ::
+
+**THE HOARD - TREASURE BEYOND MEASURE:** ::
+
+**Perception DC 12:** ::
+- Mountain of gold coins (millions of them)
+- Gems scattered like sand
+- Ancient artifacts from fallen kingdoms
+- Weapons, armor, art, jewelry
+- Estimated worth: 200,000+ gp
+- Removing ANY of it risks waking dragon (coins clink, shift)
+
+**Perception DC 16:** ::
+- Path through hoard to crystal pillar
+- Requires walking on gold (very difficult to do silently)
+- Alternative: Fly over hoard (avoids noise)
+- Crystal pillar is 15 feet tall, Component at top
+- A dragonhide book with silver clasps: *The Accord of the Five* (Cornelius's book)
 
 **THE SECOND COMPONENT:** ::
 - Embedded in crystal at pillar's peak
@@ -5267,6 +5264,10 @@ This is a SKILL CHALLENGE, not combat. The goal is retrieve Component WITHOUT wa
 - **Success:** Clean escape!
 - **Failure:** Dragon's eye opens. RUN.
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **ALTERNATIVE APPROACHES:** ::
 
 **OPTION A - SILVARIS'S RITUAL (Easiest):** ::
@@ -5300,10 +5301,6 @@ If party recruited Silvaris:
 - *Telekinesis* to lift it free
 - *Dimension Door* directly to pillar and back
 - Avoid physical contact with hoard entirely
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **OPTION E - BRUTE FORCE (Suicidal):** ::
 - Accept dragon will wake
@@ -5346,8 +5343,6 @@ If party recruited Silvaris:
 *Just as you grasp the Second Component, you hear VOICES. Chanting. The temperature drops despite the lava flows. Shadow magic floods the chamber from a different entrance. They're HERE. The Unbound have arrived.*
 }}
 
-\column
-
 **UNBOUND FORCES ENTER:** ::
 
 **Encounter Composition:** ::
@@ -5363,15 +5358,16 @@ If party recruited Silvaris:
 **FRAMING - SURVIVAL SCENE:** ::
 Twelve enemies at seven and a half times Deadly is a room the party has to get out of. The whole roster is present. Almost none of it is trying to kill the party.
 - **Objective:** leave the Hoard Chamber holding the Second Component. Nothing on the enemy side has to die and no enemy leaves the chamber willingly either
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 - **Clock:** three rounds to the ritual, then the dragon. Round 3 Infernalix wakes, round 4 it breathes, and roughly two minutes after that the lair comes down on everyone. The party's exits are the five ESCAPE OPTIONS below
 - **What actually engages, per round:** the **4 Unbound Champions**, and only them. 2,800 XP raw at four creatures, x1, against a Medium threshold of 3,000 and a Deadly of 6,800. That is all the party ever has to beat, and the dragon overhead is what makes it bite
 - **What the rest are doing:** the **6 Fire Cultists** are hands-joined in the wake-dragon ritual and will not break it for anything short of being killed, which is the point of the Arcana DC 15 below. **Lord Shadows** wants the Component, not corpses; he demands, he threatens, he Counterspells an escape, and he closes only if a PC attacks him directly. **Sister Mortua** does not attack at all; at Event 3 Corvus brings her with him when he goes for the Component
 - **Round 4 clears the board:** the dragon's breath kills all 4 Champions outright, as written under Event 1. From that round on the party is fleeing a dragon, not fighting the Unbound
 - **If they stand and fight instead:** picking a fight with Corvus alone is 11,500 XP against a 6,800 threshold, and Sister Mortua at CR 11 is standing next to him. Picking one with the dragon is ENDING C, and the text says so. Neither is a bluff. Let the players hear the ceiling crack, then let them run
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **INTENDED OUTCOME: survive and withdraw. See the ESCAPE OPTIONS and RESOLUTION endings below.** ::
 
@@ -5384,6 +5380,8 @@ Sister Mortua is not evil: she's been deceived. She believes The Unbound are rec
 
 **If Mortua Survives:** She becomes either a recurring enemy (in denial), a reluctant ally (accepting the truth), or a witness who can expose The Unbound (if captured).
 }}
+
+\column
 
 **LORD SHADOWS / CORVUS BLACKWOOD - UNMASKED:** ::
 
@@ -5418,7 +5416,7 @@ For the first time, party sees him without his mask.
 {{description,note
 *"From darkness we rise, by blood we endure, through shadows we claim what was stolen..."* 
 }}
-\column
+
 **Arcana DC 15:** ::
 - The cultists are casting a ritual
 - Purpose: Wake the dragon INTENTIONALLY
@@ -5434,6 +5432,10 @@ For the first time, party sees him without his mask.
 - Lord Shadows advances, demands Component
 - Fire Cultists begin the wake-dragon ritual
 - Fire Cultists and Champions form defensive line
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
 
 **ROUND 2:** ::
 - Dragon stirs (one eye opens if not deep sleep)
@@ -5468,10 +5470,6 @@ For the first time, party sees him without his mask.
 3. Survive
 4. Fire Cultists tank dragon breath (immune)
 
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
-
 **Party's Priority:** ::
 1. SURVIVE
 2. Escape with Component
@@ -5488,6 +5486,7 @@ For the first time, party sees him without his mask.
 - Party members (unless behind cover)
 - 4 Unbound Champions (not fire resistant - they DIE screaming)
 - Sister Mortua (her *Death Ward* holds, survives barely)
+\column
 - Lord Shadows (uses *Counterspell* on dragon's breath - DOESN'T WORK, takes damage)
 - Fire Cultists (immune, LAUGH)
 
@@ -5538,6 +5537,10 @@ Dragon's thrashing causes structural damage:
 - **But:** Need to know surface location
 - Teleporting blind = dangerous
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 **OPTION E - Surrender Component:** ::
 - Give it to Lord Shadows
 - He takes it and flees
@@ -5571,10 +5574,6 @@ Dragon's thrashing causes structural damage:
 - Race to find it in destroyed lair
 - Leads to city-wide chase sequence
 
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
-
 **AFTERMATH - DRAGON AWAKENED:**
 
 ##### Read Aloud (After Escape):
@@ -5586,7 +5585,7 @@ Dragon's thrashing causes structural damage:
 {{description,note
 *But the damage is done. Three city blocks collapsed. Fires spreading. People screaming. The Royal Guard mobilizes. And in the chaos, you realize: Everyone is staring at YOU.*
 }}
-
+\column
 **Immediate Consequences:** ::
 - 200+ civilian casualties (collapsed buildings)
 - Royal Palace partially destroyed
@@ -5615,7 +5614,6 @@ Dragon's thrashing causes structural damage:
 
 **NOTE:** No XP for dragon (didn't fight it, just survived) ::
 
-
 **QUEST 2.3 COMPLETE:** ::
 
 **Party Achieves:** ::
@@ -5635,6 +5633,10 @@ Dragon's thrashing causes structural damage:
 **Hook:** After the dragon chaos, Lord Shadows/Corvus sends an invitation. It's time for the final confrontation, not with swords, but with words, truth, and impossible choices.
 
 **Location:** Raven's Keep (about three days mounted from either Silverpine or Kaer Thandros, deep in the Silverwood)
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
 
 #### AFTERMATH OF THE DRAGON INCIDENT
 
@@ -5659,10 +5661,6 @@ Dragon's thrashing causes structural damage:
 
 **Professor Miranda (if present):** *"Fascinating! I mean, TERRIBLE, obviously, but the raw magical data! The dragon's awakening released a surge of Primordial energy that I've been measuring. Sorry. Not the time. What I mean is: you're wanted criminals now. Academia can't protect you. But I'll remember this. When you save the world, I'll write about it."* ::
 
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
-
 **Kael Dragonsbane (if present):** ::
 *(Grim laugh)* *"Woke a dragon, survived, and now the kingdom wants you dead. That's the adventurer life. I've been wanted before. Here's advice: RUN. Fast and far. If you stay, they'll hang you."* ::
 
@@ -5673,7 +5671,7 @@ Dragon's thrashing causes structural damage:
 {{description,note
 *That evening, as you plan your escape, a raven lands on the windowsill. It's larger than normal, eyes too intelligent. It drops a sealed letter, caws once, and flies into darkness. The seal: silver ravens around a black tree on green. The Blackwood crest.*
 }}
-
+\column
 **THE LETTER:** ::
 {{description,note
 *"To the Heroes Who Woke the Dragon,*
@@ -5727,6 +5725,10 @@ Do they go to Raven's Keep?
 
 **Recommended:** Party should go (it's the dramatically satisfying choice) ::
 
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 #### THE JOURNEY TO RAVEN'S KEEP
 
 **3 Days South Through the Deep Silverwood:**
@@ -5765,9 +5767,6 @@ Do they go to Raven's Keep?
 
 **Persuasion DC 13 (Asking Questions):** *"Lord Shadows? He's... changed since the dragon incident. Quieter. Sad, even. He's been in his study for two days, writing something. Letters, I think. Goodbyes, maybe? I don't know. We believe in his cause, but even we wonder if he's going too far."* ::
 
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **Reveals:** ::
 - Corvus is having doubts
@@ -5830,7 +5829,11 @@ Do they go to Raven's Keep?
 {{description,note
 *Raven's Keep reveals itself as the trees give out. It is the same broken shell you saw weeks ago, and that is the shock of it: the blackened stumps of towers, the tumbled wall, and every scorched inch of it in use. Banners hang over burnt stone. Canvas and lean-tos fill the courtyard. Guards stand on what is left of the parapet, cook-fires burn where the forges were, and the one tower still standing has light in every window. This isn't a hideout. Hundreds of Unbound call this ruin home.*
 }}
-:
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
 {{description,note
 *And they're watching you approach. Not with hostility, with curiosity. As if you're celebrities. Some point, whisper. A few wave hesitantly. Children peek from behind barrels. These aren't monsters. They're people. Families. Believers in a cause they think is just.*
 }}
@@ -5860,10 +5863,6 @@ Do they go to Raven's Keep?
 *"Welcome to Raven's Keep. I am Aldric Moonshadow, once Chair of Forbidden Studies at the Silverpine Magical Academy, now scholar of the Unbound. Lord Shadows (forgive me, Corvus) is expecting you. Please, follow me. And... thank you for coming. He needs this conversation. We all do."* 
 }}
 
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
-
 **THE WALK THROUGH RAVEN'S KEEP:** ::
 
 As Aldric escorts party to Great Hall:
@@ -5876,7 +5875,9 @@ As Aldric escorts party to Great Hall:
 *(A pause, and the practised warmth goes out of his voice)*
 
 *"They took my chair because an experiment of mine killed three students. Silverpine buried that and I let them, and I have been telling the other version so long I nearly believe it. Both things are true. I did find the evidence. I did also do the other thing."* 
+}}
 :
+{{description,note
 *(Gesture around at people)*
 :
 *"She's here, the woman with the child? Her farm was seized by a duke who wanted the land. No compensation. No justice. That man? His brother was executed for 'treason': he questioned a noble's tax increase. These people haven't come to destroy the world. They've come because the world destroyed them first."* 
@@ -5908,7 +5909,6 @@ As Aldric escorts party to Great Hall:
 *Without his mask, he's just a man. Fifty-five, gaunt, graying, with a workman's scarred hands and near-silver eyes. Tired eyes. Sad smile. He straightens, and for a moment, he looks like what he might have been: a nobleman, a scholar, a father. Instead, he's a survivor carrying 43 years of grief.*
 }}
 
-\column
 
 **CORVUS'S OPENING:** ::
 ::
@@ -5922,6 +5922,10 @@ As Aldric escorts party to Great Hall:
 *(Deep breath)*
 *"Let me tell you a story. My name is Corvus Blackwood. I was twelve years old when King Aldric III murdered my family."* 
 }}
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
 
 **CORVUS'S FULL STORY:** ::
 
@@ -5949,16 +5953,14 @@ As Aldric escorts party to Great Hall:
 *"They came at night. Soldiers. Fifty of them. Set fires. My father tried to explain, to show them we were guardians, not villains. They cut him down. My mother screamed that we were innocent. They burned her alive. The servants, the stablehands, the cook who had known me since birth. I HEARD them dying. SCREAMING."* 
 }}
 
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
-
 {{description,note
 *(Voice drops to whisper)*
 *"A servant, bless her memory, hid me in a barrel in the wine cellar. I listened to my family die above me. Smelled their flesh burning. And when it was finally quiet, I crawled out into... nothing. Everything gone. Everyone dead. I was twelve years old."* 
 }}
 
 **DM Note:** Corvus is lying about Marcus. His brother survived the purge and lives near Crossroads under an assumed identity, a man in his forties now, leading refugees. That man's existence is the one secret Corvus guards above all others, including from his own followers, and he will let the party believe every Blackwood but him is dead.
+
+\column
 
 **Party Can Respond:** ::
 
@@ -5992,9 +5994,15 @@ As Aldric escorts party to Great Hall:
 :
 
 *(Looks directly at party)*
-:
+
 *"I'm offering you a choice. Join me. Help me assemble the World-Splitter. Together, we'll hold the kingdoms accountable. Force them to confess their crimes. And if they refuse... we use the Splitter to tear down their palaces and build something better from the ruins."* 
-:
+}}
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
+
+{{description,note
 *"Or... you can try to stop me. Kill me, take the Components, return them to the kingdoms that murdered innocents to protect their lies. Become part of the system that destroys the powerless. Perpetuate the cycle."* 
 :
 *(Sits down, looking exhausted)*
@@ -6024,10 +6032,6 @@ The party can:
 {{description,note
 *"Together, we'll find the remaining Components. The Third is beneath the ocean, in the ruins of House Deepwater's sanctuary. Difficult, but not impossible. Once we have enough power, we'll demand an audience with King Aldric IV. Give him one chance (just ONE) to confess his father's crimes and reform the system. If he refuses... we activate the World-Splitter. Reshape the world by force."* 
 }}
-
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
 
 **Consequences:** ::
 - Party becomes Unbound allies
@@ -6076,7 +6080,7 @@ This becomes a full combat encounter:
 - **4 Unbound Champions** (CR 3 each, arrive Round 2)
 - **Scholar Aldric** (tries to stop the fight, fails)
 - **Environmental factors:** Great Hall has pillars (cover), balcony (high ground), exits (escape routes)
-\column
+
 **Corvus's Combat Dialogue:** ::
 **Round 1:** *"I didn't want this! You could have helped change the world!"* ::
 **Round 3:** *"My family died for truth! I'll die for the same! At least I'll die FIGHTING!"* ::
@@ -6088,6 +6092,10 @@ This becomes a full combat encounter:
 - Components remain with party
 - Unbound fragments (some continue, some surrender)
 - Aldric tries to negotiate surrender: *"He's gone. Please. Stop. We'll stand down. Just... let us bury him with honor."*
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
 
 **If Party Captures Corvus:** ::
 - He's defeated but alive
@@ -6118,10 +6126,6 @@ This becomes a full combat encounter:
 - Decide what to do with the Components
 - Lighter tone but party may feel guilty
 
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
-
 ### Option C: The Middle Path (Difficult)
 
 **If Party Proposes Alternative Solution:** ::
@@ -6133,7 +6137,7 @@ Party must present actual plan:
 - How to get justice for Blackwood family
 - How to reform kingdoms without triggering Worldrend
 - How to honor the dead without killing the living
-
+\column
 **Example Arguments:** ::
 - *"We have Arcturus's testimony. A witness who has haunted that library for two and a half centuries. The truth CAN come out."*
 - *"Use the Components as LEVERAGE, not weapons. Threaten the Worldrend to force confessions."*
@@ -6169,13 +6173,17 @@ Party must present actual plan:
 - Try diplomatic solutions first
 - Complex moral ground (neither hero nor villain)
 - Most satisfying narrative path
-\column
+
 **Act III Setup (Middle Path):** ::
 - Quests 3.1-3.2: The Depths Below and Deepwater Manor (secure the Third Component first)
 - Quest 3.3: The Assembly
 - Quest 3.4: The Primordial Rift
 - Quest 3.5: The Final Battle; if diplomacy fails, assemble Splitter or walk away
 - Best ending potential but requires work
+
+{{pageNumber,auto}}
+{{footnote Act II: The Conspiracy Unveiled}}
+\page
 
 ### Act II Conclusion: Final Scene (varies by choice)
 
@@ -6209,10 +6217,6 @@ Party must present actual plan:
 - Made defining moral choice
 - Set course for Act III
 
-{{pageNumber,auto}}
-{{footnote Act II: The Conspiracy Unveiled}}
-\page
-
 #### Aftermath & Resolution
 
 **If Lord Shadows Defeated:** ::
@@ -6245,7 +6249,7 @@ But reaching it requires:
 2. **Dealing with sahuagin who claim the wreck**
 3. **Surviving deep-sea horrors**
 4. **Racing the Unbound** (they're also going after it)
-\column
+
 ### Act II Epilogue
 
 ##### Read Aloud:
@@ -9019,6 +9023,8 @@ If heroes approach him:
 *Word spreads ahead of you. By the time you reach the capital, the entire city has turned out. Thousands line the streets. The cheering starts at the gate and runs ahead of you like a wave, and underneath it, quieter, is weeping: for those who didn't return, for the truth you carry, for the end of an age and the beginning of another.*
 }}
 
+\column
+
 ### The Throne Room (Two Weeks Later)
 
 ##### Read Aloud:
@@ -9067,15 +9073,15 @@ Heroes demand complete public disclosure. The truth will be proclaimed from ever
 - Riots in major cities
 - House Blackwood officially exonerated; the murdered Goldshore Keepers entered into the record, and House Goldshore told what became of the cousins it never knew it had
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **King Aldric IV's Fate:** ::
 - Offers to abdicate
 - If party insists: Steps down, enters monastery
 - If party allows: Remains king but as "constitutional monarch" with limited power
 - Establishes Truth Commission to investigate all historical injustices
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **One Month Later:** ::
 {{description,note
@@ -9150,6 +9156,10 @@ Heroes use the truth as weapon to completely restructure the kingdom. Nobility s
 *The Republic of Thaldros stands as a beacon. Across the Sundering Sea the Circle of Speakers watches nervously as Aethorian citizens start asking dangerous questions. The heroes who started it, you, are legends now. In one town they toast your name and in the next they spit it. But no one can deny: you changed the world forever.*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **OPTION 4: THE COVER-UP (Dark Choice)** ::
 
 Heroes choose to bury the truth again. Stability matters more than justice.
@@ -9158,11 +9168,6 @@ Heroes choose to bury the truth again. Stability matters more than justice.
 - Corvus's journal destroyed
 - Evidence hidden
 - House Blackwood remains "traitors" in history, and the Keepers stay a plague statistic
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
-
 - Kingdom continues as before
 - Heroes become complicit in the lie
 
@@ -9190,7 +9195,7 @@ Regardless of political choice, heroes must decide the Components' fate (these a
 **OPTION A: THE ONE-SECOND WINDOW** ::
 
 Assemble the artifact, activate it, and overload it from within. Temples ward the site; they cannot unmake the Components themselves.
-
+\column
 **The Ritual:** ::
 {{description,note
 *High Priestess Elara Dawnbringer holds the wards while the five Components lock together. The World-Splitter wakes. For one heartbeat it is whole and awake and hungry, and in that heartbeat you pour every scrap of power you have into it. The artifact resists. It WANTS to exist. Then it tears itself apart. Reality screams. Then silence. The World-Splitter is gone. Forever. The threat is ended.*
@@ -9229,7 +9234,9 @@ Party retains Components personally. Become new guardians.
 }}
 **Consequence:** Hooks for future campaigns. Party must defend Components from threats. ::
 
----
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
 
 **OPTION F: ASSEMBLE AND CONTROL (Dangerous)** ::
 
@@ -9254,10 +9261,6 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *Remains in Black Archive, bitter, disappointed. "Nothing changes. Truth doesn't matter. Power does." A tragic waste of a noble soul.*
 }}
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **PROFESSOR MIRANDA QUESTSEEKER** ::
 
@@ -9296,7 +9299,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *Watches from afar, regrets not joining. Later approaches heroes: "I should have stood with you. I chose order over justice. I'm sorry." Spends rest of career making amends, defending the powerless.*
 }}
-\column
+
 **SAGE CORNELIUS** ::
 
 *If Recruited (His Deep Places Proven Real):*
@@ -9320,6 +9323,10 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 *Continues tending forest. Occasionally sends cryptic messages to heroes via animal messengers. "The world is changing. The trees remember you. They approve."*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **GARRETT STONE (The Redeemed Widower)** ::
 
 *If Shown Mercy:*
@@ -9338,10 +9345,6 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *Promoted to Regional Commander. Never forgets the local heroes who saved her town. Retires honorably after twenty more years of service. Her grandchildren grow up hearing stories: "And then the heroes came..."*
 }}
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 *If Died Protecting Town:*
 {{description,note
@@ -9365,6 +9368,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *His body crumbles. In that moment he remembers who he was before undeath: Magistar Corvellian, court wizard to House Blackwood, who waited too long for meaning. But his phylactery still lies in its pocket dimension beneath Raven's Keep, and a lich is patient.*
 }}
+\column
 *If Survived:*
 {{description,note
 *Disappears into obscurity, which is the worst of the outcomes and should be played as one. He wanted Corvus's body and did not get it, and a lich who has waited three hundred years is patient enough to wait for the next Blackwood. Centuries later, rumors surface of a lich in distant lands, protecting villages from undead. Perhaps redemption is possible, even for the undead.*
@@ -9380,7 +9384,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *Enters monastery. Spends life in service, prayer, and charity. Anonymous monk who was once king. Finds peace he never had on throne. Dies believing he did right thing.*
 }}
-\column
+
 **CORVUS BLACKWOOD / LORD SHADOWS** ::
 
 *If Lived (Stabilized):*
@@ -9404,6 +9408,10 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 - "Guardian of Truth" (if exposed history)
 - "Defender of the Rift"
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **Material Rewards:** ::
 - Estate/land grant in location of choice
 - Lifetime pension from crown
@@ -9419,10 +9427,6 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 - Instant recognition anywhere in Thaldros or Aethoria
 - Doors open everywhere
 - People trust you implicitly
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **INDIVIDUAL EPILOGUE PROMPTS:** ::
 
@@ -9452,6 +9456,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *Nature remembers you. Animals trust you. Ancient forests open for you. You could become legend among druids, or return to simple life in woods. Which calls to you?*
 }}
+\column
 **For Every Hero:** ::
 {{description,note
 *You saved the world. You dragged an old crime into daylight and made a kingdom look at it. You gave a voice to people history had erased, and you proved that being listened to matters, even when it arrives too late to help.*
@@ -9464,7 +9469,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *What will you do with the rest of your story?*
 }}
-\column
+
 ### One Year Later: The Anniversary
 
 ##### Read Aloud:
@@ -9490,6 +9495,10 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 *As stars emerge, Professor Miranda approaches with flask. "To fallen friends?" You drink, to those who died fighting, to those who died believing, to those who changed the world. The flask passes person to person. Former enemies drinking together, acknowledging shared humanity. The Age of Lies is over. The Age of Truth has begun. It won't be easy. But it will be honest. And that's worth everything.*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 ### Twenty Years Later: The Legacy
 
 ##### Read Aloud:
@@ -9501,9 +9510,6 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *History classes teach about the Shattered Oaths, the campaign that changed everything. Scholars debate whether heroes made right choices. Artists create plays, songs, stories about your adventures. Some are accurate. Most aren't. But that's how legends work.*
 }}
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 {{description,note
 *You're older now. Grayer. Scars ache in cold weather. But you're still heroes. Still respected. Still sought for wisdom. Young adventurers approach you: "How did you do it? How did you save the world?"*
@@ -9964,7 +9970,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *Humanity endures. In protected valleys, in sealed cities, in floating islands where reality still works. You become wardens, guardians, leaders. Not of a kingdom. Of survival itself.*
 }}
-\column
+
 **Corvus's Fate:** ::
 
 *If survived:*
@@ -10844,11 +10850,11 @@ Created by House Deepwater's master artificers in the age before the Worldrend u
 
 **Active Powers:** ::
 - **Control Water (1/day):** As an action, you can cast *Control Water* (no components required, spell save DC 17)
-- **Freedom of Movement (1/Long Rest):** As a bonus action, you can grant yourself the effects of *Freedom of Movement* for 1 hour. Once used, this property cannot be used again until you finish a long rest.
 {{pageNumber,auto}}
 {{footnote Appendix B: Magic Items}}
 \page
 
+- **Freedom of Movement (1/Long Rest):** As a bonus action, you can grant yourself the effects of *Freedom of Movement* for 1 hour. Once used, this property cannot be used again until you finish a long rest.
 - **Summon Aquatic Ally (1/week):** As an action, you can summon a **Water Elemental** (as per *Conjure Elemental*) that is friendly to you and your allies. It remains for 1 hour or until dismissed.
 
 **Special Properties:** ::
@@ -10880,7 +10886,7 @@ Forged by Lord Shadows Blackwood from Blackwood ancestral steel, quenched in the
 - **Magic Weapon:** +2 bonus to attack and damage rolls
 - **Necrotic Strike:** Weapon deals an additional 2d8 necrotic damage on each hit
 - **Shadowstrike:** When you hit a creature in dim light or darkness, you can force them to make a DC 15 Constitution saving throw. On a failure, they are blinded until the end of your next turn. Once used, this property cannot be used again until you finish a short rest.
-
+\column
 **Utility Powers:** ::
 - **Darkness (3 charges):** As an action, you can expend 1 charge to cast *Darkness* centered on a point within 60 feet (no components required). The rapier regains 1d3 expended charges daily at dawn.
 - **Shadow Meld:** While in dim light or darkness, you can use a bonus action to become invisible until you move, attack, or cast a spell, or until you are in bright light. Once used, this property cannot be used again until you finish a short rest.
@@ -10912,13 +10918,13 @@ The ancestral sword of House Deepwater, passed down through eight generations. I
 - **Frost Damage:** Weapon deals an additional 2d6 cold damage on each hit
 - **Freezing Strike:** When you roll a 20 on an attack roll with this weapon, the target must succeed on a DC 15 Constitution saving throw or be restrained by ice until the end of your next turn
 
-**Defensive Powers:** ::
-- **Fire Immunity:** While attuned to this weapon, you have immunity to fire damage
-- **Extinguish Flames:** As a bonus action, you can extinguish all nonmagical flames within 30 feet of you
 {{pageNumber,auto}}
 {{footnote Appendix B: Magic Items}}
 \page
 
+**Defensive Powers:** ::
+- **Fire Immunity:** While attuned to this weapon, you have immunity to fire damage
+- **Extinguish Flames:** As a bonus action, you can extinguish all nonmagical flames within 30 feet of you
 - **Freezing Aura:** When in temperatures below freezing, the sword sheds bright light in a 40-foot radius and dim light for an additional 40 feet
 
 **Special Properties:** ::
@@ -10948,7 +10954,7 @@ Captain Malthus Voidcaller commissioned this blade after losing his family in th
 - **Magic Weapon:** +2 bonus to attack and damage rolls
 - **Necrotic Strike:** Weapon deals an additional 2d8 necrotic damage on each hit
 - **Death's Touch:** When you score a critical hit with this weapon, the target must make a DC 16 Constitution saving throw. On a failure, they are paralyzed until the end of your next turn as necrotic energy courses through them.
-
+\column
 **Soul Harvest (Dark Power):** ::
 - When you reduce a creature to 0 hit points with this weapon, you gain temporary hit points equal to your character level that last until your next long rest
 - The blade hungers for souls. If you go 7 days without killing an enemy with this weapon, you have disadvantage on attack rolls with it until you make a kill
@@ -11007,9 +11013,6 @@ Crafted by Professor Miranda Questseeker from whatever dragonscale the party can
 
 **Active Power (Single Use):** ::
 - **Breath Absorption:** When you are caught in a dragon's breath weapon, you can use your reaction to activate the amulet. The amulet absorbs the entire breath weapon, negating all damage to you. The amulet is then consumed and destroyed in a flash of light.
-{{pageNumber,auto}}
-{{footnote Appendix B: Magic Items}}
-\page
 
 **Special:** ::
 - The amulet can absorb breath weapons of any dragon type (fire, cold, acid, lightning, poison, etc.)
@@ -11043,8 +11046,6 @@ Forged in the Forge of Sorrows within Dragon Infernalix's lair. The eternal flam
 **Attunement:** ::
 Requires exposure to open flame during attunement. The blade must be held in fire for 1 minute (doesn't damage the wielder).
 
-\column
-
 ### Cloak of Elvenkind (Tirvandor Variant)
 **Type:** Wondrous Item (Cloak)  
 **Rarity:** Rare  
@@ -11062,6 +11063,11 @@ Created by Silverleaf rangers for covert missions. The original was a gift to a 
 
 **Passive Benefits:** ::
 - **Enhanced Stealth:** You have advantage on Dexterity (Stealth) checks
+
+{{pageNumber,auto}}
+{{footnote Appendix B: Magic Items}}
+\page
+
 - **Sound Dampening:** Your footsteps make no sound, regardless of surface
 - **Chameleon:** The cloak subtly shifts colors to match your environment, granting a +2 bonus to AC when you are in dim light or darkness
 
@@ -11081,9 +11087,6 @@ Created by Silverleaf rangers for covert missions. The original was a gift to a 
 
 **Description:** ::
 A platinum ring set with a small diamond that sparkles with inner light. Inscribed inside the band is a prayer to Aethor, the Liberator. Warm to the touch.
-{{pageNumber,auto}}
-{{footnote Appendix B: Magic Items}}
-\page
 
 **Lore:** ::
 Originally worn by Lord Deepwater, who drowned holding the manor's inner halls. His spirit wore it as a wraith until defeated. The ring retains the blessing he died under.
@@ -11096,7 +11099,7 @@ Originally worn by Lord Deepwater, who drowned holding the manor's inner halls. 
 
 **Special Property:** ::
 - If you are reduced to 0 hit points while wearing this ring, the diamond shatters and releases a burst of radiant energy. All hostile creatures within 10 feet must make a DC 14 Constitution saving throw or take 3d8 radiant damage (half on save). You are automatically stabilized. The ring becomes a mundane platinum band worth 100 gp.
-
+\column
 ## Uncommon Items
 
 ### Wand of Magic Missiles
@@ -11135,6 +11138,10 @@ A well-crafted morningstar with a black iron head and leather-wrapped handle. Th
 **Lore:** ::
 Standard issue for Unbound Recruiters. Enchanted in small batches by faction mages. Serves as both weapon and symbol of rank.
 
+{{pageNumber,auto}}
+{{footnote Appendix B: Magic Items}}
+\page
+
 **Mechanical Properties:** ::
 
 **Offensive Powers:** ::
@@ -11163,9 +11170,6 @@ Created by Deepwater artificers for their underwater expeditions. Allows breathi
 
 **Limitation:** ::
 This necklace provides air, not freedom: it does not help you escape bonds, grapples or restraints.
-{{pageNumber,auto}}
-{{footnote Appendix B: Magic Items}}
-\page
 
 ### Ring of Mind Shielding (Tirvandor Variant)
 **Type:** Ring  
@@ -11179,6 +11183,8 @@ A simple silver band with no decorations. Looks like a wedding ring. Slightly wa
 
 **Lore:** ::
 Created by paranoid Unbound leadership to prevent their plans being discovered through divination. Standard issue for ranking members.
+
+\column
 
 **Mechanical Properties:** ::
 
@@ -11218,6 +11224,10 @@ An orange liquid that bubbles gently. Tastes of smoke and peppers. Critical for 
 **Value:** 750 gp each  
 **Effect:** +2 to hit, normal damage + 2d6 extra damage vs dragons
 
+{{pageNumber,auto}}
+{{footnote Appendix B: Magic Items}}
+\page
+
 **Description:** ::
 Arrows with obsidian heads and shaft fletched with griffon feathers. Tips glow red when near dragons. Crafted by Master Hunter Kael Dragonsbane.
 
@@ -11248,9 +11258,6 @@ Arrows with obsidian heads and shaft fletched with griffon feathers. Tips glow r
 - **Deepwater Ancestral Blade** - Vault treasure
 - **Crown of the Depths** - Vault treasure (legendary)
 - **Amulet of the Black Raven** - Lord Shadows drop, Quest 3.5 (legendary; do not award before the campaign climax)
-{{pageNumber,auto}}
-{{footnote Appendix B: Magic Items}}
-\page
 
 ## Crafting Rules
 
@@ -11260,6 +11267,8 @@ Arrows with obsidian heads and shaft fletched with griffon feathers. Tips glow r
 - Time: 3 weeks (1 week per 1,000 gp of value)
 - Cost: 2,500 gp in materials
 - The dragonscale is the limit, not the gold. Nobody sells it. However many scales the party can find is however many amulets exist
+
+\column
 
 **Potions:** ::
 - Greater Healing (uncommon): caster level 5+, DC 15 Arcana, 1 day, 250 gp
@@ -11294,12 +11303,6 @@ Arrows with obsidian heads and shaft fletched with griffon feathers. Tips glow r
 - Lord Shadows items only if defeated/looted
 - Deepwater hoard is substantial reward for underwater risk
 
----
-
-*Items designed for The Shattered Oaths Campaign*  
-*All mechanics based on SRD content*  
-*Flavor customized for Tirvandor*
-
 {{pageNumber,auto}}
 {{footnote Appendix B: Magic Items}}
 \page
@@ -11328,6 +11331,7 @@ Arrows with obsidian heads and shaft fletched with griffon feathers. Tips glow r
 ## Optional and Variant Monsters
 None of the creatures below appears in an encounter in the adventure. They are here for DMs who want to vary or extend a fight. Where the Field Guide already has the creature, its block wins. The Royal Knight is also the stat block for Quest 3.2's Grave Knights. ::
 }}
+
 {{monster,frame,wide
 ## Shadow Wraith (Unbound Variant)
 *Medium Undead, Chaotic Evil*
@@ -11350,10 +11354,6 @@ Use the **Border Wraith** (*Tirvandor Field Guide*, CR 5), with these changes:
 **War Mage:** use the **War Mage of Thaldros** (*Tirvandor Field Guide*, CR 7). ::
 **Harmony Militia:** use the **Aethorian Militia** (*Tirvandor Field Guide*, CR 1/4). ::
 }}
-
-{{pageNumber,auto}}
-{{footnote Appendix C: Monsters}}
-\page
 
 {{monster,frame,wide
 ## Corrupted Guard
@@ -11384,6 +11384,10 @@ ___
 **Encountered:** Patrols of 4-8 ::
 **Lore:** Thaldros guards who've become cruel through oppression duty. ::
 }}
+
+{{pageNumber,auto}}
+{{footnote Appendix C: Monsters}}
+\page
 
 ## Unbound Creatures
 
@@ -11416,9 +11420,6 @@ ___
 **Encountered:** Groups of 10-20 ::
 **Lore:** Misguided believers in Lord Shadows' vision. ::
 }}
-{{pageNumber,auto}}
-{{footnote Appendix C: Monsters}}
-\page
 
 {{monster,frame,wide
 ## Unbound Priest
@@ -11683,7 +11684,7 @@ ___
 **CR 11:** Sister Mortua · **CR 13:** Captain Malthus Voidcaller · **CR 14:** Lord Shadows  
 **CR 17:** The Lich of Raven's Keep · **CR 22:** Avatar of the Primordial Rift · **CR 24:** Infernalix (asleep)  
 **Optional (this appendix):** Shadow Cultist (1/4), Corrupted Guard (1), Unbound Priest (4), Harmony Champion (6), Shadow Wraith (6), Reality Tear (8), Reality Guardian (10), Shadow Titan (12)  
-
+\column
 ## Encounter Building Notes
 :
 Suggestions for working the optional monsters in. The finale (Quest 3.5) is already Deadly as written; don't add to it. ::
@@ -11700,6 +11701,10 @@ Suggestions for working the optional monsters in. The finale (Quest 3.5) is alre
 **Act III (Levels 10-15):** ::
 - Mixed elite forces
 - Reality guardians, shadow titans
+
+{{pageNumber,auto}}
+{{footnote Appendix C: Monsters}}
+\page
 
 # Appendix D: DM Quick Reference
 
@@ -11726,6 +11731,8 @@ Shattered Oaths and Blood & Coin are separate continuities. Both begin in 1247 C
 If you want them in a single shared world, settle two things before either table starts. Decide which party recovers which of the five Components, then rewrite the other book's acquisition scene as a report of something that already happened. Then decide how Corvus survives the earlier book, because Blood & Coin can kill him at the end of its Act II, which ends around level 10, and Shattered Oaths needs him alive and talking through level 15.
 }}
 
+\column
+
 ## At-a-Glance Campaign Guide
 
 ## Campaign Structure
@@ -11741,9 +11748,6 @@ If you want them in a single shared world, settle two things before either table
 - Quest 2.2: Counsel of Allies - Recruit powerful allies for final battles
 - Quest 2.3: Into the Dragon's Maw - Stop dragon awakening, learn more truth
 - Quest 2.4: The Truth Revealed - Discover full conspiracy, confront Lord Shadows
-{{pageNumber,auto}}
-{{footnote Appendix D: DM Quick Reference}}
-\page
 
 **Act III: The Second Worldrend** (Levels 10-15) ::
 - Quest 3.1: The Depths Below - Descend to the drowned Deepwater estate ahead of the Unbound
@@ -11760,6 +11764,10 @@ If you want them in a single shared world, settle two things before either table
 **Encounters:** Unbound scouts and cultists (CR 1/8 each), Brother Ferrin (Cult Fanatic, CR 2) ::
 **Rewards:** 50-75 gp from Thom plus about 100 gp in loot, Hero reputation, black raven token (clue) ::
 **Key Decision:** How to enter the shrine before the rescue clock runs out, and whether to spare the scouts and cultists ::
+
+{{pageNumber,auto}}
+{{footnote Appendix D: DM Quick Reference}}
+\page
 
 ### Quest 1.2: The Shadowmark Conspiracy (Level 2, 2 sessions)
 **Goal:** Infiltrate Unbound recruitment meeting, capture recruiter ::
@@ -11789,6 +11797,8 @@ If you want them in a single shared world, settle two things before either table
 **Rewards:** 2,000-3,500 gp, historical documents proving Blackwood innocence ::
 **Key Decision:** Reveal truth publicly or keep it secret ::
 
+\column
+
 ### Quest 2.2: Counsel of Allies (Level 6, 1-2 sessions)
 **Goal:** Recruit powerful allies for coming battles ::
 **Key NPCs:** Prof. Miranda Questseeker (CR 9), Kael Dragonsbane (CR 13, Veteran, or the CR 7 ally block below), Captain Thalia Lightbringer (with 4 Knights, CR 3 each), Sage Cornelius, Archdruid Silvaris Oakenheart (CR 15) ::
@@ -11810,16 +11820,16 @@ If you want them in a single shared world, settle two things before either table
 **Rewards:** 4,000-5,000 gp, alliance option ::
 **Key Decision:** Join Lord Shadows, oppose him, or seek the Middle Path ::
 
-{{pageNumber,auto}}
-{{footnote Appendix D: DM Quick Reference}}
-\page
-
 ### Quest 3.1: The Depths Below (Level 10, 2-3 sessions)
 **Goal:** Cross twenty miles of open sea and descend six hundred feet to Deepwater Manor ahead of the Unbound ::
 **Key NPCs:** Sahuagin Baron Sshrek'thal, sahuagin priestess (CR 2), Unbound underwater scouts (CR 2) ::
 **Encounters:** Descent hazards, deep-trench aboleth (CR 10, avoid combat), sahuagin territory, drowning and pressure rules ::
 **Rewards:** 4,000-5,000 gp, passage to the manor, sahuagin alliance if negotiated ::
 **Key Decision:** Bargain with Baron Sshrek'thal (hunt the aboleth) or pay tribute ::
+
+{{pageNumber,auto}}
+{{footnote Appendix D: DM Quick Reference}}
+\page
 
 ### Quest 3.2: Deepwater Manor (Level 11-12, 2-3 sessions)
 **Goal:** Recover the Void Fragment (Third Component) from the sunken Deepwater ruins ::
@@ -11869,14 +11879,12 @@ If you want them in a single shared world, settle two things before either table
 ### Act III - Final Conflict
 - **Lord Shadows Blackwood** (Human, CR 14; the finale's second phase is the Avatar of the Primordial Rift, CR 22) - Main antagonist, tragic villain
 - **High Mage Arcturus** (Human ghost, CR 11) - Mentor, potential sacrifice
+- **Noble House Leaders** (Various, CR 8-10) - Political allies/obstacles
+- **Unbound Lieutenants** (Various, CR 11-14) - Elite enemy commanders
 
 {{pageNumber,auto}}
 {{footnote Appendix D: DM Quick Reference}}
 \page
-
-- **Noble House Leaders** (Various, CR 8-10) - Political allies/obstacles
-- **Unbound Lieutenants** (Various, CR 11-14) - Elite enemy commanders
-
 
 ## Important DCs
 
@@ -12553,8 +12561,6 @@ Use these for richer interactions in Silverpine and academy-adjacent areas. Each
 - Party hears about it later (guilt?)
 - Harder rescue later (run it like Encounter 1.1B, with Unbound holding the Miller boy)
 
-\column
-
 **CONSEQUENCES:** ::
 - Direct hook into main campaign
 - Party's choice affects Mapleshire's fate
@@ -12641,8 +12647,6 @@ Use these for richer interactions in Silverpine and academy-adjacent areas. Each
 - **Potion of Greater Healing** (150 gp; 100 gp at cost from allies) - 4d4+4 HP (Act II onward)
 - **Antitoxin** (50 gp) - Advantage on poison saves for 1 hour
 - **Rope of Climbing** (uncommon) - 60 ft, climbs on command
-
-\column
 
 ### Uncommon Magic Items (Quests 1.3-2.2)
 - **+1 Weapon** - Standard combat upgrade
@@ -12948,11 +12952,6 @@ Use these for richer interactions in Silverpine and academy-adjacent areas. Each
 - Heroic motivations (not mercenary or amoral)
 - Willing to investigate and pursue justice
 - Open to moral complexity (not black-and-white thinkers)
-
-{{pageNumber,auto}}
-{{footnote Appendix D: DM Quick Reference}}
-\page
-
 - Backstory connections to Silverpine or Thaldros welcome
 - Consider: Why would your character care about historical injustice?
 
@@ -12968,6 +12967,10 @@ Use these for richer interactions in Silverpine and academy-adjacent areas. Each
 2. How does your character feel about historical wrongs?
 3. Would your character join a villain with just cause?
 4. What line won't your character cross, even for good reasons?
+
+{{pageNumber,auto}}
+{{footnote Appendix D: DM Quick Reference}}
+\page
 
 ## Alternate Endings Overview
 
@@ -13008,11 +13011,6 @@ The book has four endings, one per epilogue.
 ### If Players Are More Morally Flexible
 - Emphasize Lord Shadows' legitimate grievances
 - Show victims of original conspiracy more prominently
-
-{{pageNumber,auto}}
-{{footnote Appendix D: DM Quick Reference}}
-\page
-
 - Make kingdom authorities more obstructively corrupt
 - Present alliance option earlier and more clearly
 - Redemption path should be central storyline
@@ -13043,10 +13041,14 @@ The book has four endings, one per epilogue.
 ### Act I Highlights
 - First seeing Silverpine (a living forest-city, cozy but anxious)
 - Elder Thom's grief over nephew Merrin
-\column
 - Discovering black raven tokens (ominous clue)
 - First glimpse of the Unbound's reach (raven tokens, a shrine ritual, a rescue against the clock)
 - Garrett's testimony (moral complexity introduced)
+
+{{pageNumber,auto}}
+{{footnote Appendix D: DM Quick Reference}}
+\page
+
 - Journey through wilderness (adventure bonding)
 - Raven's Keep fortress assault (epic dungeon crawl)
 - Finding the Shadow Shard (major artifact discovery)
@@ -13061,7 +13063,7 @@ The book has four endings, one per epilogue.
 - Lord Shadows explaining his motivation (sympathetic villain)
 - The Flame Heart's recovery (a step toward the World-Splitter)
 - Alliance offer (campaign-defining choice)
-
+\column
 ### Act III Highlights
 - Undersea descent (pressure, sahuagin, the aboleth)
 - Deepwater Manor's drowned halls (ghosts, Malthus's ambush, Lady Nerida's oath)
@@ -13123,6 +13125,8 @@ The book has four endings, one per epilogue.
 
 **Full Prophecy Meaning:** <span class="cb"></span>Unknown  <span class="cb"></span>Partially Known  <span class="cb"></span>Fully Understood
 
+\column
+
 ### Noble House Alliances
 
 | House | Status | Influence |
@@ -13134,8 +13138,6 @@ The book has four endings, one per epilogue.
 | House Silverleaf | <span class="cb"></span>Allied <span class="cb"></span>Neutral <span class="cb"></span>Enemy | ___/10 |
 
 **Political Balance:** <span class="cb"></span>Thaldros <span class="cb"></span>Aethoria <span class="cb"></span>Balanced <span class="cb"></span>Chaos
-
-\column
 
 ### The Worldrend Investigation
 
@@ -13205,6 +13207,8 @@ The book has four endings, one per epilogue.
 - <span class="cb"></span>Lord Shadows' true identity
 - <span class="cb"></span>How to stop Second Worldrend without killing
 
+\column
+
 ### Session Tracker
 
 **Current Session:** _____  
@@ -13219,8 +13223,6 @@ The book has four endings, one per epilogue.
 - <span class="cb"></span>Set up battle maps
 - <span class="cb"></span>Review stat blocks
 - <span class="cb"></span>Plan consequences of last session's choices
-
----
 
 **Remember: The goal is not to "win" - it's to make choices that define the kind of hero your party wants to be!**
 
@@ -13398,7 +13400,7 @@ This section contains printable handouts to enhance immersion. Each handout incl
 {{footnote Appendix E: Player Handouts}}
 \page
 
-![Corvus Letter](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/handouts/tirvandor-so-corvus-letter-marcus.png){position:absolute,top:150px,right:-25px,width:70%}
+![Corvus Letter](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/handouts/tirvandor-so-corvus-letter.png){position:absolute,top:150px,right:-25px,width:70%}
 
 ## Corvus Blackwood's Letter to His Brother
 :
@@ -13674,7 +13676,7 @@ Domain: Air and Storms (fury of the elements)
 {{footnote Appendix E: Player Handouts}}
 \page
 
-![Undercity Map](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/handouts/tirvandor-so-undercity-map-key.png){position:absolute,top:50px,right:-30px,width:66%}
+![Undercity Map](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/handouts/tirvandor-so-undercity-map.png){position:absolute,top:50px,right:-30px,width:66%}
 
 ## Arcturus's Map of the Undercity
 {{wide
@@ -14080,15 +14082,13 @@ Notes: _______________________________________________
 - Family crypt entrance
 - Courtyard with memorial stones
 - Overgrown gardens
-
+\column
 **Encounters:** ::
 - Blackwood dead (the vault's wraiths)
 - Scavenger ghouls (optional)
 - Memory echoes of the 1092 siege (optional)
 
-\column
-
-<div class="col-img">![map](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/maps/blackwood-family-estate-ruins_converted.jpg){position:absolute,top:275px,right:20px,width:58%}</div>
+<div class="col-img">![map](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/maps/blackwood-family-estate-ruins_converted.jpg){position:absolute,top:305px,right:20px,width:58%}</div>
 
 
 {{pageNumber,auto}}
@@ -14150,6 +14150,8 @@ Notes: _______________________________________________
 - Central circular nexus
 - Ancient Primordial stonework and runes
 - Multiple guardian statues/constructs
+
+\column
 
 **Encounters:** ::
 - Ancient Guardian (CR 8)
@@ -14475,11 +14477,6 @@ She's also noticed she's being watched. Someone's been following her. She doesn'
 {{footnote Appendix G: Campaign-Specific NPCs}}
 \page
 
-{{descriptive
-#### DM Note: A Figure from History
-**Lord Aldric Blackwood III** led House Blackwood in the war of 1089 to 1092 CR and died at the block when Raven's Keep fell. The acts quote him: his code phrase calms the vault's wraiths (Quest 1.4), and Arcturus hands over the signet ring cut from his hand (Quest 2.1). Use the block below only if the party meets him as a spirit; the World Guide reports ghostly figures in Blackwood colors at the Keep. The **Whispering Patron** is real: the founder, Lord Garrett Blackwood, made that pact, and its whisper runs in the bloodline (see the GM Guide). A house can carry an old shadow and still be innocent of what the Crown charged it with.
-}}
-
 {{monster,frame,wide
 ## Lord Aldric Blackwood III
 *Medium undead, chaotic neutral*
@@ -14516,6 +14513,11 @@ ___
 ### Reactions
 ***Parry.*** :: Adds +4 AC against one melee attack.
 *"Better to die free than live enslaved to tyrants."*
+}}
+
+{{descriptive,wide
+#### DM Note: A Figure from History
+**Lord Aldric Blackwood III** led House Blackwood in the war of 1089 to 1092 CR and died at the block when Raven's Keep fell. The acts quote him: his code phrase calms the vault's wraiths (Quest 1.4), and Arcturus hands over the signet ring cut from his hand (Quest 2.1). Use the block below only if the party meets him as a spirit; the World Guide reports ghostly figures in Blackwood colors at the Keep. The **Whispering Patron** is real: the founder, Lord Garrett Blackwood, made that pact, and its whisper runs in the bloodline (see the GM Guide). A house can carry an old shadow and still be innocent of what the Crown charged it with.
 }}
 
 {{pageNumber,auto}}
@@ -14557,201 +14559,201 @@ The Crown never got what it came for. The Shard stayed in its vault, behind a do
 ##### Index
 
 - The Aethorian Harmony
-  - also 29, 33, 43, 108, 164, 170, 172
+  - also 29, 32, 42, 107, 162, 168, 170
 - Alden Quickbarrow
-  - also 18, 140, 141
+  - also 18, 138, 139
 - Amulet of the Black Raven
-  - item description, 126
-  - also 68, 115, 132, 141
+  - item description, 125
+  - also 68, 114, 131, 139
 - Arcanus the Undying
-  - profile, 118
-  - also 32
+  - profile, 117
+  - also 31
 - Archdruid Silvaris Oakenheart
-  - also 44, 53, 57, 61, 141, 158
+  - also 43, 52, 56, 59, 139, 156
 - The Ash Prophet
-  - profile, 123
+  - profile, 122
 - The Black Archive
-  - main entry, 35
-  - also 34, 39, 102, 140, 161, 181
+  - main entry, 34
+  - also 35, 38, 102, 138, 159, 179
 - Black Raven Token
-  - item description, 159
-  - also 5, 6, 9
+  - item description, 157
+  - also 5, 7, 9
 - The Blackwood curse
-  - also 99, 107, 110
+  - also 98, 109
 - Blackwood Rebellion, 15
 - The Bound Ancients
-  - also 50, 52, 55
+  - also 50, 51, 54
 - Bran Wolfsbane
-  - also 4, 8
+  - also 4, 9
 - The Broken Wheel Inn
   - main entry, 4
-  - also 5, 9, 10, 46, 141, 159
+  - also 5, 9, 10, 45, 139, 157
 - Brother Ferrin
   - also 6, 7, 8, 140
 - Brother Malachi
-  - also 11, 12, 13, 14, 15, 40
+  - also 12, 13, 14, 15, 39
 - Captain Blacksail
-  - profile, 124
+  - profile, 123
 - Captain Lyra Swiftwind
-  - also 4, 9, 34, 140, 150, 151, 153, 172
+  - also 4, 9, 33, 139, 149, 151, 170
 - Captain Thalia Lightbringer
-  - also 44, 47, 120, 140, 141, 150, 153, 158
+  - also 43, 47, 119, 138, 139, 149, 151, 156
 - Cassiel the Elder
-  - also 28, 29, 30, 31, 35, 41
+  - also 28, 29, 30, 31, 34, 40
 - The Circle of Seven (Worldrend)
-  - also 85, 96, 143, 170
+  - also 84, 95, 141, 168
 - The Circle of Seven Speakers (Aethoria)
-  - also 101, 143, 170
+  - also 100, 141, 168
 - Corvus Blackwood
-  - profile, 114
-  - also 1, 31, 81, 109, 147, 187
+  - profile, 113
+  - also 1, 31, 80, 108, 146, 185
 - Crossroads
-  - main entry, 107
-  - also 67, 99, 110, 115, 139
+  - main entry, 106
+  - also 66, 98, 109, 114, 137
 - Crown of the Depths
-  - item description, 126
-  - also 84, 132, 141
+  - item description, 125
+  - also 83, 131, 139
 - Deepwater Ancestral Blade
-  - item description, 127
-  - also 84, 132
+  - item description, 126
+  - also 83, 131
 - Deepwater Manor
-  - main entry, 76
-  - also 2, 74, 79, 126, 140, 156
+  - main entry, 75
+  - also 2, 73, 78, 125, 139, 154
 - Dragon Infernalix
-  - also 2, 42, 48, 58, 103, 180
+  - also 2, 41, 47, 57, 102, 178
 - Dragon-Warding Amulets
   - item description, 128
-  - also 45, 132, 133
+  - also 44, 131
 - Elder Thom Oakheart
-  - also 4, 15, 46, 141, 145, 153, 156, 159
+  - also 4, 15, 45, 139, 143, 151, 154, 157
 - Elowen Gray
-  - profile, 183
-  - also 184, 185
+  - profile, 181
+  - also 182, 183
 - The Faceless Assassin
-  - profile, 122
+  - profile, 121
 - Flame Heart
-  - also 21, 33, 76, 140, 143, 156, 157, 172
+  - also 21, 32, 138, 141, 154, 155, 170
 - The Forest Guard, 15
 - Garrett Stone (the mason)
-  - also 5, 10, 13, 15, 40, 142, 154, 159
+  - also 10, 13, 14, 39, 139, 151, 157
 - Goldreach
-  - also 4, 29
+  - also 29
 - The Goldshore Keepers
-  - also 33, 66, 82, 100, 164, 172
+  - also 29, 66, 82, 99, 163, 170
 - High Mage Arcturus
-  - also 39, 44, 69, 90, 154, 181
+  - also 38, 43, 68, 88, 152, 179
 - House Blackwood
-  - also 2, 34, 83, 140, 164
+  - also 2, 33, 82, 138, 163
 - House Deepwater
-  - also 29, 33, 70, 76, 126, 127, 164, 172
+  - also 29, 32, 69, 75, 125, 126, 162, 170
 - House Goldshore
-  - also 29, 41, 66, 100, 143, 157
+  - also 29, 40, 66, 99, 141, 155
 - House Thandris
-  - also 37, 115, 116, 143, 157
+  - also 36, 114, 115, 141, 155
 - The Iron Guild
-  - also 107, 110
+  - also 106, 109
 - Kael Dragonsbane
-  - also 44, 46, 63, 132, 141, 150, 153, 158
+  - also 43, 45, 63, 131, 139, 149, 151, 156
 - Kael Voidwhisper
-  - profile, 124
+  - profile, 123
 - Kaer Thandros
-  - main entry, 178
-  - also 2, 35, 47, 64, 101, 172
+  - main entry, 176
+  - also 2, 34, 45, 62, 100, 170
 - King Aldric III
-  - also 29, 43, 78, 99, 116, 169
+  - also 29, 42, 77, 98, 115, 167
 - King Aldric IV Thandris
-  - also 42, 67, 88, 102, 141, 172
+  - also 41, 67, 86, 101, 139, 170
 - Lady Nerida
-  - also 81, 82, 83, 84, 100
-- The Lightbringers, 89
+  - also 81, 82, 83, 99
+- The Lightbringers, 88
 - Lord Aldric Blackwood III
-  - profile, 186
-  - also 31, 42
+  - profile, 184
+  - also 31, 41
 - Lord Garrett Blackwood
-  - also 186
+  - also 184
 - Malthus Voidcaller
-  - profile, 119
-  - also 6, 33, 81, 95, 128, 142
+  - profile, 118
+  - also 6, 32, 80, 94, 127, 141
 - Marcus Blackwood
-  - also 99, 107, 110, 139, 184
+  - also 98, 106, 109, 137, 182
 - Merrin
-  - also 4, 9, 15, 46, 104, 153, 156, 159
+  - also 4, 9, 15, 45, 103, 151, 153, 157
 - Morgana Shadowveil
-  - profile, 125
+  - profile, 124
 - Nereus
-  - also 78, 79
-- The One-Second Window, 86
+  - also 77, 78
+- The One-Second Window, 84
 - Palace Port
-  - also 70, 76, 88
+  - also 69, 75, 88
 - The Primordial Rift
   - main entry, 88
-  - also 2, 84, 87, 99, 107, 141
+  - also 2, 83, 86, 98, 106, 139
 - The Primordials
-  - also 2, 57, 85, 96, 118, 168
+  - also 2, 56, 84, 95, 117, 166
 - Prince Aldric
-  - also 41, 76, 82, 100, 119, 165
+  - also 40, 75, 82, 99, 118, 163
 - Professor Miranda Questseeker
-  - also 34, 47, 85, 103, 141, 172
+  - also 33, 46, 84, 102, 139, 170
 - Prophecy Fragment
-  - item description, 157
-  - also 8, 163
+  - item description, 155
+  - also 8, 161
 - Raven's Keep
   - main entry, 15
-  - also 2, 21, 62, 99, 139, 172
+  - also 2, 19, 62, 98, 138, 170
 - Sage Cornelius the Elder
-  - also 44, 50, 54, 55, 140, 141, 150, 158
+  - also 43, 49, 53, 54, 138, 139, 148, 156
 - Scholar Aldric Moonshadow
-  - profile, 124
-  - also 65, 140
+  - profile, 123
+  - also 65, 138
 - The Second Purge
-  - also 10, 19, 41, 115, 116, 119, 161, 165
+  - also 10, 19, 40, 115, 159, 163
 - The Second Worldrend
-  - also 2, 72, 85, 99, 112, 172
+  - also 2, 71, 84, 98, 111, 170
 - Shadow Shard
-  - also 21, 140, 150, 157, 165, 186
-- The Shadow Syndicate, 124
+  - also 21, 138, 149, 156, 163, 185
+- The Shadow Syndicate, 123
 - Silverpine
   - main entry, 2
-  - also 3, 16, 29, 43, 103, 184
+  - also 3, 16, 28, 42, 102, 182
 - The Silverwood
-  - also 2, 15, 35, 52, 64, 150
+  - also 2, 15, 34, 51, 63, 148
 - Sister Mortua
-  - profile, 121
-  - also 60, 62, 81, 97, 140, 142
+  - profile, 120
+  - also 59, 61, 80, 96, 139, 141
 - Stone Crown
-  - also 21, 33, 84, 92, 150, 172
+  - also 21, 32, 84, 92, 148, 170
 - Storm Eye
-  - also 21, 33, 84, 92, 150, 172
+  - also 21, 32, 84, 92, 148, 170
 - The Sundering Sea
-  - also 2, 67, 70, 71, 73, 88, 101, 170
+  - also 2, 66, 69, 70, 72, 88, 100, 168
 - Thornwood Shrine
   - main entry, 7
-  - also 40, 159, 163
+  - also 39, 157, 161
 - Tilda Applecross
-  - also 4, 10, 15, 46, 140, 141
+  - also 4, 10, 15, 45, 137, 139
 - Torin Ironforge
   - also 10, 15
 - The Unbound
-  - also 2, 33, 71, 99, 135, 181
+  - also 2, 32, 70, 98, 133, 179
 - Vengeance (rapier)
-  - item description, 127
-  - also 2, 68, 100, 114, 115, 132, 151, 171
+  - item description, 126
+  - also 2, 67, 99, 113, 114, 131, 149, 169
 - Vex Ironscar
-  - profile, 125
+  - profile, 124
 - Void Fragment
-  - also 21, 29, 76, 83, 141, 143, 157, 172
-- The Void Staff, 115, 128
+  - also 21, 29, 75, 82, 139, 141, 155, 170
+- The Void Staff, 114, 127
 - Voidblade
-  - item description, 128
-  - also 33, 80, 81, 119, 132
+  - item description, 127
+  - also 33, 79, 80, 118, 131
 - The War of Shattering
-  - also 57, 85
+  - also 56, 85
 - The Whispering Void
-  - profile, 123
+  - profile, 122
 - The Worldrend
-  - also 2, 64, 84, 101, 140, 176
+  - also 2, 63, 83, 100, 139, 174
 - The World-Splitter
-  - also 2, 45, 84, 103, 145, 180
+  - also 2, 44, 83, 102, 144
 }}
 
 {{pageNumber,auto}}
