@@ -7117,7 +7117,7 @@ ___
 }}
 
 **Appearance:** 20s, resembles Corvus, scholar's clothing, desperate eyes, frightened but determined ::
-
+\column
 **Who She Is:** ::
 - Corvus's daughter (uses "Corvus" as surname rather than "Blackwood" to avoid the dangerous association with her father's outlawed house)
 - Former Unbound believer
@@ -7173,6 +7173,10 @@ ___
 *Yes, the price is high. Yes, you'll lose free will. But you'll also lose suffering. Pain. War. Isn't that worth it?"*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
+
 **If PCs threaten to stop him:** ::
 
 {{description,note
@@ -7183,9 +7187,6 @@ ___
 
 *I'm sorry. You were good mercenaries. But the new world has no place for doubters."*
 }}
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
 
 **If PCs threaten him, the boss fight begins (Option 1).** ::
 
@@ -7208,6 +7209,20 @@ ___
 - Unbound collapses without leader
 - World saved from restructuring
 - You're heroes (to some)
+
+**If you lose:** ::
+- Corvus captures you
+- Imprisoned until restructuring
+- Bad ending (experience new world firsthand)
+
+**Consequences of victory:** ::
+- No payment (killed employer)
+- Reputation: -20 with remaining Unbound
+- Reputation: +10 with both sides (removed mutual threat)
+- Components in your possession (very dangerous)
+- What do you do with them?
+
+**Difficulty:** Corvus (7,200 XP) and three Cult Fanatics (1,350 XP) = 8,550 XP, Deadly for four 8th-level characters (8,400 XP).
 
 {{monster,frame,wide
 ## Corvus Blackwood (Powered by Two Components)
@@ -7269,19 +7284,9 @@ ___
 ***Counterspell.*** When a creature within 60 feet casts a spell, Corvus can attempt to counter it.
 }}
 
-**Difficulty:** Corvus (7,200 XP) and three Cult Fanatics (1,350 XP) = 8,550 XP, Deadly for four 8th-level characters (8,400 XP).
-
-**If you lose:** ::
-- Corvus captures you
-- Imprisoned until restructuring
-- Bad ending (experience new world firsthand)
-
-**Consequences of victory:** ::
-- No payment (killed employer)
-- Reputation: -20 with remaining Unbound
-- Reputation: +10 with both sides (removed mutual threat)
-- Components in your possession (very dangerous)
-- What do you do with them?
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
 
 #### **Option 2: JOIN CORVUS**
 
@@ -7293,13 +7298,11 @@ ___
 - Perfect world worth the price
 - Free will causes suffering
 
+
+
 **Consequences:** ::
 - Continue working for Unbound
 - Help collect remaining Components
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
-
 - Enable apocalypse
 - Become architects of "perfect" tyranny
 - Quest 2.5 involves completing restructuring
@@ -7346,7 +7349,7 @@ ___
 - Everyone hunts you
 - Temptation to use them yourself
 - Can you resist Components' influence?
-
+\column
 #### **Option 5: Sabotage From Within**
 
 **Pretend to stay loyal, sabotage secretly:** ::
@@ -7358,8 +7361,6 @@ ___
 - Secretly work against him
 - Feed intelligence to both sides
 - Destroy Components when opportunity arises
-
-\column
 
 **If successful:** ::
 - Continue Unbound missions outwardly
@@ -7405,7 +7406,13 @@ ___
 ##### Read Aloud:
 {{description,note
 *The world shifted. You learned the truth. You made your choice. Now you live with it.*
+}}
 
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
+
+{{description,note
 *War continues. Factions maneuver. But you're no longer naive. You know what you're fighting for, or against. You know the costs.*
 
 *And in two months, everything will come to a head. The final battle. The last choice. But that's Act II's end.*
@@ -7416,9 +7423,7 @@ ___
 
 *This is where the truth dies or spreads.*
 }}
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
+
 
 ## Level Up
 
@@ -7474,9 +7479,6 @@ ___
 **All choices are valid:** ::
 - Stay loyal = pragmatic
 - Switch sides = adaptive
-
-\column
-
 - Go independent = principled
 - Expose corruption = heroic
 - Violence = emotional
@@ -7533,11 +7535,13 @@ Everyone wants into the Royal Vault.
 **Duration:** 3-4 sessions   ::
 **Objective:** Infiltrate Royal Vault, steal critical intelligence/artifact/gold   ::
 **Key NPCs:** Rival heist teams, Vault Guardian, faction contacts   ::
-**Rewards:** 3,000-10,000gp + vault contents   ::
-**Theme:** "Heist meets political conspiracy" ::
+
 {{pageNumber,auto}}
 {{footnote Act II: Power Plays}}
 \page
+
+**Rewards:** 3,000-10,000gp + vault contents   ::
+**Theme:** "Heist meets political conspiracy" ::
 
 ## Quest Setup
 
@@ -7635,6 +7639,10 @@ The Royal Vault is built beneath the treasury building, five levels underground.
 
 **You can choose buyer AFTER the heist**
 
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
+
 ## Phase 1: Intelligence Gathering
 
 **One week to prepare. PCs must gather intel:**
@@ -7645,9 +7653,6 @@ The Royal Vault is built beneath the treasury building, five levels underground.
 {{description,note
 *Royal Vault built 500 years ago by dwarf architects. Five levels deep. Never successfully robbed. Three attempted heists, all thieves executed.*
 }}
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
 
 **Investigation DC 16 (Security Systems):** ::
 *Five layers of security:*
@@ -7750,6 +7755,10 @@ The Royal Vault is built beneath the treasury building, five levels underground.
 
 **Threat Level:** MEDIUM (reckless but dangerous) ::
 
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
+
 ### **Team 3: The Betrayers (Your Former Faction)**
 
 **If PCs switched sides in Quest 2.3, their OLD faction sends team:** ::
@@ -7758,9 +7767,6 @@ The Royal Vault is built beneath the treasury building, five levels underground.
 - **A Thaldros captain** (if betrayed Thaldros, CR 3)
 - **Republican Commandos** (if betrayed Aethoria, CR 6 team)
 - **2 Unbound Assassins** (if betrayed Corvus, CR 8 each)
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
 
 **Their Plan:** ::
 - Hit vault at midnight
@@ -7840,7 +7846,6 @@ The Royal Vault is built beneath the treasury building, five levels underground.
 
 **PCs choose approach and execute.** ::
 
-
 ## Phase 3: The Infiltration
 
 ### **Getting Inside**
@@ -7871,6 +7876,10 @@ The Royal Vault is built beneath the treasury building, five levels underground.
 - Deception DC 16: "Official inspection, by order of Commander [name]"
 - Persuasion DC 18 if they're suspicious
 
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
+
 **Challenge 3: Maintaining Cover** ::
 - Performance DC 14 to act like you belong
 - Insight DC 13 to read guard suspicion
@@ -7884,9 +7893,6 @@ The Royal Vault is built beneath the treasury building, five levels underground.
 **Challenge 2: Timing Entry** ::
 - 3-round window when guards redeploy
 - Must reach vault in 3 rounds or alarm triggers
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
 
 **Challenge 3: Speed Entry** ::
 - Thieves' tools DC 16 but you have disadvantage (rushing)
@@ -7989,6 +7995,9 @@ The Royal Vault is built beneath the treasury building, five levels underground.
 **6 Unbound Cultists** (Unbound Cultists, Appendix C, CR 1/8) ::
 **Their Goal:** Get Component #4, kill anyone who interferes ::
 
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
 
 ### **Enemy: The Revenge Squad**
 
@@ -8004,48 +8013,8 @@ The Royal Vault is built beneath the treasury building, five levels underground.
 - **2 Unbound Assassins** (Assassin stats, CR 8 each)
 
 **Their Goal:** Kill PCs, ruin heist ::
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
 
 ### **Enemy: The Vault Guardian**
-
-{{monster,frame,wide
-## Vault Guardian
-*Huge construct, unaligned*
-___
-**Armor Class** :: 19 (natural armor)
-**Hit Points** :: 210 (20d12 + 80)
-**Speed** :: 30 ft.![vault_guardian](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/npcs/vault-guardian-golem.jpg){width:325px,mix-blend-mode:multiply}
-___
-|  STR  |  DEX  |  CON  |  INT  |  WIS  |  CHA  |
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|24 (+7)|10 (+0)|18 (+4)|6 (-2)|12 (+1)|1 (-5)|
-___
-**Damage Immunities** :: poison, psychic; bludgeoning, piercing, slashing from nonmagical attacks
-**Condition Immunities** :: charmed, exhaustion, frightened, paralyzed, petrified, poisoned
-**Senses** :: darkvision 120 ft., tremorsense 60 ft., passive Perception 11
-**Languages** :: understands Common but doesn't speak
-**Challenge** :: 10 (5,900 XP)
-___
-***Immutable Form.*** Immune to form-altering effects.
-
-***Magic Resistance.*** Advantage on saves vs spells.
-
-***Magic Weapons.*** Attacks are magical.
-
-***Antimagic Vulnerability.*** *Dispel magic* (DC 19) shuts it down for 1 minute.
-### Actions
-***Multiattack.*** Two slam attacks OR one slam + force beam.
-
-***Slam.*** *Melee Weapon Attack:* +11 to hit, reach 10 ft., one target. *Hit:* 25 (4d8 + 7) bludgeoning damage.
-
-***Force Beam.*** *Ranged Spell Attack:* +11 to hit, range 120 ft., one target. *Hit:* 27 (6d8) force damage, and the target must succeed on a DC 19 Strength save or be pushed 20 feet.
-
-***Alarm (Recharge 5-6).*** Sounds vault-wide alarm. 20 more guards arrive in 5 rounds.
-
-***Vault Lockdown (1/Day).*** Seals all exits for 10 minutes. No teleportation in or out.
-}}
 
 #### Tactics
 
@@ -8085,12 +8054,50 @@ ___
 **Speed:** ::
 - Ignore fighting
 - Rush to targets
+- Grab what you came for
+- Flee immediately
+
+{{monster,frame
+## Vault Guardian
+*Huge construct, unaligned*
+___
+**Armor Class** :: 19 (natural armor)
+**Hit Points** :: 210 (20d12 + 80)
+**Speed** :: 30 ft.
+![vault_guardian](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/npcs/vault-guardian-golem.jpg){width:260px,mix-blend-mode:multiply}
+___
+|  STR  |  DEX  |  CON  |  INT  |  WIS  |  CHA  |
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|24 (+7)|10 (+0)|18 (+4)|6 (-2)|12 (+1)|1 (-5)|
+___
+**Damage Immunities** :: poison, psychic; bludgeoning, piercing, slashing from nonmagical attacks
+**Condition Immunities** :: charmed, exhaustion, frightened, paralyzed, petrified, poisoned
+**Senses** :: darkvision 120 ft., tremorsense 60 ft., passive Perception 11
+**Languages** :: understands Common but doesn't speak
+**Challenge** :: 10 (5,900 XP)
+___
+***Immutable Form.*** Immune to form-altering effects.
+
+***Magic Resistance.*** Advantage on saves vs spells.
+
+***Magic Weapons.*** Attacks are magical.
+
+***Antimagic Vulnerability.*** *Dispel magic* (DC 19) shuts it down for 1 minute.
+### Actions
+***Multiattack.*** Two slam attacks OR one slam + force beam.
+
+***Slam.*** *Melee Weapon Attack:* +11 to hit, reach 10 ft., one target. *Hit:* 25 (4d8 + 7) bludgeoning damage.
+
+***Force Beam.*** *Ranged Spell Attack:* +11 to hit, range 120 ft., one target. *Hit:* 27 (6d8) force damage, and the target must succeed on a DC 19 Strength save or be pushed 20 feet.
+
+***Alarm (Recharge 5-6).*** Sounds vault-wide alarm. 20 more guards arrive in 5 rounds.
+
+***Vault Lockdown (1/Day).*** Seals all exits for 10 minutes. No teleportation in or out.
+}}
+
 {{pageNumber,auto}}
 {{footnote Act II: Power Plays}}
 \page
-
-- Grab what you came for
-- Flee immediately
 
 ## The Targets
 
@@ -8214,6 +8221,7 @@ ___
 - Personal power
 - Very valuable
 - Legendary gear
+
 {{pageNumber,auto}}
 {{footnote Act II: Power Plays}}
 \page
@@ -8339,11 +8347,11 @@ ___
 - 5,000gp in gold
 - 2-3 magic items
 - War Conspiracy docs (priceless)
+- The shard of Component #4 (dangerous)
+
 {{pageNumber,auto}}
 {{footnote Act II: Power Plays}}
 \page
-
-- The shard of Component #4 (dangerous)
 
 **If exposed conspiracy:** ::
 - 0gp (no buyers)
@@ -8646,7 +8654,7 @@ ___
 - Hold the line
 
 **This is desperate defense.** ::
-
+\column
 **If PCs hold 5 rounds:** ::
 - Thaldros assault breaks
 - First wave repelled
@@ -8709,13 +8717,14 @@ ___
 *"But I'm still a soldier. I'll die like one."*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
+
 **PCs can:** ::
 - **Kill her:** Symbolic victory, no mercy
 - **Force surrender:** Take prisoner, use as leverage
 - **Let her retreat:** Honorable combat
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
 
 ### **Outcome: Aethoria Victory**
 
@@ -8770,7 +8779,7 @@ ___
 
 *This is what we've worked for. This is salvation."*
 }}
-
+\column
 ### **Phase 1: STEAL COMPONENT #4 (Thaldros King)**
 
 **Infiltrate Thaldros royal command:** ::
@@ -8820,7 +8829,13 @@ ___
 ##### Read Aloud:
 {{description,note
 *You return to Corvus with both Components. He now has all five. His hands shake with anticipation.*
+}}
 
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
+
+{{description,note
 *"Perfect. PERFECT! Now, the ritual. Reality will bend. The world will change. Humanity will be saved."*
 
 *(He begins arranging Components in circle: intricate pattern, glowing with power)*
@@ -8845,14 +8860,11 @@ ___
 *Corvus chants. Components pulse with power. Reality TEARS.*
 
 *Across the battlefield, soldiers stop fighting. They CHANGE. Eyes glaze. Expressions flatten. Free will... gone.*
-
-*Cities across the world: Same effect. Thousands upon thousands simply... stop. Then fall. Dead. Necessary casualties.*
 }}
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
-
+\column
 {{description,note
+*Cities across the world: Same effect. Thousands upon thousands simply... stop. Then fall. Dead. Necessary casualties.*
+
 *You feel it: pull on your mind. But Components protect you. You're exempt. Wardens of New Order.*
 
 *The old world dies. The new world is born.*
@@ -8874,21 +8886,14 @@ ___
 - Power over thousands
 - Haunted by what you've done
 
----
-
-**Option B: STOP THE RITUAL**
-
-**Fight Corvus:**
-
-**Final Boss Fight:**
-
 {{monster,frame,wide
 ## Corvus Blackwood (Ascended)
 *Medium humanoid (human), chaotic neutral*
 ___
 **Armor Class** :: 20 (enhanced by all 5 Components)
 **Hit Points** :: 180 (24d8 + 72)
-**Speed** :: 30 ft., fly 60 ft. (Components grant flight)![corvus_ascended](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/npcs/villain-corvus-blackwood-enhanced.jpg){width:325px,mix-blend-mode:multiply}
+**Speed** :: 30 ft., fly 60 ft. (Components grant flight)
+![corvus_ascended](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/npcs/villain-corvus-blackwood-enhanced.jpg){width:290px,mix-blend-mode:multiply}
 ___
 |  STR  |  DEX  |  CON  |  INT  |  WIS  |  CHA  |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -8925,6 +8930,16 @@ Corvus takes 3 legendary actions:
 ***Reality Warp (Costs 3).*** Changes battlefield terrain dramatically.
 }}
 
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
+
+**Option B: STOP THE RITUAL**
+
+**Fight Corvus:**
+
+**Final Boss Fight:**
+
 #### Tactics
 
 - **First Round:** *forcecage* on the strongest PC, position Components
@@ -8932,9 +8947,6 @@ Corvus takes 3 legendary actions:
 - **While Casting:** Uses legendary actions to defend
 - **If Interrupted:** Goes all-out offensive
 - **Desperate:** Uses Component Blast (destroys Components but might win)
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
 
 **IF PCs defeat Corvus:** ::
 
@@ -8985,7 +8997,7 @@ Corvus takes 3 legendary actions:
 4. Survive assassination attempts from warmongers
 
 **This is the HARDEST path.** ::
-
+\column
 ### **Phase 1: Expose The Conspiracy**
 
 **PCs must reveal truth publicly:** ::
@@ -9053,6 +9065,10 @@ Corvus takes 3 legendary actions:
 - Success: Joint tribunal, public trials
 - Failure: Each side protects own criminals
 
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
+
 **Round 4: Future** ::
 - DC 19: Long-term coexistence plan
 - Success: Permanent peace treaty, alliance
@@ -9073,9 +9089,6 @@ Corvus takes 3 legendary actions:
 - Want war to continue
 - Attack during negotiations
 - Difficulty: 15,600 XP, Deadly for four 10th-level characters (11,200 XP)
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
 
 **Attempt 2: Republican Radicals** ::
 - 6 Republican Extremists (Veteran stats, CR 3)
@@ -9141,8 +9154,6 @@ Corvus takes 3 legendary actions:
 *You're mercenaries. You survive. But the war? It never ends.*
 }}
 
-\column
-
 ### **Phase 1-3: Endless Battle**
 
 **PCs can fight for either side as freelancers:** ::
@@ -9180,6 +9191,10 @@ Corvus takes 3 legendary actions:
 
 **This is the "bad" ending, but it's what happens when heroes don't act.** ::
 
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
+
 ## Act II Ending
 
 **Regardless of outcome:** ::
@@ -9206,9 +9221,6 @@ Corvus takes 3 legendary actions:
 - Powerful class features
 - Regional influence
 - Ready for Act III
-{{pageNumber,auto}}
-{{footnote Act II: Power Plays}}
-\page
 
 ## Closing Epilogues: Paths A, B, C and E
 
@@ -9223,7 +9235,7 @@ This book writes Act III for Path D (Fragile Peace). A table that ended Act II o
 
 - If Valen was captured, he was executed; if the party let him flee, he went with the other survivors.
 - If the party stayed loyal after learning of the Scapegoat Protocol (Quest 2.3, Option 4), no one ever cancelled it. Whether the Crown moves on it is the DM's call.
-
+\column
 ### Path B: Aethoria Victory
 
 ##### Read Aloud:
@@ -9305,6 +9317,8 @@ Varies wildly by choices:
 - Individual choices matter
 - Their story, not generals' story
 
+\column
+
 ### **The Five Outcomes**
 
 **Present all as equally valid:** ::
@@ -9348,8 +9362,12 @@ Varies wildly by choices:
 
 **[Act III begins: Path D, Fragile Peace. Tables that ended on another path closed with its epilogue above.]**
 
-# Blood & Coin: Act III - Empire of Ashes
+{{pageNumber,auto}}
+{{footnote Act II: Power Plays}}
+\page
 
+# Blood & Coin: Act III - Empire of Ashes
+:
 **DM Note:** Act III follows Path D, the Fragile Peace. Tables whose Act II ended on another path close the campaign with that path's epilogue at the end of Act II. In Act III, "both sides" are the Crown and the frontier territories the Treaty of Judgment Border settled; Aethoria backs the frontier from across the Sundering Sea, and Envoy Valen still speaks for it.
 
 ## Quest 3.1: The Peacekeepers
@@ -9372,9 +9390,6 @@ Varies wildly by choices:
 You achieved the impossible in Act II. You stopped the war. You exposed the conspiracy, forced both sides to the negotiating table, and brokered the Treaty of Judgment Border.
 :
 But peace is fragile. Daily.
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 ##### Read Aloud:
 {{description,note
@@ -9390,7 +9405,7 @@ But peace is fragile. Daily.
 
 *This is your life now. Welcome to Level 11. Welcome to Act III.*
 }}
-
+\column
 ## The Three Crises
 
 **All three occur simultaneously. PCs must prioritize:** ::
@@ -9429,8 +9444,6 @@ Thaldros guards killed a frontier merchant they claim was smuggling weapons. The
 *Crossbow bolt to the back. He was fleeing, not attacking.*
 }}
 
-\column
-
 **Investigation DC 17 (examining cart closely):** ::
 {{description,note
 *Hidden compartment. Empty. But residue suggests swords WERE here recently. Someone removed them.*
@@ -9439,6 +9452,10 @@ Thaldros guards killed a frontier merchant they claim was smuggling weapons. The
 {{description,note
 *Thaldros captain looks nervous. He's hiding something. The frontier lieutenant is genuinely enraged, believes merchant was innocent.*
 }}
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
 
 ### **The TRUTH**
 
@@ -9482,9 +9499,6 @@ Thaldros guards killed a frontier merchant they claim was smuggling weapons. The
 - Thaldros denies everything
 - Both sides stay angry
 - Tension remains high
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 **Option 2: Blame Third Party** ::
 - Present evidence of unknown wagon
@@ -9498,7 +9512,7 @@ Thaldros guards killed a frontier merchant they claim was smuggling weapons. The
 - Peace holds
 - But truth remains hidden
 - **Reward:** Reputation +3 with both sides
-
+\column
 **Option 3: Peaceful Lie** ::
 - Claim merchant was innocent, hide evidence
 - Demand Thaldros compensate family
@@ -9551,6 +9565,10 @@ A frontier merchant ship was seized at sea by the Thaldros navy for "illegal goo
 - NOT illegal on the frontier (free speech)
 - VERY illegal in Thaldros (sedition)
 
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
+
 **Investigation DC 16:** ::
 {{description,note
 *The books were loaded by someone named "Brother Ash": Unbound member. He's listed as passenger, not crew.*
@@ -9600,10 +9618,6 @@ A frontier merchant ship was seized at sea by the Thaldros navy for "illegal goo
 **Option 3: Support Seizure** ::
 - Agree books are dangerous
 - Ship stays seized
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
-
 - **Persuasion DC 17** (need to convince the frontier)
 
 **If successful:** ::
@@ -9657,8 +9671,6 @@ Someone tried to assassinate Envoy Valen during peace summit. The frontier blame
 *Sniper position well-chosen. Professional. But... something's off. The angle is wrong. Bolt should have killed Valen easily. This shooter either missed badly or missed on purpose.*
 }}
 
-\column
-
 **Medicine DC 16 (examining Valen's wound):** ::
 {{description,note
 *Bolt trajectory suggests deliberate near-miss. One inch right and Valen dies. This wasn't incompetence: it was precision missing.*
@@ -9667,6 +9679,10 @@ Someone tried to assassinate Envoy Valen during peace summit. The frontier blame
 {{description,note
 *Boot prints. Military boots, large. Also: black fabric thread caught on roof tile. Not Thaldros colors: that's Unbound black.*
 }}
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
 
 ### **The TRUTH**
 
@@ -9711,10 +9727,6 @@ They used Thaldros equipment to frame them. Deliberately missed Valen (wanted to
 **If successful:** ::
 - No blame assigned
 - Summit continues
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
-
 - Peace holds
 - But mystery remains
 - **Reward:** Reputation +2 both (neither fully satisfied)
@@ -9723,7 +9735,7 @@ They used Thaldros equipment to frame them. Deliberately missed Valen (wanted to
 - Demand time to investigate properly
 - Delay judgment
 - **Persuasion DC 17** to get both sides to wait
-
+\column
 **If successful:** ::
 - 1 day to investigate
 - Can find more evidence
@@ -9784,6 +9796,10 @@ Corvus (if alive) or Unbound remnants are deliberately creating incidents to res
 - Reputation: +5 average
 - Peace holds but strained
 
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
+
 **If only 1 resolved:** ::
 - 500gp
 - Reputation: +2
@@ -9832,14 +9848,10 @@ This quest establishes Act III pattern: constant crisis management.
 **This quest establishes theme:** ::
 - Peace requires constant work
 - Both sides need maintenance
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
-
 - No victory, just daily survival
 - This is the "good" ending they earned
 - But "good" doesn't mean "easy"
-
+\column
 ## Transition to Quest 3.2
 
 **After resolving crises:** ::
@@ -9854,7 +9866,6 @@ This quest establishes Act III pattern: constant crisis management.
 }}
 
 ## Quest 3.2: The Underground
-
 
 ## Blood & Coin Campaign - Act III (Peace Path)
 
@@ -9891,6 +9902,10 @@ This quest establishes Act III pattern: constant crisis management.
 1. **Cell Alpha** - Urban Infiltration
 2. **Cell Beta** - Border Strike
 3. **Cell Gamma** - Final Confrontation
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
 
 ## Phase 1: Cell Alpha (Urban Terrorists)
 
@@ -9953,9 +9968,6 @@ This quest establishes Act III pattern: constant crisis management.
 - Documents recovered (intelligence)
 - 3-5 prisoners for interrogation
 - Loud, attracts guards (must explain)
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 **Option B: INFILTRATION** ::
 
@@ -9969,8 +9981,6 @@ This quest establishes Act III pattern: constant crisis management.
 **Initiation Test:** ::
 {{description,note
 *"Prove your loyalty. Kill this prisoner." (They have someone tied up, actually a homeless person they kidnapped, not a cultist)*
-
-
 }}
 
 **PCs must:** ::
@@ -10015,7 +10025,9 @@ This quest establishes Act III pattern: constant crisis management.
 *Financial records. Unbound cells being funded by... someone external. Wealthy patron. Identity unclear. Code name: "The Architect."*
 }}
 
----
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
 
 ### **The CHOICE**
 
@@ -10079,9 +10091,6 @@ This quest establishes Act III pattern: constant crisis management.
 - Armory (stolen weapons)
 - Central tent (leader's quarters)
 - Prisoners (3 captured border guards)
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 {{monster,frame,wide
 ## Elise Thornwood (The Reaper)
@@ -10089,7 +10098,8 @@ This quest establishes Act III pattern: constant crisis management.
 ___
 **Armor Class** :: 17 (studded leather)
 **Hit Points** :: 135 (18d8 + 54)
-**Speed** :: 40 ft.![Elise Thornwood](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/npcs/bc-elise-thornwood-reaper.jpg){width:300px}
+**Speed** :: 40 ft.
+![Elise Thornwood](https://raw.githubusercontent.com/mixologee/tirvandor/main/tirvandor-project/all_artwork/npcs/bc-elise-thornwood-reaper.jpg){width:200px,mix-blend-mode:multiply}
 ___
 |  STR  |  DEX  |  CON  |  INT  |  WIS  |  CHA  |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -10117,6 +10127,10 @@ ___
 
 ***Shadow Step (Recharge 5-6).*** Bonus action, teleport up to 60 feet to unoccupied space in dim light/darkness.
 }}
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
 
 **Perception DC 17:**
 {{description,note
@@ -10159,10 +10173,6 @@ ___
 
 **Arguments:** ::
 - "Your sister wanted peace, not more war"
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
-
 - "The Unbound are using you"
 - "Your sister wanted justice, not chaos"
 
@@ -10176,7 +10186,7 @@ ___
 **If failed:** ::
 - "My sister bled for NOTHING. Peace is a lie. Now you die too."
 - Combat initiated
-
+\column
 **If PCs killed Red Wolf:** ::
 
 **Persuasion DC 25** (nearly impossible): ::
@@ -10237,6 +10247,11 @@ ___
 {{description,note
 *Supply manifests. Cell Gamma sending funds and weapons. Location mentioned: the Vault of Whispers (Quest 2.2-U callback!). The vault you infiltrated, if your party ran 2.2-U. They've taken it as headquarters.*
 }}
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
+
 **Investigation DC 17:**
 {{description,note
 *Communications with "The Prophet." Not Corvus. New leader. Code name or title. References "completing the Master's work."*
@@ -10277,15 +10292,14 @@ ___
 - 30 **Unbound Cultists** (waves of 10)
 - 6 **Unbound Priests** (CR 2)
 - Exhausting but direct
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 **Option C: Parley** ::
 - Request meeting with Prophet
 - Deception DC 17 (claim to defect)
 - Get face-to-face audience
 - Can attack during meeting or actually talk
+
+\column
 
 ### **The PROPHET**
 
@@ -10301,6 +10315,68 @@ ___
 
 *It's [ELARA CORVUS if she survived] OR [NEW PROPHET if Elara died]*
 }}
+
+**If Elara survived Act II and PCs killed/stopped Corvus:** ::
+
+She took up her father's mantle. Believes in his vision. Completed Component training. Blames PCs for his death.
+
+**DM Note:** Her turn is grief at her father's death, nudged by the Component shard she carries; in Act II she wanted him stopped, not dead. If the party never met her (she appears only on the Unbound path of Quest 2.3), she is a stranger and her monologue tells them who she is. If Corvus is still alive and free at your table, he stays in hiding and the Prophet acts in his name; she blames the party for his ruin, not his death. If Elara died, the new Prophet uses the same stat block.
+
+### **The CONFRONTATION**
+
+**Elara's Monologue:** ::
+
+##### Read Aloud:
+{{description,note
+*"You. You killed my father. You stopped his vision. You condemned humanity to continue suffering.*
+
+*(She gestures around)*
+
+*"But his work continues. I've gathered the faithful. Recovered Component fragments. And in two weeks: We'll complete what he started.*
+
+*"Operation Collapse. Simultaneous attacks worldwide. Not to kill, no. To create chaos. And in chaos, people BEG for order. They'll accept restructuring. They'll BEG for it.*
+
+*"My father tried to force salvation. I'll make them want it. Make them choose it.*
+
+*(She raises hand, Component glowing)*
+
+*"You can join us. Or die opposing us. Choose."*
+}}
+
+### **The Final Choice**
+
+**PCs can:** ::
+
+**Option 1: FIGHT** ::
+
+**Boss Fight:** ::
+
+**The Prophet (Elara)** (CR 12)   ::
+**6 Unbound High Priests** (Priest stats, CR 2)   ::
+**20 Unbound Cultists** (CR 1/8, reinforcements) ::
+
+**Difficulty:** Hard for four 12th-level characters at the start (Elara and six priests: 16,650 adjusted XP; Deadly is 18,000), Deadly once the cultists arrive. ::
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
+
+**Phases:** ::
+- Phase 1: Elara + 6 priests
+- Phase 2 (at 75 HP): Cultists arrive, Elara uses Component Pulse
+- Phase 3 (at 30 HP): Elara goes all-out, attempts plane shift to escape
+
+**Tactics:** ::
+- Priests buff Elara, debuff PCs
+- Elara uses terrain control
+- Focuses fire on one PC at a time
+- If clearly losing, tries to escape
+
+**If PCs win:** ::
+- Cell Gamma destroyed
+- Elara captured/killed
+- Component fragment recovered
+- Operation Collapse documents found
 
 {{monster,frame,wide
 ## The Prophet (Elara Corvus - Ascended)
@@ -10353,69 +10429,6 @@ Elara can take 2 legendary actions, choosing from the options below. Only one le
 ***Reality Warp (Costs 2).*** Uses Reshape Minor Reality if available.
 }}
 
-**If Elara survived Act II and PCs killed/stopped Corvus:** ::
-
-She took up her father's mantle. Believes in his vision. Completed Component training. Blames PCs for his death.
-
-**DM Note:** Her turn is grief at her father's death, nudged by the Component shard she carries; in Act II she wanted him stopped, not dead. If the party never met her (she appears only on the Unbound path of Quest 2.3), she is a stranger and her monologue tells them who she is. If Corvus is still alive and free at your table, he stays in hiding and the Prophet acts in his name; she blames the party for his ruin, not his death. If Elara died, the new Prophet uses the same stat block.
-
-\column
-
-### **The CONFRONTATION**
-
-**Elara's Monologue:** ::
-
-##### Read Aloud:
-{{description,note
-*"You. You killed my father. You stopped his vision. You condemned humanity to continue suffering.*
-
-*(She gestures around)*
-}}
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
-{{description,note
-*"But his work continues. I've gathered the faithful. Recovered Component fragments. And in two weeks: We'll complete what he started.*
-
-*"Operation Collapse. Simultaneous attacks worldwide. Not to kill, no. To create chaos. And in chaos, people BEG for order. They'll accept restructuring. They'll BEG for it.*
-
-*"My father tried to force salvation. I'll make them want it. Make them choose it.*
-
-*(She raises hand, Component glowing)*
-
-*"You can join us. Or die opposing us. Choose."*
-}}
-
-### **The Final Choice**
-
-**PCs can:** ::
-
-**Option 1: FIGHT** ::
-
-**Boss Fight:** ::
-
-**The Prophet (Elara)** (CR 12)   ::
-**6 Unbound High Priests** (Priest stats, CR 2)   ::
-**20 Unbound Cultists** (CR 1/8, reinforcements) ::
-
-**Difficulty:** Hard for four 12th-level characters at the start (Elara and six priests: 16,650 adjusted XP; Deadly is 18,000), Deadly once the cultists arrive. ::
-
-**Phases:** ::
-- Phase 1: Elara + 6 priests
-- Phase 2 (at 75 HP): Cultists arrive, Elara uses Component Pulse
-- Phase 3 (at 30 HP): Elara goes all-out, attempts plane shift to escape
-
-**Tactics:** ::
-- Priests buff Elara, debuff PCs
-- Elara uses terrain control
-- Focuses fire on one PC at a time
-- If clearly losing, tries to escape
-
-**If PCs win:** ::
-- Cell Gamma destroyed
-- Elara captured/killed
-- Component fragment recovered
-- Operation Collapse documents found
 
 **Option 2: REDEEM** ::
 
@@ -10435,6 +10448,10 @@ She took up her father's mantle. Believes in his vision. Completed Component tra
 - Doesn't know if father was right
 - Agrees to disband Unbound
 - **Best ending**
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
 
 **If failed:** ::
 - "You don't understand. You never will. My father understood EVERYTHING."
@@ -10501,10 +10518,7 @@ PCs become Unbound leadership. Help execute Operation Collapse. Enable tyranny. 
 - Unbound artifacts (various minor magic items)
 - Reputation: +10 with both sides
 - Reputation: -30 with remaining Unbound (hunted)
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
-
+\column
 ## Level Up
 
 **PCs reach Level 13** after Quest 3.2. ::
@@ -10561,6 +10575,10 @@ PCs become Unbound leadership. Help execute Operation Collapse. Enable tyranny. 
 *"For the first time, the Crown and the frontier must fight together. Or die separately."*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
+
 ## The External Threat
 
 **What's attacking:** ::
@@ -10606,7 +10624,7 @@ Now: Moving south. Need fresh corpses. Plan to convert both sides.
 
 *"Assessment: We're outnumbered. And our dead become their reinforcements. Without cooperation, we lose. Even with cooperation... uncertain."*
 }}
-
+\column
 ## Phase 1: Forge The Alliance
 
 **PCs must unite the two sides:** ::
@@ -10619,9 +10637,6 @@ Now: Moving south. Need fresh corpses. Plan to convert both sides.
 - Logistics nightmare (different supply chains)
 - Cultural differences (monarchy vs democracy)
 - Old hatreds die hard
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 **PCs' Role:** Make it actually work ::
 
@@ -10661,6 +10676,10 @@ Now: Moving south. Need fresh corpses. Plan to convert both sides.
 - Argument: "Neither side leads. We, the Peacekeepers, command."
 - If successful: PCs become Supreme Commanders
 - Consequence: Ultimate responsibility falls on you
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
 
 **Option 4: Split Forces** ::
 - Let each side fight independently
@@ -10727,9 +10746,6 @@ Now: Moving south. Need fresh corpses. Plan to convert both sides.
 - Actually strategic
 - Angers weaker units
 - **Persuasion DC 17**
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 **Option 3: Front-Line Priority** ::
 - Those facing worst danger get resources
@@ -10786,6 +10802,10 @@ Now: Moving south. Need fresh corpses. Plan to convert both sides.
 - Wight captain hangs back, eliminates strong defenders
 
 **Allied Forces:** Handle rest of wave (abstracted) ::
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
 
 **If PCs hold line:** First wave repelled, 200 allied casualties   ::
 **If PCs fail:** Line breaks, 500 casualties, bad morale ::
@@ -10859,11 +10879,7 @@ Now: Moving south. Need fresh corpses. Plan to convert both sides.
 *The palanquin lowers. The Dread King stands there, ancient robes blowing in the raging winds of battle. A bone crown adorns his head, his eyes glowing with centuries of hatred.*
 
 *He raises a skeletal hand. Speaks one word in a dead language.*
-}}
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
-{{description,note
+
 *TERROR.*
 
 *Panic tears across the battlefield. Your combined army is routing.*
@@ -10916,6 +10932,10 @@ Now: Moving south. Need fresh corpses. Plan to convert both sides.
 
 **Dawnblade:** "We need a new strategy."   ::
 **Valen:** "Agreed. But what?" ::
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
 
 **PCs can suggest strategies:** ::
 
@@ -10981,9 +11001,6 @@ Now: Moving south. Need fresh corpses. Plan to convert both sides.
 - Kael: DPS, ruthless tactics
 - Marcus: Intelligence, tactical advice
 - Red Wolf: Stealth, guerrilla tactics
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 ### **The Infiltration**
 
@@ -11022,6 +11039,55 @@ Now: Moving south. Need fresh corpses. Plan to convert both sides.
 
 *"I conquered death itself. You think you can kill me? Amusing. Very well. Entertain me before you join my legion."*
 }}
+
+### **Battle Phases**
+
+**Phase 1: Testing (Rounds 1-3)** ::
+
+Dread King assesses threat:
+- Uses cantrips and low-level spells
+- Casts *mirror image* and defensive buffs
+- Summons undead minions
+- Tests PCs' capabilities
+
+**Phase 2: Serious (Rounds 4-6, below 200 HP)** ::
+
+Realizes PCs are genuine threat:
+- *Globe of invulnerability* (immune to spells 5th level or lower)
+- *Finger of death* targeting weakest PC
+- *Disintegrate* on tank
+- More undead summons
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
+
+**Phase 3: Desperate (Below 100 HP)** ::
+
+Fights for unlife:
+- *Time stop* (1d4 + 1 turns alone)
+- *Power word kill* on injured PC
+- *Plane shift* to escape if clearly losing
+
+**Phase 4: Defeated** ::
+
+**If reduced to 0 HP:** ::
+
+##### Read Aloud:
+{{description,note
+*The Dread King crumbles. Bones clatter to floor. The crown flares black and is gone, back to the north. Staff cracks. Ancient robes collapse into dust.*
+
+*(But you hear his voice, fading)*
+
+*"Well played... heroes. But I am deathless. My phylactery endures. Within ten days... I return. This... is not... over..."*
+
+*(Silence. He's gone. For now.)*
+
+}}
+
+**Outside:** The entire undead horde collapses. About 12,000 corpses fall lifeless. Threat ended.
+
+**For now.** ::
 
 {{monster,frame,wide
 ## The Dread King (CR 18 Lich)
@@ -11079,54 +11145,10 @@ The Dread King can take 3 legendary actions, choosing from the options below. On
 
 ***Cast Spell (Costs 3).*** Casts spell using slot.
 }}
+
 {{pageNumber,auto}}
 {{footnote Act III: Empire of Ashes}}
 \page
-
-### **Battle Phases**
-
-**Phase 1: Testing (Rounds 1-3)** ::
-
-Dread King assesses threat:
-- Uses cantrips and low-level spells
-- Casts *mirror image* and defensive buffs
-- Summons undead minions
-- Tests PCs' capabilities
-
-**Phase 2: Serious (Rounds 4-6, below 200 HP)** ::
-
-Realizes PCs are genuine threat:
-- *Globe of invulnerability* (immune to spells 5th level or lower)
-- *Finger of death* targeting weakest PC
-- *Disintegrate* on tank
-- More undead summons
-
-**Phase 3: Desperate (Below 100 HP)** ::
-
-Fights for unlife:
-- *Time stop* (1d4 + 1 turns alone)
-- *Power word kill* on injured PC
-- *Plane shift* to escape if clearly losing
-
-**Phase 4: Defeated** ::
-
-**If reduced to 0 HP:** ::
-
-##### Read Aloud:
-{{description,note
-*The Dread King crumbles. Bones clatter to floor. The crown flares black and is gone, back to the north. Staff cracks. Ancient robes collapse into dust.*
-
-*(But you hear his voice, fading)*
-
-*"Well played... heroes. But I am deathless. My phylactery endures. Within ten days... I return. This... is not... over..."*
-
-*(Silence. He's gone. For now.)*
-
-}}
-
-**Outside:** The entire undead horde collapses. About 12,000 corpses fall lifeless. Threat ended.
-
-**For now.** ::
 
 ## Aftermath
 
@@ -11186,7 +11208,7 @@ Fights for unlife:
 - Title: "Saviors of the Realm"
 - Offered lands, noble titles, etc.
 - Can request almost anything
-
+\column
 **Most Importantly:** ::
 - The Crown and the frontier are now true allies
 - Forged in fire
@@ -11200,9 +11222,6 @@ Fights for unlife:
 - Powerful class features
 - Getting very powerful
 - Ready for final challenges
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 ## Transition to Quest 3.4
 
@@ -11243,6 +11262,10 @@ Fights for unlife:
 
 *(The ship launches. You're bound for the Frozen Kingdom. Legend. Nightmare. Tomb.)*
 }}
+
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
 
 ## The Voyage North
 
@@ -11306,7 +11329,7 @@ Uneventful. Crew nervous. Temperature dropping.
 - Investigation DC 18 (takes 2 days)
 - Each day: 1d4 undead encounters
 - Success: Find phylactery location
-
+\column
 **Option 2: Use Magic** ::
 - *Locate object* (doesn't work: phylactery warded)
 - *Legend lore* (reveals clue in riddle form)
@@ -11320,10 +11343,7 @@ Uneventful. Crew nervous. Temperature dropping.
 **The Clue:** ::
 
 Phylactery is in the Dread King's original crown. He wears it always. When his body falls, the crown returns to his throne and he re-forms around it. It's the phylactery itself.
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
-:
+
 **Revelation:** They've been fighting him wrong. The crown can be attacked at any time, but while he stands he guards it; once he falls, there are about 3 rounds before he re-forms. 
 
 ## The Throne Room
@@ -11367,6 +11387,10 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 - Using environment (ice, cold)
 - Fighting smarter, not harder
 
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
+
 **Empowered Dread King (CR 19)** ::
 
 **Same stats as before, but:** ::
@@ -11382,8 +11406,6 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 **Guardian Summons (1/Day):** Summons 2 **Ice Golems** (CR 10 each) from frozen courtiers. ::
 
 **Difficulty:** Deadly for four 14th-level characters (the Dread King and both golems: 33,800 XP; Deadly is 22,800). ::
-
-\column
 
 ### **The Real Challenge**
 
@@ -11436,9 +11458,6 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 - Bring down ceiling
 - Crown gets buried but possibly destroyed
 - Riskiest
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 ## Crown Destruction Scene
 
@@ -11482,6 +11501,9 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 *(They're serious. Anything.)*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
 
 ## The Proposal
 
@@ -11565,9 +11587,6 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 - Reputation: +30 with everyone (legendary humility)
 - Both sides insist on giving SOMETHING
 - Compromise: Statues erected, holidays named after you
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 ### **Option 4: Make Specific Requests**
 
@@ -11605,6 +11624,10 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 - Can challenge gods
 - True heroes
 
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
+
 ## The Epilogue Preview
 
 **One year later:** ::
@@ -11617,8 +11640,6 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 
 *Quest 3.5: The Mediator's Rest. Your final decision. Your legacy. Your ending.*
 }}
-
-\column
 
 ## New Items For Compendium
 
@@ -11651,7 +11672,7 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 - 1/day: Cast *cone of cold* (DC 16)
 
 **Harvested from defeated Ice Golem.** ::
-
+\column
 ## DM Guidance
 
 ### **Running the Final Dread King Fight**
@@ -11667,9 +11688,6 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 - They have experience from first fight
 - Allies can help
 - Creative solutions possible
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
 ### **The Unification Proposal**
 
@@ -11703,6 +11721,10 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 *Quest 3.5: The Mediator's Rest. Your final mission. Your ending. Your choice.*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
+
 ## Quest 3.5: The Mediator's Rest
 
 ## Blood & Coin Campaign - Act III Finale (Peace Path)
@@ -11724,8 +11746,6 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 
 *You're legends now. Songs sung about you. Statues in every city. Children play "Peacekeepers vs. Dreadhost." You're immortalized.*
 }}
-
-\column
 
 {{description,note
 *But legends can't rest. Not yet. One final summons arrives: "Emergency council. Your presence required. Immediately."*
@@ -11786,12 +11806,7 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 *"ONE: You continue as Peacekeepers. Forever (or until you die). The peace rests on your shoulders. Eternal duty.*
 
 *"TWO: You train successors. Pass the mantle. Build an institution. Peacekeepers continue, but not necessarily YOU.*
-}}
-{{pageNumber,auto}}
-{{footnote Act III: Empire of Ashes}}
-\page
 
-{{description,note
 *"THREE: You retire. The role of Peacekeeper ends with you. We'll figure something else out.*
 
 *"But the choice is yours. You earned it. You decide how your story ends."*
@@ -11828,6 +11843,10 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 - What they're remembered for
 - Statues, holidays, legends
 
+{{pageNumber,auto}}
+{{footnote Act III: Empire of Ashes}}
+\page
+
 **World State:** ::
 - Peace holds for 50+ years
 - Minor conflicts but never war
@@ -11847,11 +11866,7 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 *Five years of work. You recruit, train, test hundreds of candidates. You select the best: Young, idealistic, skilled. You teach them everything you know.*
 
 *Diplomacy. Combat. Investigation. Ethics. When to fight. When to talk. When to compromise. The gray wisdom you learned across 15 quests.*
-}}
 
-\column
-
-{{description,note
 *Eventually, the Academy is self-sustaining. 50 trained Peacekeepers. 200 in training. An institution. A legacy.*
 
 *You finally retire. Different paths:*
@@ -11875,7 +11890,7 @@ Phylactery is in the Dread King's original crown. He wears it always. When his b
 - Peacekeeper Academy becomes legendary
 - New generation takes over
 - You watch from retirement, proud
-
+\column
 ### **Ending 3: Retirement**
 
 **PCs choose to end the role entirely:** ::
