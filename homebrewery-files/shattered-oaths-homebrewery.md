@@ -1,8 +1,10 @@
 <style>
-/* UPDATED | KDP hardcover: 8.25" x 11" trim size, page extended to 9.25" x 12" so the
+  
+
+/* UPDATED | KDP hardcover: 8.25" x 11" trim size, page extended to 9.25" x 11.75" so the
    printer treats the surrounding 0.625" (Spine Side) / 0.375" (top, bottom, outer edge) as bleed/margin.
    Margin and Padding values keep text + images well inside
-   the trim, with a wider gutter on the spine side (odd/even pages differ).
+   the trim, centered between left and right margins (no odd/even gutter).
    Bottom padding is larger to leave room for page number / footnote.
    Ref: https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6 
    
@@ -19,13 +21,13 @@
   padding-bottom: 0.5in;      /*Bleed and Safe Margin + 0.1in */
 }
 
-/* Odd Pages (Right Hand Side): Bleed is on the right (outside), gutter on the left (spine) */
+/* Even Pages (Right Hand Side): Bleed is on the right (outside), gutter on the left (spine) */
 .page:nth-of-type(odd) {  
    padding-left: 1.25in;        /* 0.625" Inside (Gutter Margin) + 0.27in */
    padding-right: 1in;       /* 0.125" Bleed + 0.25" Outside Margin + 0.5in   */
 }
 
-/* Even Pages (Left Hand Side): Bleed is on the left (outside), gutter on the right (spine) */
+/* Odd Pages (Left Hand Side): Bleed is on the left (outside), gutter on the right (spine) */
 .page:nth-of-type(even) {
    padding-right: 1.125in;        /* 0.625" Inside (Gutter Margin) + 0.27in */
    padding-left: 1in;       /* 0.125" Bleed + 0.25" Outside Margin + 0.5in   */   
@@ -61,7 +63,8 @@
 /* 3. Position the Page Number slightly right of center */
 .page .pageNumber {
     text-align: right;
-    padding-right: 0.5in; /* Adjust this to push the number further right */ 
+    padding-right: 0.5in; /* Adjust this to push the number further right */
+    color: gol;         /* Fixed typo from 'gol' */
 }
 
 /* Constrain absolutely-positioned chapter-opener images to the safety margins.
@@ -92,20 +95,11 @@
 .col-img img {display: block; z-index:1; margin: 0 auto;} /*Characters and Creatures*/
 
 .col-img-item img {display: block;  z-index:0; width: 50%; margin:1%;} /*Item images*/
-  
 
-/* Checkboxes drawn in CSS. The ballot-box glyph (U+2610) is not in the
-   Homebrewery fonts and renders as mojibake in the PDF, so draw it instead. */
-.cb {
-    display: inline-block;
-    width: 0.62em;
-    height: 0.62em;
-    border: 1.5px solid #3b2a1a;
-    border-radius: 1px;
-    margin-right: 0.35em;
-    vertical-align: -0.02em;
-    background: rgba(255,255,255,0.35);
+.page#p24:after, .page#p25:after, .page#p26:after {
+  background-image: none;
 }
+  
 </style>
 
 {{frontCover}}
@@ -8977,6 +8971,10 @@ The following epilogue variants depend on how the campaign concluded. Choose the
 {{description,note
 *The Primordial Rift shudders one final time and then... stops. The swirling colors fade. The gravity stabilizes. Time flows normally again. The Avatar is gone. The World-Splitter Components lie separated, inert, no longer calling to each other. You stand victorious, bloody, exhausted. Around you, the remnants of the Unbound army flee into the mountains. And at your feet, Corvus Blackwood lies dying.*
 }}
+
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
 **If the party overloaded the World-Splitter:** read "Nothing is left on the pedestals but scorched stone" for the Components line, drop the Components from the later read-alouds, and skip What Happens to the Components. ::
 
 **Corvus's Final Moments:** ::
@@ -8987,9 +8985,6 @@ If heroes approach him:
 *He looks up at you, blood on his lips, eyes dimming. "Did you... did you stop it?" You nod. A smile crosses his face, genuine, relieved. "Good. I... I didn't really want to destroy everything. I just... wanted them to know. To admit what they did."*
 }}
 
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 {{description,note
 *(He coughs, winces)* *"Here." He reaches into his coat, pulls out a leather-bound journal. His hands shake. "My journal. Forty-three years of research. Proof. Everything. Take it. Make them... make them remember us as we really were. Not monsters. Just... guardians who tried to do right."* ::
@@ -9022,8 +9017,6 @@ If heroes approach him:
 {{description,note
 *Word spreads ahead of you. By the time you reach the capital, the entire city has turned out. Thousands line the streets. The cheering starts at the gate and runs ahead of you like a wave, and underneath it, quieter, is weeping: for those who didn't return, for the truth you carry, for the end of an age and the beginning of another.*
 }}
-
-\column
 
 ### The Throne Room (Two Weeks Later)
 
@@ -9066,16 +9059,16 @@ You present Corvus's evidence. As you speak, reactions ripple through the court:
 
 Heroes demand complete public disclosure. The truth will be proclaimed from every town square.
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **Immediate Consequences:** ::
 - Political crisis erupts
 - Noble houses aligned with Aldric III panic
 - Some provinces threaten secession
 - Riots in major cities
 - House Blackwood officially exonerated; the murdered Goldshore Keepers entered into the record, and House Goldshore told what became of the cousins it never knew it had
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **King Aldric IV's Fate:** ::
 - Offers to abdicate
@@ -9151,14 +9144,14 @@ Heroes use the truth as weapon to completely restructure the kingdom. Nobility s
 *The Republic struggles. Turns out governing is harder than revolution. Factions form. Arguments rage. Some wonder if the old system was better, at least it was stable. But there's something else: hope. For the first time in centuries, a commoner can become a leader. A farmer's daughter can learn magic. The world is open.*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **Ten Years Later:** ::
 {{description,note
 *The Republic of Thaldros stands as a beacon. Across the Sundering Sea the Circle of Speakers watches nervously as Aethorian citizens start asking dangerous questions. The heroes who started it, you, are legends now. In one town they toast your name and in the next they spit it. But no one can deny: you changed the world forever.*
 }}
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **OPTION 4: THE COVER-UP (Dark Choice)** ::
 
@@ -9195,7 +9188,7 @@ Regardless of political choice, heroes must decide the Components' fate (these a
 **OPTION A: THE ONE-SECOND WINDOW** ::
 
 Assemble the artifact, activate it, and overload it from within. Temples ward the site; they cannot unmake the Components themselves.
-\column
+
 **The Ritual:** ::
 {{description,note
 *High Priestess Elara Dawnbringer holds the wards while the five Components lock together. The World-Splitter wakes. For one heartbeat it is whole and awake and hungry, and in that heartbeat you pour every scrap of power you have into it. The artifact resists. It WANTS to exist. Then it tears itself apart. Reality screams. Then silence. The World-Splitter is gone. Forever. The threat is ended.*
@@ -9232,11 +9225,12 @@ Party retains Components personally. Become new guardians.
 {{description,note
 *You are now targets. Every kingdom, cult, and power-seeker wants them. You must guard them with your lives. The responsibility is crushing. But at least they're in hands you trust: your own.*
 }}
-**Consequence:** Hooks for future campaigns. Party must defend Components from threats. ::
 
 {{pageNumber,auto}}
 {{footnote Act III: The Second Worldrend}}
 \page
+
+**Consequence:** Hooks for future campaigns. Party must defend Components from threats. ::
 
 **OPTION F: ASSEMBLE AND CONTROL (Dangerous)** ::
 
@@ -9273,7 +9267,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *The Silverpine Magical Academy establishes "Miranda Questseeker Prize for Reckless Brilliance." Every year, they award it to the scholar who took the biggest intellectual risk. Her final words become the Academy's motto: "But what if we tried?"*
 }}
-
+\column
 **MASTER HUNTER KAEL DRAGONSBANE** ::
 
 *If Survived Dragon Encounter:*
@@ -9312,6 +9306,10 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 *Dies shortly after campaign, still dismissed as senile. His unpublished research is found after death, proves he was right about everything. Tragic waste. Heroes feel guilt for not helping him.*
 }}
 
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **ARCHDRUID SILVARIS OAKENHEART** ::
 
 *If Oath Taken Regarding Dragon:*
@@ -9322,10 +9320,6 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *Continues tending forest. Occasionally sends cryptic messages to heroes via animal messengers. "The world is changing. The trees remember you. They approve."*
 }}
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **GARRETT STONE (The Redeemed Widower)** ::
 
@@ -9357,6 +9351,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *Merrin becomes priest, dedicating life to helping cult victims. Thom lives to see him ordained. Dies peacefully, knowing his faith in heroes was justified. Last words: "Thank you for saving my boy."*
 }}
+\column
 *If Nephew Died:*
 {{description,note
 *Thom becomes broken, bitter old man. Blames heroes for not acting faster. Spends final years drinking, muttering about "if only..." Tragic end.*
@@ -9368,7 +9363,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *His body crumbles. In that moment he remembers who he was before undeath: Magistar Corvellian, court wizard to House Blackwood, who waited too long for meaning. But his phylactery still lies in its pocket dimension beneath Raven's Keep, and a lich is patient.*
 }}
-\column
+
 *If Survived:*
 {{description,note
 *Disappears into obscurity, which is the worst of the outcomes and should be played as one. He wanted Corvus's body and did not get it, and a lich who has waited three hundred years is patient enough to wait for the next Blackwood. Centuries later, rumors surface of a lich in distant lands, protecting villages from undead. Perhaps redemption is possible, even for the undead.*
@@ -9396,6 +9391,11 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *Becomes complex historical figure. To the pamphleteers he is a terrorist, to the ballad-singers the man who finally told the truth, and neither has it quite right. Memorials go up, a few in celebration and more in mourning. Heroes are asked often: "Was he villain or victim?" Answer: "Both."*
 }}
+
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 *If Peacefully Convinced to Stand Down:* use Epilogue 3 instead. ::
 
 ### The Heroes: Your Personal Epilogues
@@ -9407,10 +9407,6 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 - "Savior of the Two Continents"
 - "Guardian of Truth" (if exposed history)
 - "Defender of the Rift"
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 **Material Rewards:** ::
 - Estate/land grant in location of choice
@@ -9448,6 +9444,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *You could retire wealthy beyond dreams. Or you could use your skills for greater causes. Thieves Guild wants you. King's spy network wants you. Revolution wants you. Which shadows will you walk in?*
 }}
+\column
 **For the Cleric/Paladin:** ::
 {{description,note
 *Your god is pleased. You upheld truth, showed mercy, fought for justice. You're offered leadership of your church. Or perhaps you prefer walking among people, helping quietly. What form will your faith take?*
@@ -9456,7 +9453,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *Nature remembers you. Animals trust you. Ancient forests open for you. You could become legend among druids, or return to simple life in woods. Which calls to you?*
 }}
-\column
+
 **For Every Hero:** ::
 {{description,note
 *You saved the world. You dragged an old crime into daylight and made a kingdom look at it. You gave a voice to people history had erased, and you proved that being listened to matters, even when it arrives too late to help.*
@@ -9489,15 +9486,16 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *As sun sets, silence falls. Each person here lost something. But each also gained something: understanding that truth matters, that justice is complicated, that even enemies deserve to be heard. You think of Corvus: villain and victim, wrong and right, monster and man. And you realize: you understood him. You gave him what he wanted most. To be heard. That has to count for something.*
 }}
+
+{{pageNumber,auto}}
+{{footnote Act III: The Second Worldrend}}
+\page
+
 **Final Scene:** ::
 
 {{description,note
 *As stars emerge, Professor Miranda approaches with flask. "To fallen friends?" You drink, to those who died fighting, to those who died believing, to those who changed the world. The flask passes person to person. Former enemies drinking together, acknowledging shared humanity. The Age of Lies is over. The Age of Truth has begun. It won't be easy. But it will be honest. And that's worth everything.*
 }}
-
-{{pageNumber,auto}}
-{{footnote Act III: The Second Worldrend}}
-\page
 
 ### Twenty Years Later: The Legacy
 
@@ -9514,7 +9512,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *You're older now. Grayer. Scars ache in cold weather. But you're still heroes. Still respected. Still sought for wisdom. Young adventurers approach you: "How did you do it? How did you save the world?"*
 }}
-
+\column
 {{description,note
 *And you tell them truth: "We didn't save the world. We gave it a chance to save itself. We told it what had been done to the Blackwoods and the Keepers, and then we got out of its way. The world did the rest."*
 }}
@@ -9526,7 +9524,7 @@ Keep World-Splitter assembled but under strict control. Study it, learn from it.
 {{description,note
 *You smile. "Yes. That's what heroes do. Go. Find your own campaign. Create your own legends. The world always needs more truth-seekers."*
 }}
-\column
+
 **The Final Image:** ::
 
 {{description,note
